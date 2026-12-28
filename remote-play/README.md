@@ -10,7 +10,7 @@ RimWorld doesn't have Remote Play Together, so this starts it in place of a game
 - RimWorld from Steam.
 - [Retrocycles](https://store.steampowered.com/app/1306180/), which is free and about 40 MB. The script offers to install it.
   Another installed game with *Remote Play Together* on its store page works too.
-- On Windows or Linux. On macOS the script runs, but **the mod can't read controllers there**, so guests can't join.
+- Windows or Linux.
 
 ## Use
 
@@ -18,7 +18,6 @@ Unpack this somewhere, then:
 
 - **Windows:** double-click `remote-play.cmd`.
 - **Linux:** run `remote-play.sh` from your file manager (it opens a terminal), or `bash remote-play.sh`.
-- **macOS:** double-click `remote-play.command`. If macOS blocks it, right-click it and choose *Open*.
 
 The first time, press Enter to use Retrocycles, or pick one of your games. Steam is closed and opened again to set that game's launch options. RimWorld then starts.
 Press **Shift+Tab**, pick a friend and choose **Remote Play Together**. Your friend presses **Start** on their controller to join.
@@ -35,7 +34,7 @@ Next time, run it again. Pressing Play on the other game in Steam starts that ga
   `Mods` folder. Without this they are missing, because Steam thinks another game is running.
 - While RimWorld runs, has Steam treat the controllers as it does for RimWorld itself (RimWorld's *Properties > Controller*),
   not as for the other game. Retrocycles' layout would turn them into a keyboard. Steam Input can stay on for either game.
-- On Windows and Linux, chooses Steam's *Gamepad* layout for RimWorld, for each kind of controller where you haven't chosen
+- Chooses Steam's *Gamepad* layout for RimWorld, for each kind of controller where you haven't chosen
   one. The layout RimWorld comes with is for a keyboard and mouse, which the mod can't use. This also counts when you start
   RimWorld normally. The Steam Deck's own controls are left as they are.
 - Plays with your real saves and settings. Your mod list is backed up first, next to the installed script.

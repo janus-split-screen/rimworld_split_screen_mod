@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Split Screen Perf</name>
-  <author>AMonkeyBoss</author>
+  <author>ilyaki</author>
   <packageId>amonkeyboss.splitscreen.perf</packageId>
   <supportedVersions><li>1.7</li></supportedVersions>
   <description>Development only. Measures ticks per second, with or without the split screen mod.</description>

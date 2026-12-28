@@ -1,18 +1,13 @@
 #!/usr/bin/env bash
-# RimWorld over Steam Remote Play Together, for Linux and macOS. See README.md.
+# RimWorld over Steam Remote Play Together, for Linux. See README.md.
 # RimWorld doesn't have Remote Play Together, so it is started through the launch options of a game of yours that does.
 #
 #   remote-play.sh              set up if needed, and start
 #   remote-play.sh --undo       put the other game's launch options back and remove what this made
 #   remote-play.sh --list       only show which of your games can be used
-#
-# Works with the bash 3.2 of macOS.
 set -eu
 
-case "$(uname -s)" in
-  Darwin) OS=mac;   HOME_DIR="$HOME/Library/Application Support/rimworld-remote-play" ;;
-  *)      OS=linux; HOME_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/rimworld-remote-play" ;;
-esac
+HOME_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/rimworld-remote-play"
 SELF="$HOME_DIR/remote-play.sh"      # the copy that Steam's launch options call, so this download can be deleted
 NEXT="$HOME_DIR/start-rimworld"      # while this exists, the next start of the other game is RimWorld
 RIMWORLD=294100
@@ -23,9 +18,7 @@ die() { echo "Error: $*" >&2; exit 1; }
 
 # For when there is no terminal to read: a window with the text.
 popup() {
-  if [ $OS = mac ]; then
-    osascript -e 'on run a' -e 'display dialog (item 1 of a) with title "RimWorld Remote Play" buttons {"OK"}' -e 'end run' "$1"
-  elif command -v kdialog >/dev/null 2>&1; then kdialog --title "RimWorld Remote Play" --msgbox "$1"
+  if command -v kdialog >/dev/null 2>&1; then kdialog --title "RimWorld Remote Play" --msgbox "$1"
   elif command -v zenity >/dev/null 2>&1; then zenity --info --no-wrap --title "RimWorld Remote Play" --text "$1"
   elif command -v xmessage >/dev/null 2>&1; then xmessage "$1"
   elif command -v notify-send >/dev/null 2>&1; then notify-send "RimWorld Remote Play" "$1"
@@ -59,7 +52,7 @@ open_terminal() { # open_terminal ARGUMENTS
 
 find_steam() {
   local d
-  for d in "${RWRP_STEAM:-}" "$HOME/.local/share/Steam" "$HOME/.steam/steam" "$HOME/Library/Application Support/Steam" \
+  for d in "${RWRP_STEAM:-}" "$HOME/.local/share/Steam" "$HOME/.steam/steam" \
            "$HOME/.var/app/com.valvesoftware.Steam/.local/share/Steam"; do
     if [ -n "$d" ] && [ -d "$d/steamapps" ]; then STEAM=$d; return; fi
   done
@@ -177,14 +170,13 @@ steam_input() { # steam_input APPID
 
 # ------------------------------------------------------------------ Steam itself
 
-steam_running() { if [ $OS = mac ]; then pgrep -x steam_osx >/dev/null; else pgrep -u "$(id -u)" -x steam >/dev/null; fi; }
+steam_running() { pgrep -u "$(id -u)" -x steam >/dev/null; }
 
 flatpak_steam() { case "$STEAM" in *com.valvesoftware.Steam*) return 0 ;; *) return 1 ;; esac; }
 
 steam_open() { # steam_open [url or option]
-  if [ $OS = mac ]; then open -a Steam ${1:+"$1"}
   # In a session of its own, so that closing the terminal leaves Steam running.
-  elif flatpak_steam; then ($(command -v setsid || true) nohup flatpak run com.valvesoftware.Steam ${1:+"$1"} >/dev/null 2>&1 &)
+  if flatpak_steam; then ($(command -v setsid || true) nohup flatpak run com.valvesoftware.Steam ${1:+"$1"} >/dev/null 2>&1 &)
   else ($(command -v setsid || true) nohup steam ${1:+"$1"} >/dev/null 2>&1 &); fi
 }
 
@@ -193,13 +185,13 @@ close_steam() {
   echo "Steam has to be closed to change its settings. It is opened again right after."
   printf 'Save any game you have running. Close Steam now? [y/N] '; read -r a
   case "$a" in y|Y|yes) ;; *) die "nothing was changed." ;; esac
-  if [ $OS = mac ]; then osascript -e 'quit app "Steam"'; else steam_open -shutdown; fi
+  steam_open -shutdown
   local i=0
   echo "Waiting for Steam to close..."
   while steam_running; do
     sleep 1; i=$((i + 1))
-    # On Linux a process of Steam's can stay after this, and start Steam again. It is asked to quit as well.
-    if [ $OS = linux ] && [ $i -ge 20 ] && [ $((i % 10)) = 0 ]; then pkill -TERM -u "$(id -u)" -x steam || true; fi
+    # A process of Steam's can stay after this, and start Steam again. It is asked to quit as well.
+    if [ $i -ge 20 ] && [ $((i % 10)) = 0 ]; then pkill -TERM -u "$(id -u)" -x steam || true; fi
     [ $i -lt 90 ] || die "Steam didn't close. Choose Steam > Exit in its menu, then run this again."
   done
   sleep 2
@@ -273,7 +265,7 @@ remove_layouts() {
 # keyboard, as Retrocycles' does, and then no button reaches the mod. So while RimWorld runs, Steam is told to treat
 # the controllers as it does for RimWorld itself.
 steam_url() { # steam_url URL: to the Steam that is running
-  if [ $OS = linux ] && command -v steam >/dev/null 2>&1; then env -u LD_PRELOAD steam "$1" >/dev/null 2>&1 &
+  if command -v steam >/dev/null 2>&1; then env -u LD_PRELOAD steam "$1" >/dev/null 2>&1 &
   else steam_open "$1"; fi
 }
 
@@ -337,13 +329,8 @@ build_copy() {
 run_rimworld() {
   find_steam; find_rimworld; build_copy
   local exe config
-  if [ $OS = mac ]; then
-    exe=$(find "$COPY" -path '*.app/Contents/MacOS/*' -type f -perm -u+x | head -n 1)
-    config="$HOME/Library/Application Support/RimWorld/Config"
-  else
-    exe="$COPY/RimWorld"
-    config="${XDG_CONFIG_HOME:-$HOME/.config}/unity3d/Ludeon Studios/RimWorld by Ludeon Studios/Config"
-  fi
+  exe="$COPY/RimWorld"
+  config="${XDG_CONFIG_HOME:-$HOME/.config}/unity3d/Ludeon Studios/RimWorld by Ludeon Studios/Config"
   [ -x "$exe" ] || die "RimWorld's program wasn't found."
   # The game drops mods that it can't find from the list, so keep the list from before.
   [ -f "$config/ModsConfig.xml" ] && cp "$config/ModsConfig.xml" "$HOME_DIR/ModsConfig.backup.xml"
@@ -373,7 +360,7 @@ if [ "${1:-}" = --steam ]; then
 fi
 
 # Only past this point: what Steam starts above has no terminal and needs none.
-if [ $OS = linux ] && [ -z "${RWRP_IN_TERMINAL:-}" ] && [ ! -t 0 ] && [ ! -t 1 ] && [ -n "${DISPLAY:-}${WAYLAND_DISPLAY:-}" ]; then
+if [ -z "${RWRP_IN_TERMINAL:-}" ] && [ ! -t 0 ] && [ ! -t 1 ] && [ -n "${DISPLAY:-}${WAYLAND_DISPLAY:-}" ]; then
   SCRIPT=$(cd "$(dirname "$0")" && pwd)/${0##*/}
   open_terminal "$@" && exit 0
   popup "No terminal program was found. Open a terminal in this folder and run:  bash remote-play.sh"
@@ -456,7 +443,7 @@ if ! is_set; then
   write_options "$APP" "$(escape "$options")"
 fi
 
-if [ $OS = linux ] && missing_layouts; then
+if missing_layouts; then
   echo "RimWorld is given Steam's Gamepad layout, for when Steam Input is on."
   close_steam
   add_layouts

@@ -6,7 +6,7 @@ HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd); . "$HERE/env.sh"; cd "$HERE/
 tmp=$(mktemp -d); trap 'rm -rf -- "$tmp"' EXIT
 mkdir -p dist "$tmp/remote-play"
 cp -r "$DEV/game/Mods/SplitScreen" "$tmp/SplitScreen"
-cp remote-play/README.md remote-play/remote-play.sh remote-play/remote-play.ps1 remote-play/remote-play.cmd remote-play/remote-play.command "$tmp/remote-play/"
+cp remote-play/README.md remote-play/remote-play.sh remote-play/remote-play.ps1 remote-play/remote-play.cmd "$tmp/remote-play/"
 mod=$PWD/dist/rimworld-split-screen.zip; remote=$PWD/dist/rimworld-split-screen-remote-play.zip
 rm -f "$mod" "$remote"
 (cd "$tmp" && zip -qrX "$mod" SplitScreen && zip -qrX "$remote" remote-play)

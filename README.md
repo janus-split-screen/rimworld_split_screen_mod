@@ -16,6 +16,7 @@ The controls have been carefully thought out, so it plays as if the game is cont
 
 ## Requirements
 
+- Windows or Linux (including Steam Deck or SteamOS).
 - Rimworld 1.7.
 - [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077).
 
@@ -47,7 +48,7 @@ Rimworld doesn't allow you to do Remote Play, so we have a workaround that re-ro
 
 1. Download [Retrocycles](https://store.steampowered.com/app/1306180/) on Steam - it's free and only a few MB to download.
 2. Go to our GitHub releases and download `rimworld-split-screen-remote-play.zip`.
-3. Unpack it, and run the right script for your system: `remote-play.cmd` (Windows), `remote-play.sh` (Linux) or `remote-play.command` (macOS, where guests can't join yet). Rimworld launches.
+3. Unpack it, and run the right script for your system: `remote-play.cmd` (Windows) or `remote-play.sh` (Linux). Rimworld launches.
 4. In Shift+Tab, click Remote Play to invite a friend.
 
 More details are in the [Remote Play instructions](remote-play/README.md).
@@ -72,8 +73,6 @@ Try disabling Steam Input for Rimworld:
 1. In your Steam library, right click **Rimworld** and choose **Properties**.
 2. Open the **Controller** page.
 3. Set **Override for Rimworld** to **Disable Steam Input**.
-
-On a new computer with a PlayStation controller it worked with default settings, no changes.
 
 ### My controller needs Steam Input
 

@@ -1,13 +1,71 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Controllers / Split Screen</name>
-  <author>AMonkeyBoss</author>
+  <author>ilyaki</author>
   <modVersion>0.4.0</modVersion>
   <packageId>amonkeyboss.splitscreen</packageId>
   <supportedVersions><li>1.7</li></supportedVersions>
-  <description>Play RimWorld with a controller, alone or together. Full controller support for one player, and local split-screen co-op for up to four, with any mix of keyboard/mouse and controllers.
+  <description>RIMWORLD SPLIT-SCREEN / CONTROLLER MOD
 
-Press Start on a controller to play with it. Every further controller that presses Start is another player.</description>
+Do you want to play Rimworld with a controller? On the Steam Deck? With a friend in multiplayer? With all your mods and DLCs? Without desyncs?
+This is the mod for that.
+
+WHAT IS IT?
+
+This mod adds fully functional controller support to Rimworld. This works with essentially any UI, vanilla or modded.
+The controls have been carefully thought out, so it plays as if the game is controller native! Unlike the Steam controller-mouse emulation, this just works.
+
+SPLIT SCREEN MULTIPLAYER
+
+Plug in controllers, and split the screen. Input is flawless, and you can play together! Everyone plays inside the single Rimworld process, so there are no multiplayer desyncs to worry about, and it's compatible with all mods.
+You can even have one player using the keyboard/mouse, or everyone can use controllers.
+
+Want to play online? Steam Remote Play lets you do that - your friends can join online and stream the game.
+
+REQUIREMENTS
+
+Windows or Linux (including Steam Deck or SteamOS).
+
+HOW TO JOIN
+
+1. Load or start a colony.
+2. Press Start on a controller to join.
+(By default, the first controller controls the first player, who can also use keyboard/mouse. In mod options, you can set the first player to be keyboard/mouse only).
+
+Tip: if something in a window can't be reached with the controller, press the right stick to get a cursor.
+
+REMOTE PLAY ONLINE
+
+The mod adds local split-screen, but you can use Steam Remote Play to play online multiplayer. This shares your screen with a friend, letting them control one of the splits.
+Rimworld doesn't allow you to do Remote Play, so we have a workaround that re-routes Rimworld through a game that does.
+
+1. Download Retrocycles (https://store.steampowered.com/app/1306180/) on Steam - it's free and only a few MB to download.
+2. Go to our GitHub releases and download rimworld-split-screen-remote-play.zip.
+3. Unpack it, and run the right script for your system: remote-play.cmd (Windows) or remote-play.sh (Linux). Rimworld launches.
+4. In Shift+Tab, click Remote Play to invite a friend.
+
+More details are in the Remote Play instructions (the README in that download).
+
+FAQS
+
+Can I add or remove the mod on an existing save?
+Yes, on any save without issues.
+
+Controller input is buggy, or the game doesn't split screen
+Try disabling Steam Input for Rimworld:
+1. In your Steam library, right click Rimworld and choose Properties.
+2. Open the Controller page.
+3. Set Override for Rimworld to Disable Steam Input.
+On a new computer with a PlayStation controller it worked with default settings, no changes.
+
+My controller needs Steam Input
+If the above doesn't work and your controller needs Steam Input enabled (eg, PlayStation or Nintendo controllers):
+1. On the same Controller page, click Controller Configurator.
+2. Tick Use Steam Input Translation.
+3. If Using template is not set to gamepad, click it and choose Templates → Gamepad.
+
+Can I type in text boxes?
+Yes, press A in any vanilla or modded text box to open a small onscreen keyboard.</description>
   <modDependencies>
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li>
   </modDependencies>

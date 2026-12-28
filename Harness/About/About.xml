@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Split Screen Harness</name>
-  <author>AMonkeyBoss</author>
+  <author>ilyaki</author>
   <packageId>amonkeyboss.splitscreen.harness</packageId>
   <supportedVersions><li>1.7</li></supportedVersions>
   <description>Development only. Runs test snippets in the game.</description>

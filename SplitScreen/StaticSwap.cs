@@ -25,9 +25,10 @@ public static class StaticSwap {
         public override void Load(object o) { list.Clear(); if (o is object[] a) foreach (var x in a) list.Add(x); }
     }
 
-    private sealed class DictSlot(IDictionary dict) : Slot {
+    private sealed class DictSlot(IDictionary dict, bool startsEmpty) : Slot {
         public override object Save() { if (dict.Count == 0) return null; var l = new List<DictionaryEntry>(dict.Count); foreach (DictionaryEntry e in dict) l.Add(e); return l; }
         public override void Load(object o) { dict.Clear(); if (o is List<DictionaryEntry> l) foreach (var e in l) dict[e.Key] = e.Value; }
+        public override void Fresh() { if (startsEmpty) dict.Clear(); }
     }
 
     private sealed class SetSlot(HashSet<int> set) : Slot {
@@ -38,7 +39,10 @@ public static class StaticSwap {
     private static readonly List<Slot> slots = new();
 
     public static void Setup() {
-        All(typeof(GUI), "Material", "skin");
+        // The counter for the ids of named controls is everybody's, and each player has names of their own. Otherwise two players'
+        // text fields get the same id, share one cursor in the engine, and typing goes to the start of the text.
+        All(typeof(GUI), "Material", "skin", "nextNamedControlId");
+        One(typeof(UnityStubs.Internal.TextFocus), "ReadOnlyId");
         All(typeof(GUIUtility), "nextControlId", "stateObjects");
         All(typeof(TooltipHandler));
         All(typeof(Verse.Sound.MouseoverSounds)); // else every frame sounds like a new hover
@@ -61,7 +65,7 @@ public static class StaticSwap {
             if (!f.IsInitOnly) { slots.Add(new Field(f)); continue; }
             switch (f.GetValue(null)) {
                 case HashSet<int> s: slots.Add(new SetSlot(s)); break;
-                case IDictionary d: slots.Add(new DictSlot(d)); break;
+                case IDictionary d: slots.Add(new DictSlot(d, f.Name is "_nameToId" or "_idToName" or "_repeatedNameToId")); break;
                 case IList l when !l.IsFixedSize: slots.Add(new ListSlot(l)); break;
             }
         }
