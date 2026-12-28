@@ -1,0 +1,15 @@
+bin/
+obj/
+*.log
+*.user
+.vs/
+.idea/
+__pycache__/
+/ref/
+# Never commit game files
+*.dll
+*.rws
+Assets.zip
+/dist/
+/janus/*/payload/
+tools/local.env

@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>SplitScreenHarness</AssemblyName><RootNamespace>SplitScreenHarness</RootNamespace></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../SplitScreen/SplitScreen.csproj" Private="false" /></ItemGroup>
+</Project>

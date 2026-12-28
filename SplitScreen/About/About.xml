@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Controllers / Split Screen</name>
+  <author>AMonkeyBoss</author>
+  <modVersion>0.4.0</modVersion>
+  <packageId>amonkeyboss.splitscreen</packageId>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <description>Play RimWorld with a controller, alone or together. Full controller support for one player, and local split-screen co-op for up to four, with any mix of keyboard/mouse and controllers.
+
+Press Start on a controller to play with it. Every further controller that presses Start is another player.</description>
+  <modDependencies>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li>
+  </modDependencies>
+  <loadAfter><li>brrainz.harmony</li></loadAfter>
+</ModMetaData>
