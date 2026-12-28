@@ -66,21 +66,13 @@ Most mods should work. For mods that change the UI, we have tested a few for con
 
 Yes, on any save without issues.
 
-### Controller input is buggy, or the game doesn't split screen
+### Controller input is buggy, or the game doesn't split screen (this may happen on Steam Deck)
 
-Try disabling Steam Input for Rimworld:
+From Steam Library, right click Rimworld > Properties > Controller page.
+Click the "Controller Configurator" link button > Tick "Use Steam Input Translation".
+If "Using template" is not set to gamepad, click Templates > Gamepad.
 
-1. In your Steam library, right click **Rimworld** and choose **Properties**.
-2. Open the **Controller** page.
-3. Set **Override for Rimworld** to **Disable Steam Input**.
-
-### My controller needs Steam Input
-
-If the above doesn't work and your controller needs Steam Input enabled (eg, PlayStation or Nintendo controllers):
-
-1. On the same **Controller** page, click **Controller Configurator**.
-2. Tick **Use Steam Input Translation**.
-3. If **Using template** is not set to gamepad, click it and choose **Templates** → **Gamepad**.
+Alternatively, try disabling Steam Input for Rimworld by right clicking its library entry in Steam > Properties > Controller > Set Override for Rimworld to "Disable Steam Input".
 
 ### Can I type in text boxes?
 
