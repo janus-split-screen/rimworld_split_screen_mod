@@ -36,7 +36,7 @@ Want to play online? Steam Remote Play lets you do that - your friends can join 
 
 1. Load or start a colony.
 2. Press **Start** on a controller to join. 
-(By default, the first controller becomes the second player, with the first player being the keyboard/mouse. In mod options, you can set everyone to be a controller).
+(By default, the first controller controls the first player, who can also use keyboard/mouse. In mod options, you can set the first player to be keyboard/mouse only).
 
 Tip: if something in a window can't be reached with the controller, press the right stick to get a cursor.
 
