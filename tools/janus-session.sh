@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
 # Runs the Janus handler in janus/ in a real Janus session on an invisible screen: no sound, real controllers or real saves.
 # The Steam libraries are read-only in it, but for the Steam runtime, which locks its own files at every start.
-# Usage: PLAYERS=Ann,Bo [OPTIONS="key=value;..."] [SPARES=1] [STACKED=1] [PLAIN=1] janus-session.sh     after package-janus.sh
+# Usage: PLAYERS=Ann,Bo [OPTIONS="key=value;..."] [SPARES=1] [STACKED=1] [PLAIN=1] janus-session.sh     PLAIN=1 or after build.sh
 # ANSWER=back turns back at the handler's question before the launch. JANUS=folder for another Janus.
-# The harness is added and listens on port 29411. PLAIN=1 leaves it out, so that the payload is the one that is handed out.
+# The mod built here replaces the downloaded one, and the harness is added and listens on port 29411. PLAIN=1 leaves both as
+# they are handed out.
 # Player OWNER is the Steam account's own profile, with "real" saves in the test home. Controllers are pipes with the kernel's events.
 set -eu
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd); . "$HERE/env.sh"
@@ -15,11 +16,11 @@ trap '[ -n "${PID:-}" ] && kill "$PID" 2>/dev/null; rm -rf -- "$RUN"' EXIT; trap
 H=$DEV/janus-home; mkdir -p "$H/.local/share" "$H/.config/janus/games"; ln -sfn "$STEAM" "$H/.local/share/Steam"
 G=$H/.config/janus/games/rimworld; rm -rf -- "$G"; cp -r "$HERE/../janus/rimworld" "$G"
 if [ -z "${PLAIN:-}" ]; then
-  cp -r "$DEV/game/Mods/Harness" "$G/payload/Harness"
+  mkdir "$G/payload"; cp -r "$DEV/game/Mods/SplitScreen" "$DEV/game/Mods/Harness" "$G/payload/"
   cat >> "$G/handler.js" <<'EOF'
 ours.push("amonkeyboss.splitscreen.harness");
 const ready = Game.onMirrorReady, play = Game.play;
-Game.onMirrorReady = ctx => { ready(ctx); Janus.copy(Janus.payloadPath("Harness"), ctx.gameDir + "/Mods/Harness"); };
+Game.onMirrorReady = ctx => { ready(ctx); for (const m of ["SplitScreen", "Harness"]) Janus.copy(Janus.payloadPath(m), ctx.gameDir + "/Mods/" + m); };
 Game.play = ctx => { play(ctx); ctx.env.RWSS_PORT = "29411"; };
 EOF
 fi

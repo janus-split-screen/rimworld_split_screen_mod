@@ -11,5 +11,4 @@ __pycache__/
 *.rws
 Assets.zip
 /dist/
-/janus/*/payload/
 tools/local.env

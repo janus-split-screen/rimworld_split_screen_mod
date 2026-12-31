@@ -1,10 +1,12 @@
-// RimWorld 1.7, native Linux build. The game has no multiplayer; co-op comes from the Split Screen mod in
-// payload/ (its own project): up to four players in one colony in ONE game (Game.localMultiplayer), which
+// RimWorld 1.7, native Linux build. The game has no multiplayer; co-op comes from the Split Screen mod, which is
+// downloaded from its repository (newest release): up to four players in one colony in ONE game (Game.localMultiplayer), which
 // gets every player's controller and splits the screen itself.
 //
 // - The mod goes into the per-session mirror's Mods folder, never into the Steam install. An installed copy of
 //   it stays out of these sessions; the other mods in that folder are linked. Workshop mods come from Steam.
-// - It needs Harmony (Andreas Pardeike, MIT licence). If that isn't in the Mods folder, payload/ has a copy.
+// - It needs Harmony (Andreas Pardeike, MIT licence). If that isn't in the Mods folder, its newest release is
+//   downloaded too. Both are looked up at every launch and kept in ~/.local/share/janus/mods/; offline, the ones
+//   from last time are used.
 // - The game finds its folders beside the real path of the executable, so the mirror has a real copy of it.
 // - Only the Steam account's own profile sees the whole system. For the others the container hides everything but the
 //   game's folder, so the Workshop's folder is shared with them by name (STEAM_COMPAT_MOUNTS).
@@ -54,6 +56,42 @@ Game.launchMessage =
 const MOD = "amonkeyboss.splitscreen", HARMONY = "brrainz.harmony";
 const ours = [MOD];
 const base = p => p.split("/").pop();
+
+// A mod from the newest release of its repository: {repo, asset, the folder in that zip}. Returns the folder, unpacked.
+const DOWNLOADS = {
+  SplitScreen: {repo: "janus-split-screen/rimworld_split_screen_mod", asset: "rimworld-split-screen.zip", folder: "SplitScreen"},
+  Harmony: {repo: "pardeike/HarmonyRimWorld", asset: "HarmonyMod.zip", folder: "HarmonyMod"},
+};
+function fetchMod(ctx, name) {
+  const {repo, asset, folder} = DOWNLOADS[name];
+  const dir = ctx.profilesDir.replace(/\/profiles\/?$/, "") + `/mods/${ctx.appid}/${name}`, current = `${dir}/current.txt`;
+  const at = tag => `${dir}/${tag}/${folder}`, there = tag => Janus.exists(`${at(tag)}/About/About.xml`);
+  let have = Janus.exists(current) ? Janus.readFile(current).trim() : "";
+  if (!there(have)) have = "";
+  try {
+    const release = Janus.fetchJson(`https://api.github.com/repos/${repo}/releases/latest`, {timeout: 10});
+    const tag = release.tag_name;
+    if (tag === have) return at(have);
+    const file = release.assets.find(a => a.name === asset);
+    const opts = {label: `${name} ${tag}`}, sha = (file.digest || "").replace(/^sha256:/, "");
+    if (sha) opts.sha256 = sha;
+    const zip = `${dir}/${asset}`;
+    Janus.mkdir(dir);
+    Janus.download(file.browser_download_url, zip, opts);
+    Janus.remove(`${dir}/${tag}`, {force: true});
+    Janus.extract(zip, `${dir}/${tag}`);
+    Janus.remove(zip);
+    if (!there(tag)) throw new Error(`${asset} has no ${folder} mod in it.`);
+    Janus.writeFile(current, tag + "\n");
+    Janus.log(`${name} ${tag} downloaded`);
+    return at(tag);
+  } catch (e) {
+    if (!have)
+      throw new Error(`${name} couldn't be downloaded from github.com/${repo}: ${e.message} Check the internet connection.`);
+    Janus.warn(`Couldn't get a newer ${name}; using ${have}.`);
+    return at(have);
+  }
+}
 const DATA = ".config/unity3d/Ludeon Studios/RimWorld by Ludeon Studios";
 const dataDir = ctx => `${ctx.home}/${DATA}`;
 const ownerDir = `~/${DATA}`;           // the handler runs outside of the container, so this is always the real one
@@ -101,8 +139,8 @@ Game.onMirrorReady = function (ctx) {
     if (id === HARMONY) harmony = true;
     Janus.symlink(dir, `${mods}/${base(dir)}`);
   }
-  Janus.copy(Janus.payloadPath("SplitScreen"), `${mods}/SplitScreen`);
-  if (!harmony) Janus.copy(Janus.payloadPath("Harmony"), `${mods}/Harmony`);
+  Janus.copy(fetchMod(ctx, "SplitScreen"), `${mods}/SplitScreen`);
+  if (!harmony) Janus.copy(fetchMod(ctx, "Harmony"), `${mods}/Harmony`);
 };
 
 // The Workshop's folder, in the library that the game is in. Nothing else sets this variable.
