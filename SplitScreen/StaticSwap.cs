@@ -50,6 +50,16 @@ public static class StaticSwap {
         All(typeof(DragSliderManager));
         All(typeof(ReorderableWidget));
         All(typeof(DragAndDropWidget));
+        // What is being pressed, dragged or painted over. Otherwise another player who has the same thing on their screen
+        // ends the press, as their own button is up, and it never counts.
+        foreach (var f in new[] { "buttonInvisibleDraggable_activeControl", "buttonInvisibleDraggable_dragged", "buttonInvisibleDraggable_mouseStart",
+                     "checkboxPainting", "checkboxPaintingState", "sliderDraggingID", "draggingId", "curDragEnd",
+                     "dropdownPainting", "dropdownPainting_Payload", "dropdownPainting_Type", "dropdownPainting_Text", "dropdownPainting_Icon" }) One(typeof(Widgets), f);
+        One(typeof(RimWorld.MedicalCareUtility), "medicalCarePainting");
+        One(typeof(RimWorld.AreaAllowedGUI), "dragging");
+        foreach (var t in new[] { typeof(RimWorld.ActivityGizmo), typeof(RimWorld.GeneGizmo_ResourceHemogen), typeof(RimWorld.Gizmo_SetFuelLevel),
+                     typeof(RimWorld.MechCarrierGizmo), typeof(RimWorld.PsychicEntropyGizmo) }) One(t, "draggingBar");
+        One(typeof(RimWorld.TimeAssignmentSelector), "selectedAssignment"); // the schedule's brush
         All(typeof(RimWorld.TargetHighlighter)); // the arrows to what a message, letter or alert is about
         One(typeof(Messages), "mouseoverMessageIndex");
         All(typeof(RimWorld.OverlayDrawHandler)); // the power grid and the zones, for who has a tool for them
