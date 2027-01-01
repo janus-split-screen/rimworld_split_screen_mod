@@ -56,6 +56,7 @@ public sealed class Nav(Player player) {
     internal bool Scrolling;        // with the stick, right now
     internal Rect? Wide;            // a list that goes sideways, such as the research tree
     private float value, step, pushed = -1; // of the highlighted slider, and its value when it was last moved
+    private int push, pushWait, pushes;     // a push of a slider that hasn't changed its value yet: which way, see Nudge
     private readonly System.Runtime.CompilerServices.ConditionalWeakTable<Window, object> places = new(); // where the highlight was in a window
     private Window lastWindow; private bool lastGizmos;
     private int scrollTarget = -1, scrollTries, fresh;
@@ -236,6 +237,7 @@ public sealed class Nav(Player player) {
         }
         if (Scrolling && Focus != null && !same && focusClip.Contains(player.Pointer.Pos)) return; // a gap in the list: go on
         if (best >= 0) Put(Items[best]); else Focus = null;
+        Nudge();
     }
 
     private void Put(in Item it) {
@@ -257,6 +259,19 @@ public sealed class Nav(Player player) {
         return at;
     }
 
+    /// Some sliders have only a few values, and one step of the pointer still rounds to the same one. Then it goes on until the
+    /// value changes, or the bar ends: one push always does something.
+    private void Nudge() {
+        if (push == 0) return;
+        if (Focus is not { } f || FocusKind != Kind.Slider || focusId != 0 || value != pushed) { push = 0; return; }
+        if (--pushWait > 0) return; // the slider has to be drawn with the click, and its value told
+        float left = f.xMin + 6, right = f.xMax - 6, x = player.Pointer.Pos.x;
+        if (pushes-- <= 0 || (push > 0 ? x >= right : x <= left)) { push = 0; return; }
+        player.Pointer.Pos = new Vector2(Mathf.Clamp(x + push * step * (right - left), left, right), f.center.y);
+        player.Pointer.Tap(0);
+        pushWait = 4;
+    }
+
     public void Move(Window w, Vector2 dir) {  // y down
         if (Focus is not { } from) return;
         untouched = false;
@@ -270,6 +285,7 @@ public sealed class Nav(Player player) {
             pushed = value;
             player.Pointer.Pos = new Vector2(Mathf.Lerp(from.xMin + 6, from.xMax - 6, at + dir.x * step), from.center.y);
             player.Pointer.Tap(0);
+            push = (int) dir.x; pushWait = 4; pushes = 20;
             return;
         }
         if (FocusKind == Kind.End) {
@@ -690,8 +706,14 @@ internal static class Nav_Record {
     private static void Area(Rect rect, bool readOnly) { if (!readOnly) Nav.Record(rect, Nav.Kind.Text); }
 
     [HarmonyPrefix, HarmonyPatch(typeof(Widgets), nameof(Widgets.HorizontalSlider), typeof(Rect), typeof(float), typeof(float), typeof(float), typeof(bool), typeof(string), typeof(string), typeof(string), typeof(float))]
-    private static void Slider(Rect rect, float value, float min, float max, float roundTo) =>
+    private static void Slider(Rect rect, float value, float min, float max, bool middleAlignment, string label, float roundTo) {
+        // The game draws one with a label, or in the middle, lower than where it is told to. A click above it does nothing.
+        if (middleAlignment || !label.NullOrEmpty()) {
+            rect.y += Mathf.Round((rect.height - 10f) / 2f) + (label.NullOrEmpty() ? 0f : 5f);
+            rect.height = Mathf.Min(rect.height, 16f); // the bar itself, which some small windows only just have room for
+        }
         Nav.Record(rect, Nav.Kind.Slider, Mathf.InverseLerp(min, max, value), roundTo > 0 && max > min ? Mathf.Clamp(roundTo / (max - min), 0.02f, 1f) : 0.05f);
+    }
 
     /// Lists that are sorted by dragging only look for the mouse button themselves.
     [HarmonyPrefix, HarmonyPatch(typeof(ReorderableWidget), nameof(ReorderableWidget.Reorderable))]
