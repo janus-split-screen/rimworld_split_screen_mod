@@ -8,7 +8,7 @@ cd "$HERE/.."
 for m in SplitScreen Harness; do
   to="$DEV/game/Mods/$m"; mkdir -p "$to/Assemblies"
   cp -r --remove-destination "$m/About" "$to/"
-  if [ -d "$m/Defs" ]; then cp -r --remove-destination "$m/Defs" "$to/"; fi
+  for d in Defs Languages; do if [ -d "$m/$d" ]; then cp -r --remove-destination "$m/$d" "$to/"; fi; done
 done
 cp --remove-destination SplitScreen/bin/Release/SplitScreen.dll "$DEV/game/Mods/SplitScreen/Assemblies/"
 cp --remove-destination Harness/bin/Release/SplitScreenHarness.dll "$DEV/game/Mods/Harness/Assemblies/"

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SplitScreen_ModName>Χειριστήρια / Διαίρεση οθόνης</SplitScreen_ModName>
+  <SplitScreen_Player>Παίκτης {0}</SplitScreen_Player>
+  <SplitScreen_BtnA>Επιλογή, τοποθέτηση, επιβεβαίωση</SplitScreen_BtnA>
+  <SplitScreen_Back>Πίσω</SplitScreen_Back>
+  <SplitScreen_BtnX>Εντολή, δεξί κουμπί ποντικιού</SplitScreen_BtnX>
+  <SplitScreen_BtnY>Τροχός ενεργειών</SplitScreen_BtnY>
+  <SplitScreen_BtnLB>Προηγ. άποικος ή καρτέλα, περιστροφή</SplitScreen_BtnLB>
+  <SplitScreen_BtnRB>Επόμ. άποικος ή καρτέλα, περιστροφή</SplitScreen_BtnRB>
+  <SplitScreen_BtnSelect>Τροχός «Μετάβαση»</SplitScreen_BtnSelect>
+  <SplitScreen_BtnStart>Τροχός μενού, συμμετοχή</SplitScreen_BtnStart>
+  <SplitScreen_BtnLS>Κράτημα: εντολές σε ουρά, επιλογή περισσότερων</SplitScreen_BtnLS>
+  <SplitScreen_BtnRS>Κεντράρισμα στην επιλογή, ελεύθερος δείκτης σε παράθυρα</SplitScreen_BtnRS>
+  <SplitScreen_BtnUp>Στρατολόγηση, κράτημα: ανάληψη ελέγχου, πάνω</SplitScreen_BtnUp>
+  <SplitScreen_BtnDown>Παύση, κάτω</SplitScreen_BtnDown>
+  <SplitScreen_BtnLeft>Προηγ. αντικείμενο, περιστροφή, αριστερά</SplitScreen_BtnLeft>
+  <SplitScreen_BtnRight>Επόμ. αντικείμενο, περιστροφή, δεξιά</SplitScreen_BtnRight>
+  <SplitScreen_LStickClick>Πάτημα αριστερού μοχλού</SplitScreen_LStickClick>
+  <SplitScreen_RStickClick>Πάτημα δεξιού μοχλού</SplitScreen_RStickClick>
+  <SplitScreen_DUp>Σταυρός πάνω</SplitScreen_DUp>
+  <SplitScreen_DDown>Σταυρός κάτω</SplitScreen_DDown>
+  <SplitScreen_DLeft>Σταυρός αριστερά</SplitScreen_DLeft>
+  <SplitScreen_DRight>Σταυρός δεξιά</SplitScreen_DRight>
+  <SplitScreen_Cross>Χι</SplitScreen_Cross>
+  <SplitScreen_Circle>Κύκλος</SplitScreen_Circle>
+  <SplitScreen_Square>Τετράγωνο</SplitScreen_Square>
+  <SplitScreen_Triangle>Τρίγωνο</SplitScreen_Triangle>
+  <SplitScreen_ButtonsIntro>Διαλέξτε τι θα αλλάξετε και μετά πατήστε το κουμπί για αυτό στο χειριστήριο. Τα δύο αλλάζουν θέσεις.</SplitScreen_ButtonsIntro>
+  <SplitScreen_PressAButton>Πατήστε ένα κουμπί...</SplitScreen_PressAButton>
+  <SplitScreen_StandardLayout>Τυπική διάταξη</SplitScreen_StandardLayout>
+  <SplitScreen_ControllerButtons>Κουμπιά χειριστηρίου</SplitScreen_ControllerButtons>
+  <SplitScreen_ControllerButtonsMore>Κουμπιά χειριστηρίου...</SplitScreen_ControllerButtonsMore>
+  <SplitScreen_PutDown>Άφημα</SplitScreen_PutDown>
+  <SplitScreen_PickUp>Σήκωμα</SplitScreen_PickUp>
+  <SplitScreen_Show>Εμφάνιση</SplitScreen_Show>
+  <SplitScreen_Hide>Απόκρυψη</SplitScreen_Hide>
+  <SplitScreen_Page>Σελίδα</SplitScreen_Page>
+  <SplitScreen_Done>Τέλος</SplitScreen_Done>
+  <SplitScreen_Choose>Επιλογή</SplitScreen_Choose>
+  <SplitScreen_Close>Κλείσιμο</SplitScreen_Close>
+  <SplitScreen_More>Περισσότερα</SplitScreen_More>
+  <SplitScreen_Arrange>Τακτοποίηση</SplitScreen_Arrange>
+  <SplitScreen_Type>Πληκτρολόγηση</SplitScreen_Type>
+  <SplitScreen_Delete>Διαγραφή</SplitScreen_Delete>
+  <SplitScreen_Space>Κενό</SplitScreen_Space>
+  <SplitScreen_Capitals>Κεφαλαία</SplitScreen_Capitals>
+  <SplitScreen_Letters>Άλλα γράμματα</SplitScreen_Letters>
+  <SplitScreen_ChoosePlace>Επιλογή τοποθεσίας</SplitScreen_ChoosePlace>
+  <SplitScreen_Next>Επόμενο</SplitScreen_Next>
+  <SplitScreen_Cancel>Άκυρο</SplitScreen_Cancel>
+  <SplitScreen_Zoom>Ζουμ</SplitScreen_Zoom>
+  <SplitScreen_Select>Επιλογή</SplitScreen_Select>
+  <SplitScreen_Actions>Ενέργειες</SplitScreen_Actions>
+  <SplitScreen_Menu>Μενού</SplitScreen_Menu>
+  <SplitScreen_GoTo>Μετάβαση</SplitScreen_GoTo>
+  <SplitScreen_Buttons>Κουμπιά</SplitScreen_Buttons>
+  <SplitScreen_Press>Πάτημα</SplitScreen_Press>
+  <SplitScreen_RightClick>Δεξί κλικ</SplitScreen_RightClick>
+  <SplitScreen_Highlight>Επισήμανση</SplitScreen_Highlight>
+  <SplitScreen_Change>Αλλαγή</SplitScreen_Change>
+  <SplitScreen_Raise>Αύξηση προτεραιότητας</SplitScreen_Raise>
+  <SplitScreen_Lower>Μείωση προτεραιότητας</SplitScreen_Lower>
+  <SplitScreen_OnOff>Ενεργό, ανενεργό</SplitScreen_OnOff>
+  <SplitScreen_Set>Ορισμός</SplitScreen_Set>
+  <SplitScreen_Randomize>Τυχαία</SplitScreen_Randomize>
+  <SplitScreen_LeaveBehind>Να μείνει</SplitScreen_LeaveBehind>
+  <SplitScreen_TakeAlong>Να έρθει</SplitScreen_TakeAlong>
+  <SplitScreen_Person>Άτομο</SplitScreen_Person>
+  <SplitScreen_Tabs>Καρτέλες</SplitScreen_Tabs>
+  <SplitScreen_PreviousPage>Προηγούμενη σελίδα</SplitScreen_PreviousPage>
+  <SplitScreen_FreeCursor>Ελεύθερος δείκτης</SplitScreen_FreeCursor>
+  <SplitScreen_NextPerson>Επόμενο άτομο</SplitScreen_NextPerson>
+  <SplitScreen_StartGame>Έναρξη παιχνιδιού</SplitScreen_StartGame>
+  <SplitScreen_PagesHere>Σελίδες εδώ</SplitScreen_PagesHere>
+  <SplitScreen_Pages>Σελίδες</SplitScreen_Pages>
+  <SplitScreen_DoAttack>Ενέργεια, επίθεση</SplitScreen_DoAttack>
+  <SplitScreen_LetGo>Αποδέσμευση</SplitScreen_LetGo>
+  <SplitScreen_Target>Στόχευση</SplitScreen_Target>
+  <SplitScreen_PlaceDrag>Τοποθέτηση, κράτημα: σύρσιμο</SplitScreen_PlaceDrag>
+  <SplitScreen_Turn>Στροφή</SplitScreen_Turn>
+  <SplitScreen_Shape>Σχήμα</SplitScreen_Shape>
+  <SplitScreen_WholeVein>Κράτημα: όλη η φλέβα</SplitScreen_WholeVein>
+  <SplitScreen_PutAway>Άφημα</SplitScreen_PutAway>
+  <SplitScreen_BuildElse>Άλλο κτίσμα</SplitScreen_BuildElse>
+  <SplitScreen_SelectMore>Επιλογή περισσότερων</SplitScreen_SelectMore>
+  <SplitScreen_QueueOrder>Εντολή σε ουρά</SplitScreen_QueueOrder>
+  <SplitScreen_Order>Εντολή</SplitScreen_Order>
+  <SplitScreen_HoldQueue>Κράτημα: σε ουρά</SplitScreen_HoldQueue>
+  <SplitScreen_Draft>Στρατολόγηση</SplitScreen_Draft>
+  <SplitScreen_Undraft>Απόλυση</SplitScreen_Undraft>
+  <SplitScreen_HoldControl>{0}, κράτημα: έλεγχος</SplitScreen_HoldControl>
+  <SplitScreen_Details>Λεπτομέρειες</SplitScreen_Details>
+  <SplitScreen_Deselect>Αποεπιλογή</SplitScreen_Deselect>
+  <SplitScreen_Colonists>Άποικοι</SplitScreen_Colonists>
+  <SplitScreen_Resume>Συνέχεια</SplitScreen_Resume>
+  <SplitScreen_Pause>Παύση</SplitScreen_Pause>
+  <SplitScreen_ToButtons>Στα κουμπιά</SplitScreen_ToButtons>
+  <SplitScreen_ToTree>Στο δέντρο</SplitScreen_ToTree>
+  <SplitScreen_HoldAddQueue>Κράτημα: προσθήκη στην ουρά</SplitScreen_HoldAddQueue>
+  <SplitScreen_TakeControl>Ανάληψη ελέγχου</SplitScreen_TakeControl>
+  <SplitScreen_Speed>Ταχύτητα {0}</SplitScreen_Speed>
+  <SplitScreen_Cameras>Κάμερες</SplitScreen_Cameras>
+  <SplitScreen_Options>Ρυθμίσεις χειριστηρίου</SplitScreen_Options>
+  <SplitScreen_SwapSides>Αλλαγή πλευράς</SplitScreen_SwapSides>
+  <SplitScreen_ChangePlaces>Αλλαγή θέσεων</SplitScreen_ChangePlaces>
+  <SplitScreen_HideHelper>Απόκρυψη βοηθού</SplitScreen_HideHelper>
+  <SplitScreen_ShowHelper>Εμφάνιση βοηθού</SplitScreen_ShowHelper>
+  <SplitScreen_MouseWith1>Ποντίκι: στον παίκτη 1</SplitScreen_MouseWith1>
+  <SplitScreen_MouseOwn>Ποντίκι: χωριστός παίκτης</SplitScreen_MouseOwn>
+  <SplitScreen_LeaveGame>Έξοδος από το παιχνίδι</SplitScreen_LeaveGame>
+  <SplitScreen_PutPadAway>Άφημα χειριστηρίου</SplitScreen_PutPadAway>
+  <SplitScreen_ChangePlacesWith>Αλλαγή θέσης με</SplitScreen_ChangePlacesWith>
+  <SplitScreen_Home>Βάση</SplitScreen_Home>
+  <SplitScreen_MarkPlace>Σήμανση σημείου</SplitScreen_MarkPlace>
+  <SplitScreen_PlaceAt>Σημείο {0}, {1}</SplitScreen_PlaceAt>
+  <SplitScreen_EightEntries>Κάθε σελίδα του τροχού έχει οκτώ στοιχεία. Μέσα στον τροχό, πατήστε {0} για το ίδιο.</SplitScreen_EightEntries>
+  <SplitScreen_Up>Πάνω</SplitScreen_Up>
+  <SplitScreen_Down>Κάτω</SplitScreen_Down>
+  <SplitScreen_StandardArrangement>Τυπική σειρά</SplitScreen_StandardArrangement>
+  <SplitScreen_Moving>(μετακίνηση)</SplitScreen_Moving>
+  <SplitScreen_Hidden>(κρυφό)</SplitScreen_Hidden>
+  <SplitScreen_WaitingFor>Παύση: αναμονή για: {0}</SplitScreen_WaitingFor>
+  <SplitScreen_JoinedMouse>{0}: συμμετοχή με ποντίκι και πληκτρολόγιο</SplitScreen_JoinedMouse>
+  <SplitScreen_NoPadYet>{0}: δεν υπάρχει ακόμη χειριστήριο. Συνδέστε ένα ή πατήστε Start σε ένα ελεύθερο</SplitScreen_NoPadYet>
+  <SplitScreen_NoPadYetAlone>Δεν υπάρχει ακόμη χειριστήριο. Συνδέστε ένα ή πατήστε Start σε ένα ελεύθερο</SplitScreen_NoPadYetAlone>
+  <SplitScreen_PadLost>{0}: χάθηκε το χειριστήριο. Πατήστε Start σε ένα για συνέχεια</SplitScreen_PadLost>
+  <SplitScreen_PadLostAlone>Το χειριστήριο χάθηκε. Πατήστε Start σε ένα για συνέχεια</SplitScreen_PadLostAlone>
+  <SplitScreen_PressAnyToPlay>Πατήστε οποιοδήποτε κουμπί ενός χειριστηρίου για να παίξετε με αυτό.</SplitScreen_PressAnyToPlay>
+  <SplitScreen_PressStartToPlay>Πατήστε Start σε ένα χειριστήριο για να παίξετε με αυτό.</SplitScreen_PressStartToPlay>
+  <SplitScreen_Back_>{0}: επιστροφή</SplitScreen_Back_>
+  <SplitScreen_BackAlone>Το χειριστήριο επέστρεψε</SplitScreen_BackAlone>
+  <SplitScreen_Joined>{0}: συμμετοχή</SplitScreen_Joined>
+  <SplitScreen_JoinedAlone>Παίζετε με το χειριστήριο</SplitScreen_JoinedAlone>
+  <SplitScreen_MouseFull>{0}: έχει και το ποντίκι, επειδή υπάρχουν τέσσερα χειριστήρια</SplitScreen_MouseFull>
+  <SplitScreen_HasMouse>{0}: ποντίκι και πληκτρολόγιο</SplitScreen_HasMouse>
+  <SplitScreen_Left>{0}: αποχώρηση</SplitScreen_Left>
+  <SplitScreen_CantUnpause>{0}: δεν γίνεται συνέχεια όσο υπάρχει ανοιχτό παράθυρο</SplitScreen_CantUnpause>
+  <SplitScreen_CantUnpauseAlone>Δεν γίνεται συνέχεια όσο υπάρχει ανοιχτό παράθυρο</SplitScreen_CantUnpauseAlone>
+  <SplitScreen_PausedBy>{0}: παύση</SplitScreen_PausedBy>
+  <SplitScreen_Paused>Σε παύση</SplitScreen_Paused>
+  <SplitScreen_UnpausedBy>{0}: συνέχεια</SplitScreen_UnpausedBy>
+  <SplitScreen_Unpaused>Το παιχνίδι συνεχίζεται</SplitScreen_Unpaused>
+  <SplitScreen_SpeedBy>{0}: ταχύτητα {1}</SplitScreen_SpeedBy>
+  <SplitScreen_ChangedWith>{0}: άλλαξε θέση με {1}</SplitScreen_ChangedWith>
+  <SplitScreen_Controls>{0} ελέγχει ήδη: {1}</SplitScreen_Controls>
+  <SplitScreen_CamAutoBy>{0}, κάμερες: ένωση όταν είναι κοντά</SplitScreen_CamAutoBy>
+  <SplitScreen_CamSplitBy>{0}, κάμερες: πάντα χωριστά</SplitScreen_CamSplitBy>
+  <SplitScreen_CamTogetherBy>{0}, κάμερες: πάντα μαζί</SplitScreen_CamTogetherBy>
+  <SplitScreen_Intro>Πατήστε Start σε ένα χειριστήριο κατά το παιχνίδι για να παίξετε με αυτό. Κάθε επιπλέον χειριστήριο είναι ακόμη ένας παίκτης. Για να σταματήσετε, ανοίξτε τον τροχό μενού με Start.</SplitScreen_Intro>
+  <SplitScreen_CamerasIntro>Με πολλούς παίκτες, οι κάμερες όσων κοιτούν το ίδιο σημείο:</SplitScreen_CamerasIntro>
+  <SplitScreen_CamAuto>Ένωση όταν είναι κοντά, χωριστά όταν είναι μακριά</SplitScreen_CamAuto>
+  <SplitScreen_CamSplit>Πάντα χωριστά</SplitScreen_CamSplit>
+  <SplitScreen_CamTogether>Πάντα μαζί</SplitScreen_CamTogether>
+  <SplitScreen_FirstPad>Το πρώτο χειριστήριο που συμμετέχει:</SplitScreen_FirstPad>
+  <SplitScreen_IsPlayer1>είναι ο παίκτης 1, με ποντίκι και πληκτρολόγιο</SplitScreen_IsPlayer1>
+  <SplitScreen_IsPlayer2>είναι ο παίκτης 2, ο 1 έχει ποντίκι και πληκτρολόγιο</SplitScreen_IsPlayer2>
+  <SplitScreen_CursorSpeed>Ταχύτητα δείκτη: {0}</SplitScreen_CursorSpeed>
+  <SplitScreen_ViewSpeed>Ταχύτητα προβολής: {0}</SplitScreen_ViewSpeed>
+  <SplitScreen_ZoomSpeed>Ταχύτητα ζουμ: {0}</SplitScreen_ZoomSpeed>
+  <SplitScreen_ShowHints>Εμφάνιση λειτουργίας των κουμπιών αντί για τις καρτέλες κάτω</SplitScreen_ShowHints>
+  <SplitScreen_Settle>Ο δείκτης κουμπώνει σε ανθρώπους και ζώα</SplitScreen_Settle>
+  <SplitScreen_ThisMap>Τα LB και RB περνούν μόνο από τους αποίκους του τρέχοντος χάρτη</SplitScreen_ThisMap>
+  <SplitScreen_Background>Τα χειριστήρια λειτουργούν και όταν είναι ενεργό άλλο παράθυρο</SplitScreen_Background>
+  <SplitScreen_ArrangeWheel>Τακτοποίηση τροχού μενού...</SplitScreen_ArrangeWheel>
+  <SplitScreen_Players>Παίκτες:</SplitScreen_Players>
+  <SplitScreen_WithMouse>ποντίκι και πληκτρολόγιο</SplitScreen_WithMouse>
+  <SplitScreen_PadGone>το χειριστήριο χάθηκε</SplitScreen_PadGone>
+  <SplitScreen_WithPad>χειριστήριο</SplitScreen_WithPad>
+  <SplitScreen_Remove>Αφαίρεση</SplitScreen_Remove>
+  <SplitScreen_SteamInput>Το Χειριστήρια / Διαίρεση οθόνης δεν μπορεί να χρησιμοποιήσει το χειριστήριό σας. Μάλλον το Steam Input το μετατρέπει σε πληκτρολόγιο και ποντίκι.\n\nΚλείστε το RimWorld. Στο Steam, κάντε δεξί κλικ στο RimWorld, επιλέξτε Ιδιότητες και μετά Χειριστήριο. Έπειτα:\n\n- Ορίστε την παράκαμψη σε «Απενεργοποίηση Steam Input». Όχι για χειριστήρια PlayStation ή Nintendo στα Windows.\n\n- Ή κρατήστε το Steam Input και επιλέξτε τη διάταξη «Χειριστήριο».</SplitScreen_SteamInput>
+  <SplitScreen_DontShowAgain>Να μην εμφανιστεί ξανά</SplitScreen_DontShowAgain>
+  <SplitScreen_HelpDolly>Μετακινήστε την προβολή με τον δεξιό μοχλό, ή σπρώξτε με τον αριστερό τον δείκτη στην άκρη.\n\nΠατήστε τον δεξιό μοχλό για να πάτε στην επιλογή.</SplitScreen_HelpDolly>
+  <SplitScreen_HelpZoom>Μεγέθυνση: {0}. Σμίκρυνση: {1}.</SplitScreen_HelpZoom>
+  <SplitScreen_HelpWorld>Γυρίστε τον πλανήτη με τον δεξιό μοχλό. Μεγέθυνση: {0}. Σμίκρυνση: {1}.</SplitScreen_HelpWorld>
+  <SplitScreen_HelpPause>Πατήστε {0} για παύση ή συνέχεια.\n\nΜπορείτε να δίνετε εντολές σε παύση.</SplitScreen_HelpPause>
+  <SplitScreen_HelpTime>Μπορείτε να επιταχύνετε τον χρόνο: πατήστε {0} και διαλέξτε ταχύτητα στον τροχό μενού.</SplitScreen_HelpTime>
+  <SplitScreen_HelpDraft>Για άμεσο έλεγχο αποίκων στη μάχη, επιλέξτε τους και πατήστε {0} για στρατολόγηση. Μετά πατήστε {1} εκεί όπου θα πάνε ή σε όποιον θα επιτεθούν.\n\nΜην τους αφήνετε στρατολογημένους πολύ: δεν μπορούν να δουλέψουν, να φάνε ή να κοιμηθούν.</SplitScreen_HelpDraft>
+  <SplitScreen_HelpQueue>Για πολλές εντολές στη σειρά, κρατήστε πατημένο τον αριστερό μοχλό ({0}) ενώ πατάτε {1}.\n\nΑν τον κρατάτε ενώ πατάτε {2}, προστίθεται στην επιλογή.</SplitScreen_HelpQueue>
+  <SplitScreen_HelpPad>Με χειριστήριο: όπου γράφει «κλικ», πατήστε {0}. Όπου γράφει «δεξί κλικ» ή «αριστερή σκανδάλη», πατήστε {1}.</SplitScreen_HelpPad>
+  <SplitScreen_HintsMore>Οδηγός κουμπιών στην κάτω μπάρα...</SplitScreen_HintsMore>
+  <SplitScreen_HintsLayout>Πού εμφανίζεται η βοήθεια της κάτω μπάρας:</SplitScreen_HintsLayout>
+  <SplitScreen_HintsPerPlayer>Κάτω από κάθε παίκτη</SplitScreen_HintsPerPlayer>
+  <SplitScreen_HintsShared>Μία κοινή μπάρα</SplitScreen_HintsShared>
+  <SplitScreen_HintsRows>Μια γραμμή σε όλο το πλάτος ανά παίκτη</SplitScreen_HintsRows>
+  <SplitScreen_HintsSharedNote>Αυτές οι δύο απαιτούν δύο παίκτες δίπλα δίπλα.</SplitScreen_HintsSharedNote>
+  <SplitScreen_EnglishText>Απενεργοποίηση μεταφράσεων αυτού του mod (αγγλικά)</SplitScreen_EnglishText>
+  <SplitScreen_ItemOptions>Επιλογές</SplitScreen_ItemOptions>
+  <SplitScreen_ChangeMaterial>Αλλαγή υλικού</SplitScreen_ChangeMaterial>
+  <SplitScreen_ScrollBuild>Κύλιση στο ψηλό μενού κατασκευής, ώστε να μην καλύπτει την οθόνη</SplitScreen_ScrollBuild>
+  <SplitScreen_HideUnfound>Κατά την αναζήτηση στο μενού κατασκευής, απόκρυψη όσων δεν ταιριάζουν αντί για γκριζάρισμα</SplitScreen_HideUnfound>
+  <SplitScreen_RemoveMark>Αφαίρεση σημαδιού</SplitScreen_RemoveMark>
+  <SplitScreen_TabsButton>Καρτέλες που περνούν τα {0} και {1}...</SplitScreen_TabsButton>
+  <SplitScreen_TabsIntro>Τα {0} και {1} πηγαίνουν από την ανοιχτή καρτέλα στην επόμενη επιλεγμένη.</SplitScreen_TabsIntro>
+</LanguageData>

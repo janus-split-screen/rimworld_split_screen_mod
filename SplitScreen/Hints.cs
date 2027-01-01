@@ -1,9 +1,12 @@
 using System.Collections.Generic;
+using System.Linq;
 using System.Text.RegularExpressions;
 using HarmonyLib;
 using RimWorld;
 using UnityEngine;
 using Verse;
+
+using static SplitScreen.Lang;
 
 namespace SplitScreen;
 
@@ -17,71 +20,72 @@ public static class Hints {
     private static void Collect(Player p) {
         list.Clear();
         if (p.Wheel is { } wheel) {
-            if (wheel.Arranging) { Add(wheel.Carrying ? "Put down" : "Pick up", Btn.A); if (!wheel.Carrying) Add(wheel.Current?.Hidden == true ? "Show" : "Hide", Btn.X); Add("Page", Btn.LB, Btn.RB); Add("Done", Btn.B); return; }
-            Add("Choose", Btn.A); Add("Close", Btn.B);
-            if (wheel.Pages > 1) Add("More", Btn.LB, Btn.RB);
-            if (wheel.Owner != null) Add("Arrange", Btn.Y);
+            if (wheel.Arranging) { Add(wheel.Carrying ? T("PutDown") : T("PickUp"), Btn.A); if (!wheel.Carrying) Add(wheel.Current?.Hidden == true ? T("Show") : T("Hide"), Btn.X); Add(T("Page"), Btn.LB, Btn.RB); Add(T("Done"), Btn.B); return; }
+            Add(T("Choose"), Btn.A); Add(T("Close"), Btn.B);
+            if (wheel.Pages > 1) Add(T("More"), Btn.LB, Btn.RB);
+            if (wheel.Owner != null) Add(T("Arrange"), Btn.Y);
+            if (wheel.Current?.Remove != null) Add(T("RemoveMark"), Btn.Y);
             return;
         }
-        if (p.Typing != null) { Add("Type", Btn.A); Add("Delete", Btn.X); Add("Space", Btn.Y); Add("Capitals", Btn.LB); Add("Done", Btn.B); return; }
+        if (p.Typing != null) { Add(T("Type"), Btn.A); Add(T("Delete"), Btn.X); Add(T("Space"), Btn.Y); Add(p.Typing.ShiftName, Btn.LB); if (p.Typing.Pages > 1) Add(T("Letters"), Btn.RB); Add(T("Done"), Btn.B); return; }
         bool playing = Verse.Current.ProgramState == ProgramState.Playing;
         var window = p.Nav.Target();
-        if (p == Whole.P && p.Free && playing && Find.TilePicker.Active) { Add("Choose place", Btn.A); Add("Next", Btn.Start); Add("Cancel", Btn.B); Add("Zoom", Btn.LT, Btn.RT); return; }
+        if (p == Whole.P && p.Free && playing && Find.TilePicker.Active) { Add(T("ChoosePlace"), Btn.A); Add(T("Next"), Btn.Start); Add(T("Cancel"), Btn.B); Add(T("Zoom"), Btn.LT, Btn.RT); return; }
         if (p == Whole.P && p.Free) {
-            Add(window is Page_SelectStartingSite ? "Choose place" : "Select", Btn.A);
-            if (playing) { Add("Actions", Btn.Y); Add("Back", Btn.B); Add("Menu", Btn.Start); Add("Go to", Btn.Select); }
-            else { Add("Next", Btn.Start); Add("Buttons", Btn.Up, Btn.Down); Add("Back", Btn.B); }
-            Add("Zoom", Btn.LT, Btn.RT);
+            Add(window is Page_SelectStartingSite ? T("ChoosePlace") : T("Select"), Btn.A);
+            if (playing) { Add(T("Actions"), Btn.Y); Add(T("Back"), Btn.B); Add(T("Menu"), Btn.Start); Add(T("GoTo"), Btn.Select); }
+            else { Add(T("Next"), Btn.Start); Add(T("Buttons"), Btn.Up, Btn.Down); Add(T("Back"), Btn.B); }
+            Add(T("Zoom"), Btn.LT, Btn.RT);
             return;
         }
         if (window != null && window == p.FreeIn) {
-            Add("Press", Btn.A); Add("Right click", Btn.X); Add("Back", Btn.B);
-            if (!p.Nav.Nothing(window)) Add("Highlight", Btn.RS);
-            if (playing) Add("Menu", Btn.Start);
+            Add(T("Press"), Btn.A); Add(T("RightClick"), Btn.X); Add(T("Back"), Btn.B);
+            if (!p.Nav.Nothing(window)) Add(T("Highlight"), Btn.RS);
+            if (playing) Add(T("Menu"), Btn.Start);
             return;
         }
         if (p.Mode == PadMode.Window) {
             switch (p.Nav.FocusKind) {
-                case Nav.Kind.Slider or Nav.Kind.End: Add("Change", Btn.Left, Btn.Right); break;
-                case Nav.Kind.Text: Add("Type", Btn.A); break;
-                case Nav.Kind.Cell: if (window is MainTabWindow_Work) { if (Find.PlaySettings.useWorkPriorities) { Add("Raise priority", Btn.A); Add("Lower priority", Btn.X); } else Add("On, off", Btn.A); } else Add("Set", Btn.A); break;
-                default: Add("Choose", Btn.A); break;
+                case Nav.Kind.Slider or Nav.Kind.End: Add(T("Change"), Btn.Left, Btn.Right); break;
+                case Nav.Kind.Text: Add(T("Type"), Btn.A); break;
+                case Nav.Kind.Cell: if (window is MainTabWindow_Work) { if (Find.PlaySettings.useWorkPriorities) { Add(T("Raise"), Btn.A); Add(T("Lower"), Btn.X); } else Add(T("OnOff"), Btn.A); } else Add(T("Set"), Btn.A); break;
+                default: Add(T("Choose"), Btn.A); break;
             }
             Research.Hints(p, window, (text, b) => list.Add((b, text)));
             if (window is Page_ConfigureStartingPawns page) {
-                Add("Randomize", Btn.Y); Add(page.curPawnIndex < Find.GameInitData.startingPawnCount ? "Leave behind" : "Take along", Btn.X); Add("Person", Btn.LB, Btn.RB);
+                Add(T("Randomize"), Btn.Y); Add(page.curPawnIndex < Find.GameInitData.startingPawnCount ? T("LeaveBehind") : T("TakeAlong"), Btn.X); Add(T("Person"), Btn.LB, Btn.RB);
             }
-            if (window is IInspectPane) { Add("Tabs", Btn.LB, Btn.RB); Add("Actions", Btn.Y); }
-            if (window != null) { Add(window is Page ? "Previous page" : "Back", Btn.B); if (window is not FloatMenu) Add("Free cursor", Btn.RS); }
-            if (window is IInspectPane && sel1(p)) Add("Next person", Btn.LS);
-            if (!playing && window is Page) Add(window is Page_ConfigureStartingPawns ? "Start the game" : "Next", Btn.Start);
-            if (p.Nav.Tabs.Count > 1 && window is not Page_ConfigureStartingPawns) { if (window is MainTabWindow or IInspectPane) Add("Pages in here", Btn.LT, Btn.RT); else Add("Pages", Btn.LB, Btn.RB); }
-            if (playing) Add("Menu", Btn.Start);
+            if (window is IInspectPane) { Add(T("Tabs"), Btn.LB, Btn.RB); Add(T("Actions"), Btn.Y); }
+            if (window != null) { Add(window is Page ? T("PreviousPage") : T("Back"), Btn.B); if (window is not FloatMenu) Add(T("FreeCursor"), Btn.RS); }
+            if (window is IInspectPane && sel1(p)) Add(T("NextPerson"), Btn.LS);
+            if (!playing && window is Page) Add(window is Page_ConfigureStartingPawns ? T("StartGame") : T("Next"), Btn.Start);
+            if (p.Nav.Tabs.Count > 1 && window is not Page_ConfigureStartingPawns) { if (window is MainTabWindow or IInspectPane) Add(T("PagesHere"), Btn.LT, Btn.RT); else Add(T("Pages"), Btn.LB, Btn.RB); }
+            if (playing) Add(T("Menu"), Btn.Start);
             return;
         }
         if (p.Ui == null) return;
         var tool = p.Ui.mapUI.designatorManager.SelectedDesignator; var sel = p.Ui.mapUI.selector;
-        if (p.Steered != null) { Add("Do, attack", Btn.X); Add("Let go", Btn.B); Add("Actions", Btn.Y); Add("Next person", Btn.LB, Btn.RB); }
-        else if (p.Ui.mapUI.targeter.IsTargeting) { Add("Target", Btn.A); Add("Cancel", Btn.B); }
+        if (p.Steered != null) { Add(T("DoAttack"), Btn.X); Add(T("LetGo"), Btn.B); Add(T("Actions"), Btn.Y); Add(T("NextPerson"), Btn.LB, Btn.RB); }
+        else if (p.Ui.mapUI.targeter.IsTargeting) { Add(T("Target"), Btn.A); Add(T("Cancel"), Btn.B); }
         else if (tool != null) {
-            Add("Place, hold to drag", Btn.A);
-            if (Pads.Turns(tool)) Add("Turn", Btn.LB, Btn.RB); else if (Pads.Shapes(tool)) Add("Shape", Btn.LB, Btn.RB);
-            if (tool is Designator_Mine && VeinKey) Add("Hold: whole vein", Btn.LS);
-            Add("Put away", Btn.B);
-            if (Pads.Building(p)) Add("Build something else", Btn.Y);
+            Add(T("PlaceDrag"), Btn.A);
+            if (Pads.Turns(tool)) Add(T("Turn"), Btn.LB, Btn.RB); else if (Pads.Shapes(tool)) Add(T("Shape"), Btn.LB, Btn.RB);
+            if (tool is Designator_Mine && VeinKey) Add(T("WholeVein"), Btn.LS);
+            Add(T("PutAway"), Btn.B);
+            if (p != Whole.P) Add(T("ItemOptions"), Btn.Y);
         } else {
             bool ours = false, drafted = false;
             foreach (var o in sel.SelectedObjects) if (o is Pawn q && Pads.Drafts(q)) { ours = true; drafted |= q.Drafted; }
             bool more = p.Pointer.Mods == EventModifiers.Shift;
-            Add(more ? "Select more" : "Select", Btn.A);
-            if (ours) { Add(more ? "Queue order" : "Order", Btn.X); if (!more) Add("Hold to queue", Btn.LS); }
-            if (p.Commands.Count > 0) Add("Actions", Btn.Y);
-            if (ours) Add((drafted ? "Undraft" : "Draft") + (sel.SingleSelectedThing is Pawn who && Steer.Can(who) ? ", hold: take control" : ""), Btn.Up);
-            if (sel.NumSelected > 0) { Add("Details", Btn.Left); Add("Deselect", Btn.B); }
+            Add(more ? T("SelectMore") : T("Select"), Btn.A);
+            if (ours) { Add(more ? T("QueueOrder") : T("Order"), Btn.X); if (!more) Add(T("HoldQueue"), Btn.LS); }
+            if (p.Commands.Count > 0) Add(T("Actions"), Btn.Y);
+            if (ours) Add(sel.SingleSelectedThing is Pawn who && Steer.Can(who) ? T("HoldControl", T(drafted ? "Undraft" : "Draft")) : T(drafted ? "Undraft" : "Draft"), Btn.Up);
+            if (sel.NumSelected > 0) { Add(T("Details"), Btn.Left); Add(T("Deselect"), Btn.B); }
         }
-        Add("Menu", Btn.Start); Add("Go to", Btn.Select); if (p.Steered == null && !Pads.Turns(tool) && !Pads.Shapes(tool)) Add("Colonists", Btn.LB, Btn.RB);
-        Add(Find.TickManager.Paused ? "Go on" : "Pause", Btn.Down);
-        Add("Zoom", Btn.LT, Btn.RT);
+        Add(T("Menu"), Btn.Start); Add(T("GoTo"), Btn.Select); if (p.Steered == null && !Pads.Turns(tool) && !Pads.Shapes(tool)) Add(T("Colonists"), Btn.LB, Btn.RB);
+        Add(Find.TickManager.Paused ? T("Resume") : T("Pause"), Btn.Down);
+        Add(T("Zoom"), Btn.LT, Btn.RT);
     }
 
     /// Mine Sight marks a whole vein while a key is held, which is Shift unless somebody has changed it.
@@ -108,45 +112,186 @@ public static class Hints {
 
     public static bool For(Player p) => p?.Pad != null && Settings.Cur.hints;
 
+    /// Letters and buttons of one size, and over how many lines.
+    private readonly record struct Fit(int Font, float Glyph, float Gap, int Lines);
+    // Smaller until it all fits: first on one line, then on two in the same height.
+    private static readonly Fit[] fits = { new(14, 22, 18, 1), new(14, 22, 10, 1), new(12, 22, 10, 1), new(13, 16, 10, 2), new(12, 15, 8, 2), new(11, 14, 8, 2) };
+    private static readonly Fit[] halves = { new(13, 16, 14, 1), new(12, 15, 10, 1), new(11, 14, 8, 1) }; // a line of half the height
+
+    private const float Height = 35, Between = 30;
+
+    /// What each player was last told, for the bars that show more than one player's.
+    private static readonly Dictionary<Player, (int frame, List<(Btn[] b, string text)> list)> told = new();
+
+    /// Whether the bar reaches over both players: it takes two of them next to each other.
+    public static bool Spanning => Settings.Cur.hintLayout != HintLayout.PerPlayer && Verse.Current.ProgramState == ProgramState.Playing
+        && Split.Players.Count == 2 && Split.Players[0].Region.y == Split.Players[1].Region.y && For(Split.Players[0]) && For(Split.Players[1]);
+
     public static void Draw(Player p) {
         if (!For(p) || Event.current.type != EventType.Repaint) return;
         if (Verse.Current.ProgramState == ProgramState.Playing && (Verse.Current.Game?.World == null || p != Whole.P && !Find.Maps.Contains(p.Map))) return; // the last frame of a game that is being left
         if (p.Wheel == null && p.Mode == PadMode.Window && p.Nav.Target() is { } open) { if (open is IInspectPane about) PaneTabs(p, about); else if (open is MainTabWindow tab) Header(p, tab); }
         Collect(p);
+        told[p] = (Time.frameCount, new(list));
+        if (Spanning && p != Whole.P) {
+            Player one = Split.Players[0], two = Split.Players[1];
+            if (told.TryGetValue(one, out var a) && told.TryGetValue(two, out var b) && Time.frameCount - a.frame < 3 && Time.frameCount - b.frame < 3) {
+                float across = Split.FullW / Prefs.UIScale;
+                var whole = new Rect(-p.Region.x / Prefs.UIScale, UI.screenHeight - Height, across, Height); // each draws their part of it
+                if (Settings.Cur.hintLayout == HintLayout.Rows) Rows(whole, (one, a.list), (two, b.list));
+                else Shared(whole, (one, a.list), (two, b.list));
+                Done();
+                return;
+            }
+        }
         if (list.Count == 0) return;
-        const float g = 22, gap = 18; float room = UI.screenWidth - 16, w = 0; int n = 0;
-        Text.Font = GameFont.Small;
-        foreach (var (b, text) in list) { float one = Width(b, text, g); if (w + one > room) break; w += one + gap; n++; }
-        w -= gap;
+        var columns = new List<(Player who, List<(Btn[] b, string text)> items)> { (p, new(list)) };
+        var fit = Choose(columns, UI.screenWidth - 16);
+        float w = Total(columns, fit);
         // Where the mouse has its tabs. Without those, only as wide as needed.
         bool bar = Verse.Current.ProgramState == ProgramState.Playing;
-        var r = bar ? new Rect(0, UI.screenHeight - 35, UI.screenWidth, 35) : new Rect((UI.screenWidth - w) / 2 - 14, UI.screenHeight - (Whole.World ? 103 : 43), w + 28, 35); // over the planet, the page has its buttons there
-        GUI.color = new Color(0.08f, 0.09f, 0.11f, 0.94f); GUI.DrawTexture(r, BaseContent.WhiteTex);
-        GUI.color = p.Color with { a = 0.8f }; GUI.DrawTexture(new Rect(r.x, r.y, r.width, 2), BaseContent.WhiteTex);
-        float x = bar ? (UI.screenWidth - w) / 2 : r.x + 14, y = r.y + (35 - g) / 2 + 1;
-        for (int i = 0; i < n; i++) {
-            var (b, text) = list[i];
-            foreach (var one in b) { float bw = Wide(p, one) ? g * 1.6f : g; Glyph(p, one, new Rect(x, y, bw, g)); x += bw + 3; }
-            GUI.color = new Color(0.92f, 0.92f, 0.92f); Text.Font = GameFont.Small; Text.Anchor = TextAnchor.MiddleLeft;
-            float tw = Text.CalcSize(text).x;
-            Widgets.Label(new Rect(x + 2, r.y + 2, tw + 8, 33), text);
-            x += tw + 2 + gap;
-        }
-        GUI.color = Color.white; Text.Anchor = TextAnchor.UpperLeft;
+        var r = bar ? new Rect(0, UI.screenHeight - Height, UI.screenWidth, Height) : new Rect((UI.screenWidth - w) / 2 - 14, UI.screenHeight - (Whole.World ? 103 : 43), w + 28, Height); // over the planet, the page has its buttons there
+        Back(r);
+        Top(r.x, r.y, r.width, p.Color);
+        Columns(columns, fit, bar ? (UI.screenWidth - w) / 2 : r.x + 14, r.y);
+        Done();
+    }
 
-        float Width(Btn[] b, string text, float size) { float s = Text.CalcSize(text).x + 2; foreach (var one in b) s += (Wide(p, one) ? size * 1.6f : size) + 3; return s; }
+    private static void Done() { GUI.color = Color.white; Text.Font = GameFont.Small; Text.Anchor = TextAnchor.UpperLeft; }
+
+    private static void Back(Rect r) { GUI.color = new Color(0.08f, 0.09f, 0.11f, 0.94f); GUI.DrawTexture(r, BaseContent.WhiteTex); }
+    private static void Top(float x, float y, float w, Color c) { GUI.color = c with { a = 0.8f }; GUI.DrawTexture(new Rect(x, y, w, 2), BaseContent.WhiteTex); }
+
+    /// One bar for both: what they have in common stands once, in the middle.
+    private static void Shared(Rect r, (Player who, List<(Btn[] b, string text)> items) one, (Player who, List<(Btn[] b, string text)> items) two) {
+        static bool Same((Btn[] b, string text) x, (Btn[] b, string text) y) => x.text == y.text && x.b.SequenceEqual(y.b);
+        var both = one.items.FindAll(x => two.items.Exists(y => Same(x, y)));
+        var columns = new List<(Player who, List<(Btn[] b, string text)> items)> {
+            (one.who, one.items.FindAll(x => !both.Exists(y => Same(x, y)))), (null, both), (two.who, two.items.FindAll(x => !both.Exists(y => Same(x, y)))) };
+        columns.RemoveAll(c => c.items.Count == 0);
+        var fit = Choose(columns, r.width - 16);
+        float x = r.x + (r.width - Total(columns, fit)) / 2, from = r.x;
+        Back(r);
+        for (int i = 0; i < columns.Count; i++) {
+            var (who, items) = columns[i];
+            float w = Wide(who ?? one.who, items, fit), to = i == columns.Count - 1 ? r.xMax : x + w + Between / 2;
+            Top(from, r.y, to - from, who?.Color ?? Color.gray);
+            if (i > 0) { GUI.color = new Color(1, 1, 1, 0.3f); GUI.DrawTexture(new Rect(from, r.y + 7, 1, r.height - 12), BaseContent.WhiteTex); }
+            Column(who ?? one.who, items, fit, x, r.y);
+            x += w + Between; from = to;
+        }
+    }
+
+    /// A line for each player, over the whole width.
+    private static void Rows(Rect r, params (Player who, List<(Btn[] b, string text)> items)[] rows) {
+        Back(r);
+        float h = (r.height - 2) / rows.Length, name = 0;
+        foreach (var (who, _) in rows) name = Mathf.Max(name, Style(13, TextAnchor.MiddleLeft).CalcSize(new GUIContent(who.Name)).x);
+        for (int i = 0; i < rows.Length; i++) {
+            var (who, all) = rows[i];
+            float y = r.y + 2 + i * h, room = r.width - name - 32;
+            var items = new List<(Btn[] b, string text)>(all); var fit = halves[0];
+            foreach (var f in halves) { fit = f; if (Wide(who, items, f) <= room) break; }
+            while (items.Count > 1 && Wide(who, items, fit) > room) items.RemoveAt(items.Count - 1);
+            GUI.color = who.Color; GUI.Label(new Rect(r.x + 8, y, name + 4, h), who.Name, Style(13, TextAnchor.MiddleLeft));
+            GUI.DrawTexture(new Rect(r.x, y, 4, h - 1), BaseContent.WhiteTex);
+            Line(who, items, fit, r.x + name + 24 + (room - Wide(who, items, fit)) / 2, y, h);
+        }
+        Top(r.x, r.y, r.width, Color.gray);
+    }
+
+    private static readonly Dictionary<(int, TextAnchor), GUIStyle> styles = new();
+
+    /// The game's small letters at any size.
+    private static GUIStyle Style(int size, TextAnchor anchor) {
+        if (!styles.TryGetValue((size, anchor), out var s))
+            styles[(size, anchor)] = s = new GUIStyle(Text.fontStyles[1]) { fontSize = size, alignment = anchor, wordWrap = false, clipping = TextClipping.Overflow, contentOffset = Vector2.zero };
+        return s;
+    }
+
+    private static float Across(Player who, Btn b, float glyph) => Wide(who, b) ? glyph * (glyph < 20 ? 1.8f : 1.6f) : glyph;
+
+    private static float One(Player who, (Btn[] b, string text) item, Fit fit) {
+        float w = Style(fit.Font, TextAnchor.MiddleLeft).CalcSize(new GUIContent(item.text)).x + 2;
+        foreach (var b in item.b) w += Across(who, b, fit.Glyph) + 3;
+        return w;
+    }
+
+    private static float Length(Player who, List<(Btn[] b, string text)> items, Fit fit, int from, int to) {
+        float w = -fit.Gap;
+        for (int i = from; i < to; i++) w += One(who, items[i], fit) + fit.Gap;
+        return Mathf.Max(0, w);
+    }
+
+    /// Where the second line begins: wherever the longer of the two is shortest. The order stays.
+    private static int Break(Player who, List<(Btn[] b, string text)> items, Fit fit) {
+        if (fit.Lines == 1 || items.Count < 2) return items.Count;
+        int best = items.Count; float least = float.MaxValue;
+        for (int k = 1; k < items.Count; k++) {
+            float w = Mathf.Max(Length(who, items, fit, 0, k), Length(who, items, fit, k, items.Count));
+            if (w < least) { least = w; best = k; }
+        }
+        return best;
+    }
+
+    private static float Wide(Player who, List<(Btn[] b, string text)> items, Fit fit) {
+        int k = Break(who, items, fit);
+        return Mathf.Max(Length(who, items, fit, 0, k), Length(who, items, fit, k, items.Count));
+    }
+
+    private static float Total(List<(Player who, List<(Btn[] b, string text)> items)> columns, Fit fit) {
+        float w = (columns.Count - 1) * Between;
+        foreach (var (who, items) in columns) w += Wide(who ?? Split.Players[0], items, fit);
+        return w;
+    }
+
+    /// The largest that fits. If nothing does, the least important ones go, off the longest part.
+    private static Fit Choose(List<(Player who, List<(Btn[] b, string text)> items)> columns, float room) {
+        foreach (var f in fits) if (Total(columns, f) <= room) return f;
+        var fit = fits[fits.Length - 1];
+        while (Total(columns, fit) > room) {
+            var (who, items) = columns.OrderByDescending(c => c.items.Count).First();
+            if (items.Count <= 1) break;
+            items.RemoveAt(items.Count - 1);
+        }
+        return fit;
+    }
+
+    private static void Columns(List<(Player who, List<(Btn[] b, string text)> items)> columns, Fit fit, float x, float top) {
+        foreach (var (who, items) in columns) { Column(who, items, fit, x, top); x += Wide(who, items, fit) + Between; }
+    }
+
+    /// One or two lines in the height of the bar, centred under each other.
+    private static void Column(Player who, List<(Btn[] b, string text)> items, Fit fit, float x, float top) {
+        int k = Break(who, items, fit);
+        if (k == items.Count) { Line(who, items, fit, x + (Wide(who, items, fit) - Length(who, items, fit, 0, k)) / 2, top + 2, Height - 2); return; }
+        float w = Wide(who, items, fit), h = (Height - 2) / 2;
+        Line(who, items.GetRange(0, k), fit, x + (w - Length(who, items, fit, 0, k)) / 2, top + 2, h);
+        Line(who, items.GetRange(k, items.Count - k), fit, x + (w - Length(who, items, fit, k, items.Count)) / 2, top + 2 + h, h);
+    }
+
+    private static void Line(Player who, List<(Btn[] b, string text)> items, Fit fit, float x, float y, float h) {
+        var style = Style(fit.Font, TextAnchor.MiddleLeft);
+        foreach (var (b, text) in items) {
+            foreach (var one in b) { float bw = Across(who, one, fit.Glyph); Glyph(who, one, new Rect(x, y + (h - fit.Glyph) / 2, bw, fit.Glyph)); x += bw + 3; }
+            GUI.color = new Color(0.92f, 0.92f, 0.92f);
+            float tw = style.CalcSize(new GUIContent(text)).x;
+            GUI.Label(new Rect(x + 2, y, tw + 8, h), text, style);
+            x += tw + 2 + fit.Gap;
+        }
+        GUI.color = Color.white;
     }
 
     /// Above an open tab: which one it is, and what is left and right of it.
     private static void Header(Player p, MainTabWindow w) {
-        var defs = Nav.MainTabs(); int at = defs.IndexOf(w.def);
+        var defs = Nav.Cycle(w.def); int at = defs.IndexOf(w.def);
         if (at < 0 || w.windowRect.y < 32) return; // no room above it
         const float h = 32, side = 46, pad = 12;
         float width = Mathf.Min(UI.screenWidth, 760);
         float top = w.windowRect.y;
         if (w is MainTabWindow_Architect { selectedDesPanel: not null }) { // what can be built stands above the window
             top = Mathf.Min(top, ArchitectCategoryTab.InfoRect.yMin);
-            foreach (var i in p.Nav.Items) if (i.Gizmo) top = Mathf.Min(top, i.Rect.yMin / Prefs.UIScale);
+            foreach (var i in p.Nav.Items) if (i.Gizmo) top = Mathf.Min(top, Mathf.Max(i.Rect.yMin, i.Clip.yMin) / Prefs.UIScale); // not what is scrolled away
             top -= 4;
         }
         var r = new Rect(0, Mathf.Max(0, top - h), width, h);
@@ -183,9 +328,14 @@ public static class Hints {
             case Btn.A or Btn.B or Btn.X or Btn.Y:
                 var c = ps ? b switch { Btn.A => new Color(0.55f, 0.7f, 0.95f), Btn.B => new Color(0.95f, 0.45f, 0.45f), Btn.X => new Color(0.9f, 0.6f, 0.85f), _ => new Color(0.4f, 0.85f, 0.7f) }
                            : b switch { Btn.A => new Color(0.45f, 0.8f, 0.35f), Btn.B => new Color(0.92f, 0.35f, 0.3f), Btn.X => new Color(0.35f, 0.6f, 0.95f), _ => new Color(0.95f, 0.78f, 0.25f) };
-                GUI.color = c; GUI.DrawTexture(r.ExpandedBy(2), Overlay.Dot);
+                bool small = r.height < 20;
+                GUI.color = c; GUI.DrawTexture(r.ExpandedBy(small ? 1 : 2), Overlay.Dot);
                 GUI.color = new Color(0.07f, 0.08f, 0.1f);
-                if (!ps) { Widgets.Label(new Rect(r.x, r.y + 1, r.width, r.height), b.ToString()); break; }
+                if (!ps) {
+                    if (small) GUI.Label(r, b.ToString(), Style((int) (r.height * 0.75f), TextAnchor.MiddleCenter));
+                    else Widgets.Label(new Rect(r.x, r.y + 1, r.width, r.height), b.ToString());
+                    break;
+                }
                 GUI.DrawTexture(r.ContractedBy(r.width * 0.2f), b switch {
                     Btn.A => cross ??= Overlay.Make(64, (d, a) => { var (x, y) = At(d, a); return Overlay.Edge(0.16f - Mathf.Abs(Mathf.Abs(x) - Mathf.Abs(y)) * 0.7f, 64) * Overlay.Edge(0.95f - d, 64); }),
                     Btn.B => circle ??= Overlay.Make(64, (d, _) => Overlay.Edge(0.16f - Mathf.Abs(d - 0.72f), 64)),
@@ -200,9 +350,11 @@ public static class Hints {
                     Btn.Left => new Rect(r.x + u * 0.05f, r.y + u * 0.36f, u * 0.32f, u * 0.28f), _ => new Rect(r.x + u * 0.63f, r.y + u * 0.36f, u * 0.32f, u * 0.28f) }, BaseContent.WhiteTex);
                 break;
             default:
-                GUI.color = new Color(0.8f, 0.82f, 0.85f); GUI.DrawTexture(new Rect(r.x, r.y + 2, r.width, r.height - 4), BaseContent.WhiteTex);
+                float inset = r.height < 20 ? 0.5f : 2;
+                GUI.color = new Color(0.8f, 0.82f, 0.85f); GUI.DrawTexture(new Rect(r.x, r.y + inset, r.width, r.height - inset * 2), BaseContent.WhiteTex);
                 GUI.color = new Color(0.07f, 0.08f, 0.1f); Text.Font = GameFont.Tiny;
-                Widgets.Label(new Rect(r.x - 6, r.y + 1, r.width + 12, r.height), Short(b, ps));
+                if (r.height < 20) GUI.Label(r, Short(b, ps), Style((int) (r.height * 0.65f), TextAnchor.MiddleCenter));
+                else Widgets.Label(new Rect(r.x - 6, r.y + 1, r.width + 12, r.height), Short(b, ps));
                 break;
         }
         GUI.color = Color.white; Text.Font = GameFont.Small; Text.Anchor = TextAnchor.UpperLeft;
@@ -214,8 +366,8 @@ public static class Hints {
 
     internal static string Name(Player p, Btn does) {
         var b = Buttons.Physical(does);
-        if (b is Btn.Up or Btn.Down or Btn.Left or Btn.Right) return "D-pad " + b.ToString().ToLowerInvariant();
-        if (Symbols(p)) switch (b) { case Btn.A: return "Cross"; case Btn.B: return "Circle"; case Btn.X: return "Square"; case Btn.Y: return "Triangle"; }
+        if (b is Btn.Up or Btn.Down or Btn.Left or Btn.Right) return T("D" + b);
+        if (Symbols(p)) switch (b) { case Btn.A: return T("Cross"); case Btn.B: return T("Circle"); case Btn.X: return T("Square"); case Btn.Y: return T("Triangle"); }
         return Short(b, Symbols(p));
     }
 
@@ -227,19 +379,25 @@ public static class Hints {
         "Designator_RotateLeft" or "Designator_PreviousDrawStyle" => Name(p, Btn.LB), "Designator_RotateRight" or "Designator_NextDrawStyle" => Name(p, Btn.RB), // drawn over the arrows themselves
         "Accept" => Name(p, Btn.A), "Cancel" => Name(p, Btn.B), _ => "?" }; // the game leaves out lines about "?"
 
+    private static readonly HashSet<string> mouse = new() { "Rescuing", "Capturing", "InteractingWithTraders", "EquippingWeapons", "GroupGotoHereDragging", "OpeningComms", "SteamDeckControlsMainMenu",
+        "DrugPolicies", "SetGrowingZonePlant", "Shelves", "FormCaravan", "InfoCard", "StorageTab", "ClickingMessages", "ShotAccuracyTooltip", "EditingMemes", "EditingPrecepts",
+        "MeditationSchedule", "MeditationDesiredPsyfocus", "GenesAndXenotypes", "Mechanitors" };
+
     internal static string Help(Player p, ConceptDef c) {
         string a = Name(p, Btn.A), x = Name(p, Btn.X), y = Name(p, Btn.Y);
         switch (c.defName) {
-            case "CameraDolly": return $"Move the view with the right stick, or push the cursor against the edge with the left one.\n\nClick the right stick to go to what is selected.";
-            case "CameraZoom": return $"Zoom in with {Name(p, Btn.RT)} and out with {Name(p, Btn.LT)}.";
-            case "WorldCameraMovement": return $"Turn the planet with the right stick. Zoom in with {Name(p, Btn.RT)} and out with {Name(p, Btn.LT)}.";
-            case "Pause": return $"Press {Name(p, Btn.Down)} to pause or go on.\n\nYou can give orders while paused.";
-            case "TimeControls": return $"You can speed up time: press {Name(p, Btn.Start)} and choose a speed in the menu wheel.";
-            case "Drafting": return $"To control colonists directly for combat, select them and press {Name(p, Btn.Up)} to draft them. Then press {x} where they should go, or on whom they should attack.\n\nDon't leave them drafted for long: they can't work, eat or sleep.";
-            case "QueueOrders": return $"To give several orders that are done one after another, hold the left stick in ({Name(p, Btn.LS)}) while you press {x}.\n\nHolding it while you press {a} adds to the selection.";
+            case "CameraDolly": return T("HelpDolly");
+            case "CameraZoom": return T("HelpZoom", Name(p, Btn.RT), Name(p, Btn.LT));
+            case "WorldCameraMovement": return T("HelpWorld", Name(p, Btn.RT), Name(p, Btn.LT));
+            case "Pause": return T("HelpPause", Name(p, Btn.Down));
+            case "TimeControls": return T("HelpTime", Name(p, Btn.Start));
+            case "Drafting": return T("HelpDraft", Name(p, Btn.Up), x);
+            case "QueueOrders": return T("HelpQueue", Name(p, Btn.LS), x, a);
             case "TileInspector": return null;
         }
         string t = c.helpTextController.NullOrEmpty() ? c.helpText : c.helpTextController;
+        // The words for the mouse can only be replaced in English. Elsewhere a line says which buttons they stand for.
+        if (LanguageDatabase.activeLanguage != LanguageDatabase.defaultLanguage) return mouse.Contains(c.defName) ? t + "\n\n" + T("HelpPad", a, x) : t;
         t = Regex.Replace(t, "press(ing)? the left trigger button", m => (m.Groups[1].Success ? "pressing " : "press ") + x);
         t = Regex.Replace(t, "[Hh]old the left trigger button", "Hold " + x);
         t = Regex.Replace(t, "([Rr])ight-click(ing)?( and)?( on)?", m => (m.Groups[1].Value == "R" ? "Press " : "press ") + x + m.Groups[3].Value + m.Groups[4].Value);

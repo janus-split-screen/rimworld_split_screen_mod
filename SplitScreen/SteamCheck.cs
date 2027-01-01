@@ -4,6 +4,8 @@ using UnityEngine;
 using Verse;
 using Verse.Steam;
 
+using static SplitScreen.Lang;
+
 namespace SplitScreen;
 
 /// Steam Input can turn a controller into a keyboard and mouse, as the layout that RimWorld comes with does. Then there is
@@ -23,11 +25,8 @@ public static class SteamCheck {
         done = true;
         Log.Warning("[SplitScreen] Steam Input has a controller, but there is no gamepad to read");
         Find.WindowStack.Add(new Dialog_MessageBox(
-            "Controllers / Split Screen can't use your controller. Steam Input is probably turning it into a keyboard and mouse.\n\n" +
-            "Close RimWorld. In Steam, right-click RimWorld, choose Properties, then Controller. Then either:\n\n" +
-            "- Set the override to \"Disable Steam Input\". Not for PlayStation or Nintendo controllers on Windows.\n\n" +
-            "- Or keep Steam Input, and choose the \"Gamepad\" layout.",
-            "OK", null, "Don't show again", () => { Settings.Cur.warnSteamInput = false; SplitScreenMod.Save(); }));
+            T("SteamInput"),
+            "OK".Translate(), null, T("DontShowAgain"), () => { Settings.Cur.warnSteamInput = false; SplitScreenMod.Save(); }));
     }
 
     private static bool Translating() {

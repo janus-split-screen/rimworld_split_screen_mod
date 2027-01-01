@@ -21,6 +21,7 @@ public sealed class Nav(Player player) {
         public Window Window;
         public Kind Kind;
         public bool Gizmo;
+        public bool Found;          // in the architect's menu, what its search has found
         public float Value, Step;   // sliders: 0..1
         public int Id;              // of one end of a range or a plain slider, which is moved with Adjust
         public int View;            // the list that it is in, 0: none
@@ -58,7 +59,8 @@ public sealed class Nav(Player player) {
     private readonly System.Runtime.CompilerServices.ConditionalWeakTable<Window, object> places = new(); // where the highlight was in a window
     private Window lastWindow; private bool lastGizmos;
     private int scrollTarget = -1, scrollTries, fresh;
-    internal static int InGizmo;
+    internal static int InGizmo, InFound;
+    private int toFound;            // passes in which to look for what was found, to put the highlight there
     internal static Window Owner;                   // whose tabs are being drawn
     internal static int InFirst;                    // the introduction of a mod is being drawn
     internal static int InCount;                    // the controls for how many are being drawn
@@ -120,7 +122,7 @@ public sealed class Nav(Player player) {
         window = Foreign.OwnerOf(p, window ?? Foreign.Outside);
         // Some are wider than the list or window that they are in. What can be seen of them counts.
         if (min.x < clip.xMax - 10 && max.x > clip.xMin + 10 && (CurrentView == 0 || GUI._scrollViewStates[GUI._scrollViewDepth - 1].maxX <= 0)) { min.x = Mathf.Max(min.x, clip.xMin); max.x = Mathf.Min(max.x, clip.xMax); }
-        return new Item { Rect = Rect.MinMaxRect(min.x, min.y, max.x, max.y), Clip = clip, Kind = kind, Window = window, Gizmo = InGizmo > 0, Value = value, Step = step, Id = id, View = CurrentView, Count = InCount > 0, First = InFirst > 0, Tab = Owner != null };
+        return new Item { Rect = Rect.MinMaxRect(min.x, min.y, max.x, max.y), Clip = clip, Kind = kind, Window = window, Gizmo = InGizmo > 0, Found = InFound > 0, Value = value, Step = step, Id = id, View = CurrentView, Count = InCount > 0, First = InFirst > 0, Tab = Owner != null };
     }
 
     internal static void RecordWide(Rect rect) {
@@ -184,6 +186,9 @@ public sealed class Nav(Player player) {
 
     private Vector2 led; private bool untouched; private float scale; // nothing pressed yet in this window
 
+    /// Once the menu has been drawn with what the search has found.
+    internal void ToFound() => toFound = 30;
+
     /// Keeps the highlight on a widget of this window, also when it moves or goes away.
     public void Settle(Window w) {
         bool gizmos = ForGizmos(w);
@@ -201,6 +206,18 @@ public sealed class Nav(Player player) {
         scale = player.Scale;
         if (fresh > 0) { fresh--; scrollTarget = -1; Focus = null; return; } // what is in the new tab comes first
         if (scrollTarget >= 0) { ScrollOn(w, gizmos); return; }
+        if (toFound > 0 && gizmos) {
+            toFound--;
+            // The first in reading order, of those that can be seen if there are any.
+            int at = -1;
+            for (int i = 0; i < Items.Count; i++)
+                if (Items[i] is { Found: true } it && Mine(it, w, gizmos) && (at < 0 || (it.Visible ? 0 : 1, it.Rect.y, it.Rect.x).CompareTo((Items[at].Visible ? 0 : 1, Items[at].Rect.y, Items[at].Rect.x)) < 0)) at = i;
+            if (at >= 0) {
+                toFound = 0; untouched = false;
+                if (Items[at].Visible) Put(Items[at]); else if (!Reveal(Items[at])) { scrollTarget = at; scrollTries = 60; ScrollOn(w, gizmos); }
+                return;
+            }
+        }
         if (Research.Holds(player, w)) return;
         Focus ??= Research.Start(player, w);
         int best = -1; float score = float.MaxValue; bool same = false;
@@ -271,7 +288,7 @@ public sealed class Nav(Player player) {
         // A list may have more that isn't drawn yet. That comes before what is below or above the list.
         if (!gizmos && (best < 0 || dir.y != 0 && focusView != 0 && Items[best].View != focusView) && More(dir)) return;
         if (best < 0 && !gizmos && ToWindowBeside(w, from, dir)) return;
-        if (best < 0) { if (dir.y != 0 && !Foreign.Is(w)) player.Pointer.Scroll = new Vector2(0, -dir.y * 2f); return; }
+        if (best < 0) { if (dir.y != 0 && !gizmos && !Foreign.Is(w)) player.Pointer.Scroll = new Vector2(0, -dir.y * 2f); return; }
         if (Items[best].Visible) { Put(Items[best]); RimWorld.SoundDefOf.Mouseover_Standard.PlayOneShotOnCamera(); }
         else if (!Reveal(Items[best])) { scrollTarget = best; scrollTries = 60; ScrollOn(w, gizmos); }
     }
@@ -406,6 +423,13 @@ public sealed class Nav(Player player) {
     /// Whether there is a list with more in it than can be seen: under a point, or anywhere.
     internal bool CanScroll(Vector2? at) { foreach (var v in views.Values) if ((v.Max.x > 1 || v.Max.y > 1) && (at is not { } a || v.Port.Contains(a))) return true; return false; }
 
+    /// The middle of the largest list that has more below or above.
+    internal Vector2? ListMiddle() {
+        Vector2? at = null; float most = 0;
+        foreach (var v in views.Values) if (v.Max.y > 1 && v.Port.width * v.Port.height > most) { most = v.Port.width * v.Port.height; at = v.Port.center; }
+        return at;
+    }
+
     /// Whether the highlight has nothing to go to.
     internal bool Nothing(Window w) { bool gizmos = ForGizmos(w); return !Items.Exists(i => i.Visible && Mine(i, w, gizmos)); }
 
@@ -431,14 +455,26 @@ public sealed class Nav(Player player) {
 
     public static List<MainButtonDef> MainTabs() => Wheels.MainButtons().FindAll(d => d.tabWindowClass != null);
 
+    internal static bool Skipped(MainButtonDef d) => Array.IndexOf(Settings.Cur.tabsSkipped.Split('|'), d.defName) >= 0;
+
+    /// Those of tabs that aren't there right now, such as of a mod that is off, are kept.
+    internal static void Skip(MainButtonDef d, bool skip) {
+        var all = new HashSet<string>(Settings.Cur.tabsSkipped.Split('|', StringSplitOptions.RemoveEmptyEntries));
+        if (skip) all.Add(d.defName); else all.Remove(d.defName);
+        Settings.Cur.tabsSkipped = string.Join("|", all);
+    }
+
+    /// Those that LB and RB go through from one of them, which is among them even if it was opened another way.
+    public static List<MainButtonDef> Cycle(MainButtonDef from) => MainTabs().FindAll(d => d == from || !Skipped(d));
+
     /// To the neighbouring main tab. Other windows only have tabs inside.
     public void Tab(Window w, int step) {
         if (w is IInspectPane about) { PaneTab(about, step); return; }
         if (w is Page_SelectStartingSite) { if (Find.WindowStack.WindowOfType<RimWorld.Planet.WorldInspectPane>() is { } tile) PaneTab(tile, step); return; }
         if (w is not MainTabWindow tab) { InnerTab(step); return; }
-        var defs = MainTabs();
+        var defs = Cycle(tab.def);
         int i = defs.IndexOf(tab.def);
-        if (i >= 0) Find.MainTabsRoot.SetCurrentTab(defs[(i + step + defs.Count) % defs.Count]);
+        if (i >= 0 && defs.Count > 1) Find.MainTabsRoot.SetCurrentTab(defs[(i + step + defs.Count) % defs.Count]);
     }
 
     public void Back(Window w) {

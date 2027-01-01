@@ -4,6 +4,8 @@ using UnityEngine;
 using Verse;
 using Verse.Sound;
 
+using static SplitScreen.Lang;
+
 namespace SplitScreen;
 
 /// What belongs to all players together.
@@ -11,19 +13,19 @@ public static class Shared {
     public static string ToastText; public static Color ToastColor; public static float ToastUntil;
 
     /// "alone" is what it says when there is only one player, who needs no name.
-    public static void Toast(Player p, string what, float seconds = 2.5f, string alone = null) {
-        ToastText = alone != null && Split.Players.Count == 1 ? alone : p.Name + " " + what; ToastColor = p.Color; ToastUntil = Time.unscaledTime + seconds;
+    public static void Toast(Player p, string text, float seconds = 2.5f, string alone = null) {
+        ToastText = alone != null && Split.Players.Count == 1 ? alone : text; ToastColor = p.Color; ToastUntil = Time.unscaledTime + seconds;
     }
 
     public static void TogglePause(Player p) {
         var t = Find.TickManager;
-        if (t.ForcePaused) { Toast(p, "can't unpause while a window is open", alone: "Can't unpause while a window is open"); return; }
+        if (t.ForcePaused) { Toast(p, T("CantUnpause", p.Name), alone: T("CantUnpauseAlone")); return; }
         t.TogglePaused();
         (t.Paused ? SoundDefOf.Clock_Stop : SoundDefOf.Clock_Normal).PlayOneShotOnCamera();
-        Toast(p, t.Paused ? "paused" : "unpaused", alone: t.Paused ? "Paused" : "Unpaused");
+        Toast(p, T(t.Paused ? "PausedBy" : "UnpausedBy", p.Name), alone: T(t.Paused ? "Paused" : "Unpaused"));
     }
 
-    public static void SetSpeed(Player p, TimeSpeed s) { Find.TickManager.CurTimeSpeed = s; Toast(p, "set speed " + (int) s, alone: "Speed " + (int) s); }
+    public static void SetSpeed(Player p, TimeSpeed s) { Find.TickManager.CurTimeSpeed = s; Toast(p, T("SpeedBy", p.Name, (int) s), alone: T("Speed", (int) s)); }
 
     /// Where a player's pointer is on their map.
     public static Vector3 WorldCursor(Player p) {

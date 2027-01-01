@@ -2,6 +2,8 @@ using HarmonyLib;
 using UnityEngine;
 using Verse;
 
+using static SplitScreen.Lang;
+
 namespace SplitScreen;
 
 public enum CameraMode { Auto, Split, Together }
@@ -27,7 +29,7 @@ public static class Merge {
         Mode = (CameraMode) (((int) Mode + 1) % 3);
         near = JoinWait; joinBelow = JoinBelow;
         SplitScreenMod.Save();
-        Shared.Toast(p, Mode switch { CameraMode.Auto => "set cameras: join when close", CameraMode.Split => "set cameras: always split", _ => "set cameras: always together" });
+        Shared.Toast(p, T(Mode switch { CameraMode.Auto => "CamAutoBy", CameraMode.Split => "CamSplitBy", _ => "CamTogetherBy" }, p.Name));
     }
 
     private static float PerPixel(Player p) => 2f * p.Driver.rootSize / p.Region.height;

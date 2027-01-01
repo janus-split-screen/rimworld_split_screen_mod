@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SplitScreen_ModName>Tay cầm / Chia đôi màn hình</SplitScreen_ModName>
+  <SplitScreen_Player>Người chơi {0}</SplitScreen_Player>
+  <SplitScreen_BtnA>Chọn, đặt, xác nhận</SplitScreen_BtnA>
+  <SplitScreen_Back>Quay lại</SplitScreen_Back>
+  <SplitScreen_BtnX>Ra lệnh, chuột phải</SplitScreen_BtnX>
+  <SplitScreen_BtnY>Vòng hành động</SplitScreen_BtnY>
+  <SplitScreen_BtnLB>Cư dân hoặc thẻ trước, xoay</SplitScreen_BtnLB>
+  <SplitScreen_BtnRB>Cư dân hoặc thẻ sau, xoay</SplitScreen_BtnRB>
+  <SplitScreen_BtnSelect>Vòng "Đi đến"</SplitScreen_BtnSelect>
+  <SplitScreen_BtnStart>Vòng menu, tham gia</SplitScreen_BtnStart>
+  <SplitScreen_BtnLS>Giữ: lệnh chờ, chọn thêm</SplitScreen_BtnLS>
+  <SplitScreen_BtnRS>Đưa góc nhìn về mục chọn, con trỏ tự do trong cửa sổ</SplitScreen_BtnRS>
+  <SplitScreen_BtnUp>Chiến đấu, giữ: trực tiếp điều khiển, lên</SplitScreen_BtnUp>
+  <SplitScreen_BtnDown>Tạm dừng, xuống</SplitScreen_BtnDown>
+  <SplitScreen_BtnLeft>Vật trước, xoay, trái</SplitScreen_BtnLeft>
+  <SplitScreen_BtnRight>Vật sau, xoay, phải</SplitScreen_BtnRight>
+  <SplitScreen_LStickClick>Nhấn cần trái</SplitScreen_LStickClick>
+  <SplitScreen_RStickClick>Nhấn cần phải</SplitScreen_RStickClick>
+  <SplitScreen_DUp>D-pad lên</SplitScreen_DUp>
+  <SplitScreen_DDown>D-pad xuống</SplitScreen_DDown>
+  <SplitScreen_DLeft>D-pad trái</SplitScreen_DLeft>
+  <SplitScreen_DRight>D-pad phải</SplitScreen_DRight>
+  <SplitScreen_Cross>Nút X</SplitScreen_Cross>
+  <SplitScreen_Circle>Nút tròn</SplitScreen_Circle>
+  <SplitScreen_Square>Nút vuông</SplitScreen_Square>
+  <SplitScreen_Triangle>Nút tam giác</SplitScreen_Triangle>
+  <SplitScreen_ButtonsIntro>Chọn mục cần đổi, rồi nhấn nút bạn muốn trên tay cầm. Hai mục sẽ đổi chỗ cho nhau.</SplitScreen_ButtonsIntro>
+  <SplitScreen_PressAButton>Nhấn một nút...</SplitScreen_PressAButton>
+  <SplitScreen_StandardLayout>Bố cục mặc định</SplitScreen_StandardLayout>
+  <SplitScreen_ControllerButtons>Nút tay cầm</SplitScreen_ControllerButtons>
+  <SplitScreen_ControllerButtonsMore>Nút tay cầm...</SplitScreen_ControllerButtonsMore>
+  <SplitScreen_PutDown>Đặt xuống</SplitScreen_PutDown>
+  <SplitScreen_PickUp>Nhấc lên</SplitScreen_PickUp>
+  <SplitScreen_Show>Hiện</SplitScreen_Show>
+  <SplitScreen_Hide>Ẩn</SplitScreen_Hide>
+  <SplitScreen_Page>Trang</SplitScreen_Page>
+  <SplitScreen_Done>Xong</SplitScreen_Done>
+  <SplitScreen_Choose>Chọn</SplitScreen_Choose>
+  <SplitScreen_Close>Đóng</SplitScreen_Close>
+  <SplitScreen_More>Xem thêm</SplitScreen_More>
+  <SplitScreen_Arrange>Sắp xếp</SplitScreen_Arrange>
+  <SplitScreen_Type>Gõ</SplitScreen_Type>
+  <SplitScreen_Delete>Xóa</SplitScreen_Delete>
+  <SplitScreen_Space>Dấu cách</SplitScreen_Space>
+  <SplitScreen_Capitals>Chữ hoa</SplitScreen_Capitals>
+  <SplitScreen_Letters>Chữ khác</SplitScreen_Letters>
+  <SplitScreen_ChoosePlace>Chọn địa điểm</SplitScreen_ChoosePlace>
+  <SplitScreen_Next>Tiếp</SplitScreen_Next>
+  <SplitScreen_Cancel>Hủy</SplitScreen_Cancel>
+  <SplitScreen_Zoom>Thu phóng</SplitScreen_Zoom>
+  <SplitScreen_Select>Chọn</SplitScreen_Select>
+  <SplitScreen_Actions>Hành động</SplitScreen_Actions>
+  <SplitScreen_Menu>Menu</SplitScreen_Menu>
+  <SplitScreen_GoTo>Đi đến</SplitScreen_GoTo>
+  <SplitScreen_Buttons>Các nút</SplitScreen_Buttons>
+  <SplitScreen_Press>Nhấn</SplitScreen_Press>
+  <SplitScreen_RightClick>Chuột phải</SplitScreen_RightClick>
+  <SplitScreen_Highlight>Khung chọn</SplitScreen_Highlight>
+  <SplitScreen_Change>Thay đổi</SplitScreen_Change>
+  <SplitScreen_Raise>Tăng ưu tiên</SplitScreen_Raise>
+  <SplitScreen_Lower>Giảm ưu tiên</SplitScreen_Lower>
+  <SplitScreen_OnOff>Bật, tắt</SplitScreen_OnOff>
+  <SplitScreen_Set>Đặt</SplitScreen_Set>
+  <SplitScreen_Randomize>Ngẫu nhiên</SplitScreen_Randomize>
+  <SplitScreen_LeaveBehind>Để lại</SplitScreen_LeaveBehind>
+  <SplitScreen_TakeAlong>Mang theo</SplitScreen_TakeAlong>
+  <SplitScreen_Person>Người</SplitScreen_Person>
+  <SplitScreen_Tabs>Thẻ</SplitScreen_Tabs>
+  <SplitScreen_PreviousPage>Trang trước</SplitScreen_PreviousPage>
+  <SplitScreen_FreeCursor>Con trỏ tự do</SplitScreen_FreeCursor>
+  <SplitScreen_NextPerson>Người tiếp theo</SplitScreen_NextPerson>
+  <SplitScreen_StartGame>Bắt đầu chơi</SplitScreen_StartGame>
+  <SplitScreen_PagesHere>Trang bên trong</SplitScreen_PagesHere>
+  <SplitScreen_Pages>Trang</SplitScreen_Pages>
+  <SplitScreen_DoAttack>Thực hiện, tấn công</SplitScreen_DoAttack>
+  <SplitScreen_LetGo>Thôi điều khiển</SplitScreen_LetGo>
+  <SplitScreen_Target>Nhắm</SplitScreen_Target>
+  <SplitScreen_PlaceDrag>Đặt, giữ để kéo</SplitScreen_PlaceDrag>
+  <SplitScreen_Turn>Xoay</SplitScreen_Turn>
+  <SplitScreen_Shape>Hình dạng</SplitScreen_Shape>
+  <SplitScreen_WholeVein>Giữ: cả mạch quặng</SplitScreen_WholeVein>
+  <SplitScreen_PutAway>Cất đi</SplitScreen_PutAway>
+  <SplitScreen_BuildElse>Xây thứ khác</SplitScreen_BuildElse>
+  <SplitScreen_SelectMore>Chọn thêm</SplitScreen_SelectMore>
+  <SplitScreen_QueueOrder>Thêm lệnh chờ</SplitScreen_QueueOrder>
+  <SplitScreen_Order>Ra lệnh</SplitScreen_Order>
+  <SplitScreen_HoldQueue>Giữ: lệnh chờ</SplitScreen_HoldQueue>
+  <SplitScreen_Draft>Chế độ chiến đấu</SplitScreen_Draft>
+  <SplitScreen_Undraft>Chế độ bình thường</SplitScreen_Undraft>
+  <SplitScreen_HoldControl>{0}, giữ: điều khiển</SplitScreen_HoldControl>
+  <SplitScreen_Details>Chi tiết</SplitScreen_Details>
+  <SplitScreen_Deselect>Bỏ chọn</SplitScreen_Deselect>
+  <SplitScreen_Colonists>Cư dân</SplitScreen_Colonists>
+  <SplitScreen_Resume>Tiếp tục</SplitScreen_Resume>
+  <SplitScreen_Pause>Tạm dừng</SplitScreen_Pause>
+  <SplitScreen_ToButtons>Đến các nút</SplitScreen_ToButtons>
+  <SplitScreen_ToTree>Đến cây nghiên cứu</SplitScreen_ToTree>
+  <SplitScreen_HoldAddQueue>Giữ: thêm vào hàng chờ</SplitScreen_HoldAddQueue>
+  <SplitScreen_TakeControl>Trực tiếp điều khiển</SplitScreen_TakeControl>
+  <SplitScreen_Speed>Tốc độ {0}</SplitScreen_Speed>
+  <SplitScreen_Cameras>Góc nhìn</SplitScreen_Cameras>
+  <SplitScreen_Options>Tùy chọn tay cầm</SplitScreen_Options>
+  <SplitScreen_SwapSides>Đổi bên</SplitScreen_SwapSides>
+  <SplitScreen_ChangePlaces>Đổi chỗ</SplitScreen_ChangePlaces>
+  <SplitScreen_HideHelper>Ẩn bảng hướng dẫn</SplitScreen_HideHelper>
+  <SplitScreen_ShowHelper>Hiện bảng hướng dẫn</SplitScreen_ShowHelper>
+  <SplitScreen_MouseWith1>Chuột: của người chơi 1</SplitScreen_MouseWith1>
+  <SplitScreen_MouseOwn>Chuột: người chơi riêng</SplitScreen_MouseOwn>
+  <SplitScreen_LeaveGame>Rời trò chơi</SplitScreen_LeaveGame>
+  <SplitScreen_PutPadAway>Cất tay cầm</SplitScreen_PutPadAway>
+  <SplitScreen_ChangePlacesWith>Đổi chỗ với</SplitScreen_ChangePlacesWith>
+  <SplitScreen_Home>Căn cứ</SplitScreen_Home>
+  <SplitScreen_MarkPlace>Đánh dấu nơi này</SplitScreen_MarkPlace>
+  <SplitScreen_PlaceAt>Vị trí {0}, {1}</SplitScreen_PlaceAt>
+  <SplitScreen_EightEntries>Mỗi trang của vòng có tám mục. Ngay trong vòng, nhấn {0} để làm việc tương tự.</SplitScreen_EightEntries>
+  <SplitScreen_Up>Lên</SplitScreen_Up>
+  <SplitScreen_Down>Xuống</SplitScreen_Down>
+  <SplitScreen_StandardArrangement>Thứ tự mặc định</SplitScreen_StandardArrangement>
+  <SplitScreen_Moving>(đang chuyển)</SplitScreen_Moving>
+  <SplitScreen_Hidden>(đã ẩn)</SplitScreen_Hidden>
+  <SplitScreen_WaitingFor>Tạm dừng: đang chờ {0}</SplitScreen_WaitingFor>
+  <SplitScreen_JoinedMouse>{0} tham gia bằng chuột và bàn phím</SplitScreen_JoinedMouse>
+  <SplitScreen_NoPadYet>{0} chưa có tay cầm. Hãy cắm một cái, hoặc nhấn Start trên tay cầm đang rảnh</SplitScreen_NoPadYet>
+  <SplitScreen_NoPadYetAlone>Chưa có tay cầm. Hãy cắm một cái, hoặc nhấn Start trên tay cầm đang rảnh</SplitScreen_NoPadYetAlone>
+  <SplitScreen_PadLost>{0} mất kết nối tay cầm. Nhấn Start trên một tay cầm để chơi tiếp</SplitScreen_PadLost>
+  <SplitScreen_PadLostAlone>Tay cầm đã mất kết nối. Nhấn Start trên một tay cầm để chơi tiếp</SplitScreen_PadLostAlone>
+  <SplitScreen_PressAnyToPlay>Nhấn nút bất kỳ trên tay cầm để chơi bằng tay cầm đó.</SplitScreen_PressAnyToPlay>
+  <SplitScreen_PressStartToPlay>Nhấn Start trên tay cầm để chơi bằng tay cầm đó.</SplitScreen_PressStartToPlay>
+  <SplitScreen_Back_>{0} đã trở lại</SplitScreen_Back_>
+  <SplitScreen_BackAlone>Tay cầm đã kết nối lại</SplitScreen_BackAlone>
+  <SplitScreen_Joined>{0} đã tham gia</SplitScreen_Joined>
+  <SplitScreen_JoinedAlone>Đang chơi bằng tay cầm</SplitScreen_JoinedAlone>
+  <SplitScreen_MouseFull>{0} dùng cả chuột, vì đã có bốn tay cầm</SplitScreen_MouseFull>
+  <SplitScreen_HasMouse>{0} dùng chuột và bàn phím</SplitScreen_HasMouse>
+  <SplitScreen_Left>{0} đã rời đi</SplitScreen_Left>
+  <SplitScreen_CantUnpause>{0} không thể tiếp tục khi đang mở cửa sổ</SplitScreen_CantUnpause>
+  <SplitScreen_CantUnpauseAlone>Không thể tiếp tục khi đang mở cửa sổ</SplitScreen_CantUnpauseAlone>
+  <SplitScreen_PausedBy>{0} đã tạm dừng</SplitScreen_PausedBy>
+  <SplitScreen_Paused>Đã tạm dừng</SplitScreen_Paused>
+  <SplitScreen_UnpausedBy>{0} đã cho chạy tiếp</SplitScreen_UnpausedBy>
+  <SplitScreen_Unpaused>Đã tiếp tục</SplitScreen_Unpaused>
+  <SplitScreen_SpeedBy>{0} đặt tốc độ {1}</SplitScreen_SpeedBy>
+  <SplitScreen_ChangedWith>{0} đã đổi chỗ với {1}</SplitScreen_ChangedWith>
+  <SplitScreen_Controls>{0} đang điều khiển {1} rồi</SplitScreen_Controls>
+  <SplitScreen_CamAutoBy>{0}, góc nhìn: gộp khi ở gần</SplitScreen_CamAutoBy>
+  <SplitScreen_CamSplitBy>{0}, góc nhìn: luôn chia</SplitScreen_CamSplitBy>
+  <SplitScreen_CamTogetherBy>{0}, góc nhìn: luôn gộp</SplitScreen_CamTogetherBy>
+  <SplitScreen_Intro>Trong khi chơi, nhấn Start trên tay cầm để chơi bằng tay cầm đó. Mỗi tay cầm thêm là một người chơi nữa. Để dừng, nhấn Start để mở vòng menu.</SplitScreen_Intro>
+  <SplitScreen_CamerasIntro>Khi nhiều người chơi, góc nhìn của những người đang xem cùng một chỗ:</SplitScreen_CamerasIntro>
+  <SplitScreen_CamAuto>Gộp khi ở gần, tách khi ở xa</SplitScreen_CamAuto>
+  <SplitScreen_CamSplit>Luôn chia</SplitScreen_CamSplit>
+  <SplitScreen_CamTogether>Luôn gộp</SplitScreen_CamTogether>
+  <SplitScreen_FirstPad>Tay cầm đầu tiên tham gia:</SplitScreen_FirstPad>
+  <SplitScreen_IsPlayer1>là người chơi 1, dùng cả chuột và bàn phím</SplitScreen_IsPlayer1>
+  <SplitScreen_IsPlayer2>là người chơi 2, người 1 dùng chuột và bàn phím</SplitScreen_IsPlayer2>
+  <SplitScreen_CursorSpeed>Tốc độ con trỏ: {0}</SplitScreen_CursorSpeed>
+  <SplitScreen_ViewSpeed>Tốc độ di chuyển góc nhìn: {0}</SplitScreen_ViewSpeed>
+  <SplitScreen_ZoomSpeed>Tốc độ thu phóng: {0}</SplitScreen_ZoomSpeed>
+  <SplitScreen_ShowHints>Hiện chức năng các nút tay cầm thay cho các thẻ bên dưới</SplitScreen_ShowHints>
+  <SplitScreen_Settle>Con trỏ tự bám vào người và động vật</SplitScreen_Settle>
+  <SplitScreen_ThisMap>LB và RB chỉ chuyển giữa cư dân trên bản đồ đang xem</SplitScreen_ThisMap>
+  <SplitScreen_Background>Tay cầm vẫn hoạt động khi cửa sổ khác được chọn</SplitScreen_Background>
+  <SplitScreen_ArrangeWheel>Sắp xếp vòng menu...</SplitScreen_ArrangeWheel>
+  <SplitScreen_Players>Người chơi:</SplitScreen_Players>
+  <SplitScreen_WithMouse>chuột và bàn phím</SplitScreen_WithMouse>
+  <SplitScreen_PadGone>mất tay cầm</SplitScreen_PadGone>
+  <SplitScreen_WithPad>tay cầm</SplitScreen_WithPad>
+  <SplitScreen_Remove>Loại bỏ</SplitScreen_Remove>
+  <SplitScreen_SteamInput>Tay cầm / Chia đôi màn hình không dùng được tay cầm của bạn. Có lẽ Steam Input đang biến nó thành bàn phím và chuột.\n\nĐóng RimWorld. Trong Steam, nhấp chuột phải vào RimWorld, chọn Thiết lập, rồi Tay cầm. Sau đó:\n\n- Đặt mục ghi đè thành "Tắt Steam Input". Không áp dụng cho tay cầm PlayStation hoặc Nintendo trên Windows.\n\n- Hoặc giữ Steam Input và chọn bố cục "Gamepad".</SplitScreen_SteamInput>
+  <SplitScreen_DontShowAgain>Không hiện lại</SplitScreen_DontShowAgain>
+  <SplitScreen_HelpDolly>Di chuyển góc nhìn bằng cần phải, hoặc dùng cần trái đẩy con trỏ sát mép màn hình.\n\nNhấn cần phải để đến mục đang chọn.</SplitScreen_HelpDolly>
+  <SplitScreen_HelpZoom>Phóng to bằng {0} và thu nhỏ bằng {1}.</SplitScreen_HelpZoom>
+  <SplitScreen_HelpWorld>Xoay hành tinh bằng cần phải. Phóng to bằng {0} và thu nhỏ bằng {1}.</SplitScreen_HelpWorld>
+  <SplitScreen_HelpPause>Nhấn {0} để tạm dừng hoặc tiếp tục.\n\nBạn có thể ra lệnh khi đang tạm dừng.</SplitScreen_HelpPause>
+  <SplitScreen_HelpTime>Bạn có thể tăng tốc thời gian: nhấn {0} và chọn tốc độ trong vòng menu.</SplitScreen_HelpTime>
+  <SplitScreen_HelpDraft>Để trực tiếp chỉ huy cư dân trong chiến đấu, hãy chọn họ và nhấn {0} để bật chế độ chiến đấu. Sau đó nhấn {1} vào nơi họ cần đến hoặc mục tiêu cần tấn công.\n\nĐừng để họ ở chế độ chiến đấu quá lâu: họ không thể làm việc, ăn hay ngủ.</SplitScreen_HelpDraft>
+  <SplitScreen_HelpQueue>Để ra nhiều lệnh thực hiện lần lượt, giữ cần trái ({0}) trong khi nhấn {1}.\n\nGiữ cần khi nhấn {2} sẽ thêm vào mục chọn.</SplitScreen_HelpQueue>
+  <SplitScreen_HelpPad>Với tay cầm: chỗ nào ghi "nhấp", hãy nhấn {0}. Chỗ nào ghi "nhấp chuột phải" hoặc "cò trái", hãy nhấn {1}.</SplitScreen_HelpPad>
+  <SplitScreen_HintsMore>Thanh hướng dẫn nút ở dưới cùng...</SplitScreen_HintsMore>
+  <SplitScreen_HintsLayout>Vị trí gợi ý của thanh dưới cùng:</SplitScreen_HintsLayout>
+  <SplitScreen_HintsPerPlayer>Dưới mỗi người chơi</SplitScreen_HintsPerPlayer>
+  <SplitScreen_HintsShared>Một thanh dùng chung</SplitScreen_HintsShared>
+  <SplitScreen_HintsRows>Mỗi người chơi một dòng hết chiều ngang</SplitScreen_HintsRows>
+  <SplitScreen_HintsSharedNote>Hai kiểu này cần hai người chơi cạnh nhau.</SplitScreen_HintsSharedNote>
+  <SplitScreen_EnglishText>Tắt bản dịch của mod này (dùng tiếng Anh)</SplitScreen_EnglishText>
+  <SplitScreen_ItemOptions>Tùy chọn</SplitScreen_ItemOptions>
+  <SplitScreen_ChangeMaterial>Đổi vật liệu</SplitScreen_ChangeMaterial>
+  <SplitScreen_ScrollBuild>Cuộn menu xây dựng khi quá cao, thay vì để nó che màn hình</SplitScreen_ScrollBuild>
+  <SplitScreen_HideUnfound>Khi tìm trong menu xây dựng, ẩn mục không khớp thay vì làm mờ</SplitScreen_HideUnfound>
+  <SplitScreen_RemoveMark>Xóa đánh dấu</SplitScreen_RemoveMark>
+  <SplitScreen_TabsButton>Các thẻ mà {0} và {1} chuyển qua...</SplitScreen_TabsButton>
+  <SplitScreen_TabsIntro>{0} và {1} chuyển từ thẻ đang mở sang thẻ được đánh dấu tiếp theo.</SplitScreen_TabsIntro>
+</LanguageData>

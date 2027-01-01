@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SplitScreen_ModName>Controlere / Ecran împărțit</SplitScreen_ModName>
+  <SplitScreen_Player>Jucătorul {0}</SplitScreen_Player>
+  <SplitScreen_BtnA>Selectează, plasează, alege</SplitScreen_BtnA>
+  <SplitScreen_Back>Înapoi</SplitScreen_Back>
+  <SplitScreen_BtnX>Ordin, clic dreapta</SplitScreen_BtnX>
+  <SplitScreen_BtnY>Roata acțiunilor</SplitScreen_BtnY>
+  <SplitScreen_BtnLB>Colonistul sau fila anterioară, rotire</SplitScreen_BtnLB>
+  <SplitScreen_BtnRB>Colonistul sau fila următoare, rotire</SplitScreen_BtnRB>
+  <SplitScreen_BtnSelect>Roata „Mergi la”</SplitScreen_BtnSelect>
+  <SplitScreen_BtnStart>Roata meniului, alăturare</SplitScreen_BtnStart>
+  <SplitScreen_BtnLS>Ține: ordine în coadă, selectează mai multe</SplitScreen_BtnLS>
+  <SplitScreen_BtnRS>Centrează pe selecție, cursor liber în ferestre</SplitScreen_BtnRS>
+  <SplitScreen_BtnUp>Recrutează, ține: preia controlul, sus</SplitScreen_BtnUp>
+  <SplitScreen_BtnDown>Pauză, jos</SplitScreen_BtnDown>
+  <SplitScreen_BtnLeft>Obiectul anterior, rotire, stânga</SplitScreen_BtnLeft>
+  <SplitScreen_BtnRight>Obiectul următor, rotire, dreapta</SplitScreen_BtnRight>
+  <SplitScreen_LStickClick>Apasă maneta stângă</SplitScreen_LStickClick>
+  <SplitScreen_RStickClick>Apasă maneta dreaptă</SplitScreen_RStickClick>
+  <SplitScreen_DUp>D-pad sus</SplitScreen_DUp>
+  <SplitScreen_DDown>D-pad jos</SplitScreen_DDown>
+  <SplitScreen_DLeft>D-pad stânga</SplitScreen_DLeft>
+  <SplitScreen_DRight>D-pad dreapta</SplitScreen_DRight>
+  <SplitScreen_Cross>X</SplitScreen_Cross>
+  <SplitScreen_Circle>Cerc</SplitScreen_Circle>
+  <SplitScreen_Square>Pătrat</SplitScreen_Square>
+  <SplitScreen_Triangle>Triunghi</SplitScreen_Triangle>
+  <SplitScreen_ButtonsIntro>Alege ce schimbi, apoi apasă pe controler butonul dorit. Cele două fac schimb de locuri.</SplitScreen_ButtonsIntro>
+  <SplitScreen_PressAButton>Apasă un buton...</SplitScreen_PressAButton>
+  <SplitScreen_StandardLayout>Aranjament standard</SplitScreen_StandardLayout>
+  <SplitScreen_ControllerButtons>Butoanele controlerului</SplitScreen_ControllerButtons>
+  <SplitScreen_ControllerButtonsMore>Butoanele controlerului...</SplitScreen_ControllerButtonsMore>
+  <SplitScreen_PutDown>Pune jos</SplitScreen_PutDown>
+  <SplitScreen_PickUp>Ridică</SplitScreen_PickUp>
+  <SplitScreen_Show>Arată</SplitScreen_Show>
+  <SplitScreen_Hide>Ascunde</SplitScreen_Hide>
+  <SplitScreen_Page>Pagina</SplitScreen_Page>
+  <SplitScreen_Done>Gata</SplitScreen_Done>
+  <SplitScreen_Choose>Alege</SplitScreen_Choose>
+  <SplitScreen_Close>Închide</SplitScreen_Close>
+  <SplitScreen_More>Mai multe</SplitScreen_More>
+  <SplitScreen_Arrange>Aranjează</SplitScreen_Arrange>
+  <SplitScreen_Type>Scrie</SplitScreen_Type>
+  <SplitScreen_Delete>Șterge</SplitScreen_Delete>
+  <SplitScreen_Space>Spațiu</SplitScreen_Space>
+  <SplitScreen_Capitals>Majuscule</SplitScreen_Capitals>
+  <SplitScreen_Letters>Alte litere</SplitScreen_Letters>
+  <SplitScreen_ChoosePlace>Alege locul</SplitScreen_ChoosePlace>
+  <SplitScreen_Next>Înainte</SplitScreen_Next>
+  <SplitScreen_Cancel>Anulează</SplitScreen_Cancel>
+  <SplitScreen_Zoom>Zoom</SplitScreen_Zoom>
+  <SplitScreen_Select>Selectează</SplitScreen_Select>
+  <SplitScreen_Actions>Acțiuni</SplitScreen_Actions>
+  <SplitScreen_Menu>Meniu</SplitScreen_Menu>
+  <SplitScreen_GoTo>Mergi la</SplitScreen_GoTo>
+  <SplitScreen_Buttons>Butoane</SplitScreen_Buttons>
+  <SplitScreen_Press>Apasă</SplitScreen_Press>
+  <SplitScreen_RightClick>Clic dreapta</SplitScreen_RightClick>
+  <SplitScreen_Highlight>Evidențiere</SplitScreen_Highlight>
+  <SplitScreen_Change>Schimbă</SplitScreen_Change>
+  <SplitScreen_Raise>Crește prioritatea</SplitScreen_Raise>
+  <SplitScreen_Lower>Scade prioritatea</SplitScreen_Lower>
+  <SplitScreen_OnOff>Pornit, oprit</SplitScreen_OnOff>
+  <SplitScreen_Set>Setează</SplitScreen_Set>
+  <SplitScreen_Randomize>Aleatoriu</SplitScreen_Randomize>
+  <SplitScreen_LeaveBehind>Lasă în urmă</SplitScreen_LeaveBehind>
+  <SplitScreen_TakeAlong>Ia cu tine</SplitScreen_TakeAlong>
+  <SplitScreen_Person>Persoana</SplitScreen_Person>
+  <SplitScreen_Tabs>File</SplitScreen_Tabs>
+  <SplitScreen_PreviousPage>Pagina anterioară</SplitScreen_PreviousPage>
+  <SplitScreen_FreeCursor>Cursor liber</SplitScreen_FreeCursor>
+  <SplitScreen_NextPerson>Persoana următoare</SplitScreen_NextPerson>
+  <SplitScreen_StartGame>Începe jocul</SplitScreen_StartGame>
+  <SplitScreen_PagesHere>Paginile de aici</SplitScreen_PagesHere>
+  <SplitScreen_Pages>Pagini</SplitScreen_Pages>
+  <SplitScreen_DoAttack>Acționează, atacă</SplitScreen_DoAttack>
+  <SplitScreen_LetGo>Eliberează</SplitScreen_LetGo>
+  <SplitScreen_Target>Țintește</SplitScreen_Target>
+  <SplitScreen_PlaceDrag>Plasează, ține: glisează</SplitScreen_PlaceDrag>
+  <SplitScreen_Turn>Rotește</SplitScreen_Turn>
+  <SplitScreen_Shape>Formă</SplitScreen_Shape>
+  <SplitScreen_WholeVein>Ține: tot filonul</SplitScreen_WholeVein>
+  <SplitScreen_PutAway>Pune deoparte</SplitScreen_PutAway>
+  <SplitScreen_BuildElse>Construiește altceva</SplitScreen_BuildElse>
+  <SplitScreen_SelectMore>Selectează mai multe</SplitScreen_SelectMore>
+  <SplitScreen_QueueOrder>Ordin în coadă</SplitScreen_QueueOrder>
+  <SplitScreen_Order>Ordin</SplitScreen_Order>
+  <SplitScreen_HoldQueue>Ține: în coadă</SplitScreen_HoldQueue>
+  <SplitScreen_Draft>Recrutează</SplitScreen_Draft>
+  <SplitScreen_Undraft>Retrage</SplitScreen_Undraft>
+  <SplitScreen_HoldControl>{0}, ține: controlează</SplitScreen_HoldControl>
+  <SplitScreen_Details>Detalii</SplitScreen_Details>
+  <SplitScreen_Deselect>Deselectează</SplitScreen_Deselect>
+  <SplitScreen_Colonists>Coloniști</SplitScreen_Colonists>
+  <SplitScreen_Resume>Reia</SplitScreen_Resume>
+  <SplitScreen_Pause>Pauză</SplitScreen_Pause>
+  <SplitScreen_ToButtons>La butoane</SplitScreen_ToButtons>
+  <SplitScreen_ToTree>La arbore</SplitScreen_ToTree>
+  <SplitScreen_HoldAddQueue>Ține: adaugă în coadă</SplitScreen_HoldAddQueue>
+  <SplitScreen_TakeControl>Preia controlul</SplitScreen_TakeControl>
+  <SplitScreen_Speed>Viteza {0}</SplitScreen_Speed>
+  <SplitScreen_Cameras>Camere</SplitScreen_Cameras>
+  <SplitScreen_Options>Opțiuni controler</SplitScreen_Options>
+  <SplitScreen_SwapSides>Schimbă părțile</SplitScreen_SwapSides>
+  <SplitScreen_ChangePlaces>Schimbă locurile</SplitScreen_ChangePlaces>
+  <SplitScreen_HideHelper>Ascunde ajutorul</SplitScreen_HideHelper>
+  <SplitScreen_ShowHelper>Arată ajutorul</SplitScreen_ShowHelper>
+  <SplitScreen_MouseWith1>Mouse: la jucătorul 1</SplitScreen_MouseWith1>
+  <SplitScreen_MouseOwn>Mouse: jucător separat</SplitScreen_MouseOwn>
+  <SplitScreen_LeaveGame>Părăsește jocul</SplitScreen_LeaveGame>
+  <SplitScreen_PutPadAway>Lasă controlerul</SplitScreen_PutPadAway>
+  <SplitScreen_ChangePlacesWith>Schimbă locul cu</SplitScreen_ChangePlacesWith>
+  <SplitScreen_Home>Acasă</SplitScreen_Home>
+  <SplitScreen_MarkPlace>Marchează acest loc</SplitScreen_MarkPlace>
+  <SplitScreen_PlaceAt>Locul {0}, {1}</SplitScreen_PlaceAt>
+  <SplitScreen_EightEntries>Fiecare pagină a roții are opt intrări. În roată, apasă {0} pentru același lucru.</SplitScreen_EightEntries>
+  <SplitScreen_Up>Sus</SplitScreen_Up>
+  <SplitScreen_Down>Jos</SplitScreen_Down>
+  <SplitScreen_StandardArrangement>Ordinea standard</SplitScreen_StandardArrangement>
+  <SplitScreen_Moving>(se mută)</SplitScreen_Moving>
+  <SplitScreen_Hidden>(ascuns)</SplitScreen_Hidden>
+  <SplitScreen_WaitingFor>Pauză: se așteaptă {0}</SplitScreen_WaitingFor>
+  <SplitScreen_JoinedMouse>{0} s-a alăturat cu mouse și tastatură</SplitScreen_JoinedMouse>
+  <SplitScreen_NoPadYet>{0} nu are încă un controler. Conectează unul sau apasă Start pe unul liber</SplitScreen_NoPadYet>
+  <SplitScreen_NoPadYetAlone>Încă niciun controler. Conectează unul sau apasă Start pe unul liber</SplitScreen_NoPadYetAlone>
+  <SplitScreen_PadLost>{0} a pierdut controlerul. Apasă Start pe unul pentru a continua</SplitScreen_PadLost>
+  <SplitScreen_PadLostAlone>Controlerul a dispărut. Apasă Start pe unul pentru a continua</SplitScreen_PadLostAlone>
+  <SplitScreen_PressAnyToPlay>Apasă orice buton al unui controler pentru a juca cu el.</SplitScreen_PressAnyToPlay>
+  <SplitScreen_PressStartToPlay>Apasă Start pe un controler pentru a juca cu el.</SplitScreen_PressStartToPlay>
+  <SplitScreen_Back_>{0} a revenit</SplitScreen_Back_>
+  <SplitScreen_BackAlone>Controlerul a revenit</SplitScreen_BackAlone>
+  <SplitScreen_Joined>{0} s-a alăturat</SplitScreen_Joined>
+  <SplitScreen_JoinedAlone>Joci cu controlerul</SplitScreen_JoinedAlone>
+  <SplitScreen_MouseFull>{0} are și mouse-ul, fiindcă sunt patru controlere</SplitScreen_MouseFull>
+  <SplitScreen_HasMouse>{0} are mouse-ul și tastatura</SplitScreen_HasMouse>
+  <SplitScreen_Left>{0} a ieșit</SplitScreen_Left>
+  <SplitScreen_CantUnpause>{0} nu poate relua cât timp e deschisă o fereastră</SplitScreen_CantUnpause>
+  <SplitScreen_CantUnpauseAlone>Nu se poate relua cât timp e deschisă o fereastră</SplitScreen_CantUnpauseAlone>
+  <SplitScreen_PausedBy>{0} a pus pauză</SplitScreen_PausedBy>
+  <SplitScreen_Paused>În pauză</SplitScreen_Paused>
+  <SplitScreen_UnpausedBy>{0} a reluat jocul</SplitScreen_UnpausedBy>
+  <SplitScreen_Unpaused>Joc reluat</SplitScreen_Unpaused>
+  <SplitScreen_SpeedBy>{0} a setat viteza {1}</SplitScreen_SpeedBy>
+  <SplitScreen_ChangedWith>{0} a schimbat locul cu {1}</SplitScreen_ChangedWith>
+  <SplitScreen_Controls>{0} controlează deja: {1}</SplitScreen_Controls>
+  <SplitScreen_CamAutoBy>{0}, camere: unite când sunt aproape</SplitScreen_CamAutoBy>
+  <SplitScreen_CamSplitBy>{0}, camere: mereu împărțite</SplitScreen_CamSplitBy>
+  <SplitScreen_CamTogetherBy>{0}, camere: mereu împreună</SplitScreen_CamTogetherBy>
+  <SplitScreen_Intro>În timpul jocului, apasă Start pe un controler pentru a juca cu el. Fiecare controler în plus e alt jucător. Ca să te oprești, deschide cu Start roata meniului.</SplitScreen_Intro>
+  <SplitScreen_CamerasIntro>Cu mai mulți jucători, camerele celor care privesc același loc:</SplitScreen_CamerasIntro>
+  <SplitScreen_CamAuto>Unite când sunt aproape, separate când sunt departe</SplitScreen_CamAuto>
+  <SplitScreen_CamSplit>Mereu împărțite</SplitScreen_CamSplit>
+  <SplitScreen_CamTogether>Mereu împreună</SplitScreen_CamTogether>
+  <SplitScreen_FirstPad>Primul controler care se alătură:</SplitScreen_FirstPad>
+  <SplitScreen_IsPlayer1>e jucătorul 1, cu mouse și tastatură</SplitScreen_IsPlayer1>
+  <SplitScreen_IsPlayer2>e jucătorul 2; 1 are mouse-ul și tastatura</SplitScreen_IsPlayer2>
+  <SplitScreen_CursorSpeed>Viteza cursorului: {0}</SplitScreen_CursorSpeed>
+  <SplitScreen_ViewSpeed>Viteza vederii: {0}</SplitScreen_ViewSpeed>
+  <SplitScreen_ZoomSpeed>Viteza zoomului: {0}</SplitScreen_ZoomSpeed>
+  <SplitScreen_ShowHints>Arată ce fac butoanele controlerului în locul filelor de jos</SplitScreen_ShowHints>
+  <SplitScreen_Settle>Cursorul se prinde de oameni și animale</SplitScreen_Settle>
+  <SplitScreen_ThisMap>LB și RB parcurg doar coloniștii de pe harta afișată</SplitScreen_ThisMap>
+  <SplitScreen_Background>Controlerele merg și când altă fereastră e activă</SplitScreen_Background>
+  <SplitScreen_ArrangeWheel>Aranjează roata meniului...</SplitScreen_ArrangeWheel>
+  <SplitScreen_Players>Jucători:</SplitScreen_Players>
+  <SplitScreen_WithMouse>mouse și tastatură</SplitScreen_WithMouse>
+  <SplitScreen_PadGone>controler dispărut</SplitScreen_PadGone>
+  <SplitScreen_WithPad>controler</SplitScreen_WithPad>
+  <SplitScreen_Remove>Elimină</SplitScreen_Remove>
+  <SplitScreen_SteamInput>Controlere / Ecran împărțit nu îți poate folosi controlerul. Probabil Steam Input îl transformă în tastatură și mouse.\n\nÎnchide RimWorld. În Steam, dă clic dreapta pe RimWorld, alege Proprietăți, apoi Controler. Apoi:\n\n- Setează suprascrierea la „Dezactivează Steam Input”. Nu pentru controlere PlayStation sau Nintendo pe Windows.\n\n- Sau păstrează Steam Input și alege aranjamentul „Gamepad”.</SplitScreen_SteamInput>
+  <SplitScreen_DontShowAgain>Nu mai arăta</SplitScreen_DontShowAgain>
+  <SplitScreen_HelpDolly>Mută vederea cu maneta dreaptă sau împinge cursorul în margine cu cea stângă.\n\nApasă maneta dreaptă pentru a merge la selecție.</SplitScreen_HelpDolly>
+  <SplitScreen_HelpZoom>Apropie cu {0} și depărtează cu {1}.</SplitScreen_HelpZoom>
+  <SplitScreen_HelpWorld>Rotește planeta cu maneta dreaptă. Apropie cu {0} și depărtează cu {1}.</SplitScreen_HelpWorld>
+  <SplitScreen_HelpPause>Apasă {0} pentru pauză sau reluare.\n\nPoți da ordine în timpul pauzei.</SplitScreen_HelpPause>
+  <SplitScreen_HelpTime>Poți grăbi timpul: apasă {0} și alege o viteză din roata meniului.</SplitScreen_HelpTime>
+  <SplitScreen_HelpDraft>Pentru a controla direct coloniștii în luptă, selectează-i și apasă {0} ca să-i recrutezi. Apoi apasă {1} unde să meargă sau pe cine să atace.\n\nNu îi lăsa recrutați mult timp: nu pot munci, mânca sau dormi.</SplitScreen_HelpDraft>
+  <SplitScreen_HelpQueue>Pentru mai multe ordine executate pe rând, ține apăsată maneta stângă ({0}) în timp ce apeși {1}.\n\nDacă o ții în timp ce apeși {2}, adaugi la selecție.</SplitScreen_HelpQueue>
+  <SplitScreen_HelpPad>Cu controlerul: unde scrie „clic”, apasă {0}. Unde scrie „clic dreapta” sau „trăgaci stâng”, apasă {1}.</SplitScreen_HelpPad>
+  <SplitScreen_HintsMore>Ghidul butoanelor din bara de jos...</SplitScreen_HintsMore>
+  <SplitScreen_HintsLayout>Unde apare ajutorul din bara de jos:</SplitScreen_HintsLayout>
+  <SplitScreen_HintsPerPlayer>Sub fiecare jucător</SplitScreen_HintsPerPlayer>
+  <SplitScreen_HintsShared>O bară comună</SplitScreen_HintsShared>
+  <SplitScreen_HintsRows>Un rând pe toată lățimea pentru fiecare</SplitScreen_HintsRows>
+  <SplitScreen_HintsSharedNote>Acestea două necesită doi jucători unul lângă altul.</SplitScreen_HintsSharedNote>
+  <SplitScreen_EnglishText>Dezactivează traducerile acestui mod (în engleză)</SplitScreen_EnglishText>
+  <SplitScreen_ItemOptions>Opțiuni</SplitScreen_ItemOptions>
+  <SplitScreen_ChangeMaterial>Schimbă materialul</SplitScreen_ChangeMaterial>
+  <SplitScreen_ScrollBuild>Derulează meniul de construcție când e înalt, în loc să acopere ecranul</SplitScreen_ScrollBuild>
+  <SplitScreen_HideUnfound>La căutarea în meniul de construcție, ascunde ce nu se potrivește în loc să estompezi</SplitScreen_HideUnfound>
+  <SplitScreen_RemoveMark>Șterge marcajul</SplitScreen_RemoveMark>
+  <SplitScreen_TabsButton>File parcurse de {0} și {1}...</SplitScreen_TabsButton>
+  <SplitScreen_TabsIntro>{0} și {1} trec de la fila deschisă la următoarea bifată.</SplitScreen_TabsIntro>
+</LanguageData>

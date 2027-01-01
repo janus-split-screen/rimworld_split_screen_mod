@@ -4,6 +4,8 @@ using UnityEngine;
 using Verse;
 using Verse.Sound;
 
+using static SplitScreen.Lang;
+
 namespace SplitScreen;
 
 /// Who plays: joining, leaving, and controllers that get lost.
@@ -22,7 +24,7 @@ public static class Session {
         leaving.Sort((a, b) => b.Index.CompareTo(a.Index)); // removing player 1 moves player 2 there
         foreach (var p in leaving) Remove(p);
         leaving.Clear();
-        foreach (var pad in Joining) if (Split.Players.Count < MaxPlayers) { var n = Split.Add(pad); if (pad == null && n.Index > 0) Shared.Toast(n, "joined with mouse and keyboard"); }
+        foreach (var pad in Joining) if (Split.Players.Count < MaxPlayers) { var n = Split.Add(pad); if (pad == null && n.Index > 0) Shared.Toast(n, T("JoinedMouse", n.Name)); }
         Joining.Clear();
         if (mouseFirst) MouseFirst();
         Launch.Load();
@@ -37,15 +39,15 @@ public static class Session {
             if (!playing) continue;
             p.Lost = true;
             if (!Find.TickManager.Paused) Find.TickManager.Pause();
-            Shared.Toast(p, p.Own is Launch.Awaited ? "has no controller yet. Plug one in, or press Start on a free one" : "lost their controller. Press Start on one to go on", 8,
-                p.Own is Launch.Awaited ? "No controller yet. Plug one in, or press Start on a free one" : "The controller is gone. Press Start on one to go on");
+            bool awaited = p.Own is Launch.Awaited;
+            Shared.Toast(p, T(awaited ? "NoPadYet" : "PadLost", p.Name), 8, T(awaited ? "NoPadYetAlone" : "PadLostAlone"));
         }
         if (playing && Whole.Waiting is { Connected: true } starter && Split.Players.Count == 0) { Join(starter, starter.Read().Buttons); hinted = true; }
         if (playing && Split.Active) Whole.Waiting = null;
         if (!playing) hinted = false;
         else if (!hinted && Devices.Pads.Exists(d => !Split.Players.Exists(p => p.Own == d))) {
             hinted = true;
-            if (!Launch.SetPlayers) Messages.Message(Settings.Cur.mouseWithFirst ? "Press any button on a controller to play with it." : "Press Start on a controller to play with it.", MessageTypeDefOf.SilentInput, false);
+            if (!Launch.SetPlayers) Messages.Message(T(Settings.Cur.mouseWithFirst ? "PressAnyToPlay" : "PressStartToPlay"), MessageTypeDefOf.SilentInput, false);
         }
         foreach (var pad in Devices.Pads) {
             if (Split.Players.Exists(p => p.Own == pad)) continue;
@@ -65,7 +67,7 @@ public static class Session {
 
     public static bool Listening => Background || Settings.Cur.background || Application.isFocused;
 
-    private static void Give(Player p, IPad pad, Btn held) { p.Pad = pad; p.Lost = false; p.Before = held; Shared.Toast(p, "is back", alone: "The controller is back"); }
+    private static void Give(Player p, IPad pad, Btn held) { p.Pad = pad; p.Lost = false; p.Before = held; Shared.Toast(p, T("Back_", p.Name), alone: T("BackAlone")); }
 
     public static void Join(IPad pad, Btn held = 0) {
         var lost = Split.Players.Find(p => p.Lost);
@@ -74,7 +76,7 @@ public static class Session {
         if (Split.Players.Count >= MaxPlayers) return;
         var n = Split.Add(pad);
         n.Before = held;
-        Shared.Toast(n, "joined", alone: "Playing with the controller");
+        Shared.Toast(n, T("Joined", n.Name), alone: T("JoinedAlone"));
         SoundDefOf.Tick_High.PlayOneShotOnCamera();
     }
 
@@ -84,7 +86,7 @@ public static class Session {
         if (all.Count == 0) return;
         if (Settings.Cur.mouseWithFirst) { if (mouse != null) Leave(mouse); return; }
         if (mouse != null) return;
-        if (all.Count >= MaxPlayers) { Shared.Toast(all[0], "has the mouse too, because there are four controllers"); return; }
+        if (all.Count >= MaxPlayers) { Shared.Toast(all[0], T("MouseFull", all[0].Name)); return; }
         mouseFirst = true;
     }
     private static bool mouseFirst;
@@ -102,7 +104,7 @@ public static class Session {
         Split.Players.Remove(b); Split.Players.Insert(1, b);
         Split.Seats.Remove(b); Split.Seats.Insert(Split.Seats.IndexOf(a) + 1, b);
         for (int i = 0; i < Split.Players.Count; i++) { Split.Players[i].Index = i; Split.Players[i].DropView(); }
-        Shared.Toast(a, "has the mouse and keyboard");
+        Shared.Toast(a, T("HasMouse", a.Name));
         Merge.Reset();
     }
 
@@ -112,7 +114,7 @@ public static class Session {
     private static void Remove(Player p) {
         var all = Split.Players;
         if (!all.Contains(p)) return;
-        Shared.Toast(p, "left");
+        Shared.Toast(p, T("Left", p.Name));
         if (p.Index == 0 && all.Count > 1) {
             // Player 1's interface and camera are the game's own, so the next player moves in there.
             var n = all[1];

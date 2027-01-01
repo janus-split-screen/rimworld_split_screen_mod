@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SplitScreen_ModName>Puldid / Jagatud ekraan</SplitScreen_ModName>
+  <SplitScreen_Player>Mängija {0}</SplitScreen_Player>
+  <SplitScreen_BtnA>Vali, paiguta, kinnita</SplitScreen_BtnA>
+  <SplitScreen_Back>Tagasi</SplitScreen_Back>
+  <SplitScreen_BtnX>Käsk, parem hiirenupp</SplitScreen_BtnX>
+  <SplitScreen_BtnY>Tegevusratas</SplitScreen_BtnY>
+  <SplitScreen_BtnLB>Eelmine kolonist või vahekaart, pööra</SplitScreen_BtnLB>
+  <SplitScreen_BtnRB>Järgmine kolonist või vahekaart, pööra</SplitScreen_BtnRB>
+  <SplitScreen_BtnSelect>Ratas „Mine“</SplitScreen_BtnSelect>
+  <SplitScreen_BtnStart>Menüüratas, liitu</SplitScreen_BtnStart>
+  <SplitScreen_BtnLS>Hoia: käsud järjekorda, vali rohkem</SplitScreen_BtnLS>
+  <SplitScreen_BtnRS>Keskenda valikule, vaba kursor akendes</SplitScreen_BtnRS>
+  <SplitScreen_BtnUp>Võitlusesse, hoia: võta juhtimine, üles</SplitScreen_BtnUp>
+  <SplitScreen_BtnDown>Paus, alla</SplitScreen_BtnDown>
+  <SplitScreen_BtnLeft>Eelmine asi, pööra, vasakule</SplitScreen_BtnLeft>
+  <SplitScreen_BtnRight>Järgmine asi, pööra, paremale</SplitScreen_BtnRight>
+  <SplitScreen_LStickClick>Vasaku kangi vajutus</SplitScreen_LStickClick>
+  <SplitScreen_RStickClick>Parema kangi vajutus</SplitScreen_RStickClick>
+  <SplitScreen_DUp>Suunanupp üles</SplitScreen_DUp>
+  <SplitScreen_DDown>Suunanupp alla</SplitScreen_DDown>
+  <SplitScreen_DLeft>Suunanupp vasakule</SplitScreen_DLeft>
+  <SplitScreen_DRight>Suunanupp paremale</SplitScreen_DRight>
+  <SplitScreen_Cross>Rist</SplitScreen_Cross>
+  <SplitScreen_Circle>Ring</SplitScreen_Circle>
+  <SplitScreen_Square>Ruut</SplitScreen_Square>
+  <SplitScreen_Triangle>Kolmnurk</SplitScreen_Triangle>
+  <SplitScreen_ButtonsIntro>Vali, mida muuta, ja vajuta siis puldil selle jaoks soovitud nuppu. Need kaks vahetavad kohad.</SplitScreen_ButtonsIntro>
+  <SplitScreen_PressAButton>Vajuta nuppu...</SplitScreen_PressAButton>
+  <SplitScreen_StandardLayout>Vaikepaigutus</SplitScreen_StandardLayout>
+  <SplitScreen_ControllerButtons>Puldi nupud</SplitScreen_ControllerButtons>
+  <SplitScreen_ControllerButtonsMore>Puldi nupud...</SplitScreen_ControllerButtonsMore>
+  <SplitScreen_PutDown>Pane maha</SplitScreen_PutDown>
+  <SplitScreen_PickUp>Võta üles</SplitScreen_PickUp>
+  <SplitScreen_Show>Näita</SplitScreen_Show>
+  <SplitScreen_Hide>Peida</SplitScreen_Hide>
+  <SplitScreen_Page>Leht</SplitScreen_Page>
+  <SplitScreen_Done>Valmis</SplitScreen_Done>
+  <SplitScreen_Choose>Vali</SplitScreen_Choose>
+  <SplitScreen_Close>Sulge</SplitScreen_Close>
+  <SplitScreen_More>Veel</SplitScreen_More>
+  <SplitScreen_Arrange>Järjesta</SplitScreen_Arrange>
+  <SplitScreen_Type>Kirjuta</SplitScreen_Type>
+  <SplitScreen_Delete>Kustuta</SplitScreen_Delete>
+  <SplitScreen_Space>Tühik</SplitScreen_Space>
+  <SplitScreen_Capitals>Suurtähed</SplitScreen_Capitals>
+  <SplitScreen_Letters>Muud tähed</SplitScreen_Letters>
+  <SplitScreen_ChoosePlace>Vali koht</SplitScreen_ChoosePlace>
+  <SplitScreen_Next>Edasi</SplitScreen_Next>
+  <SplitScreen_Cancel>Tühista</SplitScreen_Cancel>
+  <SplitScreen_Zoom>Suum</SplitScreen_Zoom>
+  <SplitScreen_Select>Vali</SplitScreen_Select>
+  <SplitScreen_Actions>Tegevused</SplitScreen_Actions>
+  <SplitScreen_Menu>Menüü</SplitScreen_Menu>
+  <SplitScreen_GoTo>Mine</SplitScreen_GoTo>
+  <SplitScreen_Buttons>Nupud</SplitScreen_Buttons>
+  <SplitScreen_Press>Vajuta</SplitScreen_Press>
+  <SplitScreen_RightClick>Paremklõps</SplitScreen_RightClick>
+  <SplitScreen_Highlight>Esiletõst</SplitScreen_Highlight>
+  <SplitScreen_Change>Muuda</SplitScreen_Change>
+  <SplitScreen_Raise>Tõsta prioriteeti</SplitScreen_Raise>
+  <SplitScreen_Lower>Langeta prioriteeti</SplitScreen_Lower>
+  <SplitScreen_OnOff>Sisse, välja</SplitScreen_OnOff>
+  <SplitScreen_Set>Määra</SplitScreen_Set>
+  <SplitScreen_Randomize>Juhuslik</SplitScreen_Randomize>
+  <SplitScreen_LeaveBehind>Jäta maha</SplitScreen_LeaveBehind>
+  <SplitScreen_TakeAlong>Võta kaasa</SplitScreen_TakeAlong>
+  <SplitScreen_Person>Isik</SplitScreen_Person>
+  <SplitScreen_Tabs>Vahekaardid</SplitScreen_Tabs>
+  <SplitScreen_PreviousPage>Eelmine leht</SplitScreen_PreviousPage>
+  <SplitScreen_FreeCursor>Vaba kursor</SplitScreen_FreeCursor>
+  <SplitScreen_NextPerson>Järgmine isik</SplitScreen_NextPerson>
+  <SplitScreen_StartGame>Alusta mängu</SplitScreen_StartGame>
+  <SplitScreen_PagesHere>Siinsed lehed</SplitScreen_PagesHere>
+  <SplitScreen_Pages>Lehed</SplitScreen_Pages>
+  <SplitScreen_DoAttack>Tee, ründa</SplitScreen_DoAttack>
+  <SplitScreen_LetGo>Lase lahti</SplitScreen_LetGo>
+  <SplitScreen_Target>Sihi</SplitScreen_Target>
+  <SplitScreen_PlaceDrag>Paiguta, hoia: lohista</SplitScreen_PlaceDrag>
+  <SplitScreen_Turn>Pööra</SplitScreen_Turn>
+  <SplitScreen_Shape>Kuju</SplitScreen_Shape>
+  <SplitScreen_WholeVein>Hoia: terve soon</SplitScreen_WholeVein>
+  <SplitScreen_PutAway>Pane ära</SplitScreen_PutAway>
+  <SplitScreen_BuildElse>Ehita muud</SplitScreen_BuildElse>
+  <SplitScreen_SelectMore>Vali rohkem</SplitScreen_SelectMore>
+  <SplitScreen_QueueOrder>Käsk järjekorda</SplitScreen_QueueOrder>
+  <SplitScreen_Order>Käsk</SplitScreen_Order>
+  <SplitScreen_HoldQueue>Hoia: järjekorda</SplitScreen_HoldQueue>
+  <SplitScreen_Draft>Võitlusesse</SplitScreen_Draft>
+  <SplitScreen_Undraft>Võitlusest välja</SplitScreen_Undraft>
+  <SplitScreen_HoldControl>{0}, hoia: juhi</SplitScreen_HoldControl>
+  <SplitScreen_Details>Üksikasjad</SplitScreen_Details>
+  <SplitScreen_Deselect>Tühista valik</SplitScreen_Deselect>
+  <SplitScreen_Colonists>Kolonistid</SplitScreen_Colonists>
+  <SplitScreen_Resume>Jätka</SplitScreen_Resume>
+  <SplitScreen_Pause>Paus</SplitScreen_Pause>
+  <SplitScreen_ToButtons>Nuppude juurde</SplitScreen_ToButtons>
+  <SplitScreen_ToTree>Puu juurde</SplitScreen_ToTree>
+  <SplitScreen_HoldAddQueue>Hoia: lisa järjekorda</SplitScreen_HoldAddQueue>
+  <SplitScreen_TakeControl>Võta juhtimine</SplitScreen_TakeControl>
+  <SplitScreen_Speed>Kiirus {0}</SplitScreen_Speed>
+  <SplitScreen_Cameras>Kaamerad</SplitScreen_Cameras>
+  <SplitScreen_Options>Puldi seaded</SplitScreen_Options>
+  <SplitScreen_SwapSides>Vaheta pooli</SplitScreen_SwapSides>
+  <SplitScreen_ChangePlaces>Vaheta kohad</SplitScreen_ChangePlaces>
+  <SplitScreen_HideHelper>Peida õpiabiline</SplitScreen_HideHelper>
+  <SplitScreen_ShowHelper>Näita õpiabilist</SplitScreen_ShowHelper>
+  <SplitScreen_MouseWith1>Hiir: mängijal 1</SplitScreen_MouseWith1>
+  <SplitScreen_MouseOwn>Hiir: eraldi mängija</SplitScreen_MouseOwn>
+  <SplitScreen_LeaveGame>Lahku mängust</SplitScreen_LeaveGame>
+  <SplitScreen_PutPadAway>Pane pult ära</SplitScreen_PutPadAway>
+  <SplitScreen_ChangePlacesWith>Vaheta kohad:</SplitScreen_ChangePlacesWith>
+  <SplitScreen_Home>Kodu</SplitScreen_Home>
+  <SplitScreen_MarkPlace>Märgi see koht</SplitScreen_MarkPlace>
+  <SplitScreen_PlaceAt>Koht {0}, {1}</SplitScreen_PlaceAt>
+  <SplitScreen_EightEntries>Ratta igal lehel on kaheksa kirjet. Rattas endas vajuta sama tegemiseks {0}.</SplitScreen_EightEntries>
+  <SplitScreen_Up>Üles</SplitScreen_Up>
+  <SplitScreen_Down>Alla</SplitScreen_Down>
+  <SplitScreen_StandardArrangement>Vaikejärjestus</SplitScreen_StandardArrangement>
+  <SplitScreen_Moving>(liigutamine)</SplitScreen_Moving>
+  <SplitScreen_Hidden>(peidetud)</SplitScreen_Hidden>
+  <SplitScreen_WaitingFor>Pausil, ootame: {0}</SplitScreen_WaitingFor>
+  <SplitScreen_JoinedMouse>{0} liitus hiire ja klaviatuuriga</SplitScreen_JoinedMouse>
+  <SplitScreen_NoPadYet>{0}: pulti veel pole. Ühenda pult või vajuta vabal puldil Start</SplitScreen_NoPadYet>
+  <SplitScreen_NoPadYetAlone>Pulti veel pole. Ühenda pult või vajuta vabal puldil Start</SplitScreen_NoPadYetAlone>
+  <SplitScreen_PadLost>{0} kaotas puldi. Jätkamiseks vajuta mõnel puldil Start</SplitScreen_PadLost>
+  <SplitScreen_PadLostAlone>Pult on kadunud. Jätkamiseks vajuta mõnel puldil Start</SplitScreen_PadLostAlone>
+  <SplitScreen_PressAnyToPlay>Puldiga mängimiseks vajuta selle mis tahes nuppu.</SplitScreen_PressAnyToPlay>
+  <SplitScreen_PressStartToPlay>Puldiga mängimiseks vajuta sellel Start.</SplitScreen_PressStartToPlay>
+  <SplitScreen_Back_>{0} on tagasi</SplitScreen_Back_>
+  <SplitScreen_BackAlone>Pult on tagasi</SplitScreen_BackAlone>
+  <SplitScreen_Joined>{0} liitus</SplitScreen_Joined>
+  <SplitScreen_JoinedAlone>Mängid puldiga</SplitScreen_JoinedAlone>
+  <SplitScreen_MouseFull>{0} saab ka hiire, sest pulte on neli</SplitScreen_MouseFull>
+  <SplitScreen_HasMouse>{0}: hiir ja klaviatuur</SplitScreen_HasMouse>
+  <SplitScreen_Left>{0} lahkus</SplitScreen_Left>
+  <SplitScreen_CantUnpause>{0} ei saa jätkata, kuni aken on lahti</SplitScreen_CantUnpause>
+  <SplitScreen_CantUnpauseAlone>Ei saa jätkata, kuni aken on lahti</SplitScreen_CantUnpauseAlone>
+  <SplitScreen_PausedBy>{0} pani pausile</SplitScreen_PausedBy>
+  <SplitScreen_Paused>Pausil</SplitScreen_Paused>
+  <SplitScreen_UnpausedBy>{0} jätkas mängu</SplitScreen_UnpausedBy>
+  <SplitScreen_Unpaused>Mäng jätkub</SplitScreen_Unpaused>
+  <SplitScreen_SpeedBy>{0} määras kiiruse {1}</SplitScreen_SpeedBy>
+  <SplitScreen_ChangedWith>{0} ja {1} vahetasid kohad</SplitScreen_ChangedWith>
+  <SplitScreen_Controls>{0} juhib juba tegelast {1}</SplitScreen_Controls>
+  <SplitScreen_CamAutoBy>{0}, kaamerad: lähestikku koos</SplitScreen_CamAutoBy>
+  <SplitScreen_CamSplitBy>{0}, kaamerad: alati jagatud</SplitScreen_CamSplitBy>
+  <SplitScreen_CamTogetherBy>{0}, kaamerad: alati koos</SplitScreen_CamTogetherBy>
+  <SplitScreen_Intro>Puldiga mängimiseks vajuta mängu ajal sellel Start. Iga järgmine pult on uus mängija. Lõpetamiseks ava Start-nupuga menüüratas.</SplitScreen_Intro>
+  <SplitScreen_CamerasIntro>Mitme mängija korral sama kohta vaatajate kaamerad:</SplitScreen_CamerasIntro>
+  <SplitScreen_CamAuto>Lähestikku koos, eemal jagatud</SplitScreen_CamAuto>
+  <SplitScreen_CamSplit>Alati jagatud</SplitScreen_CamSplit>
+  <SplitScreen_CamTogether>Alati koos</SplitScreen_CamTogether>
+  <SplitScreen_FirstPad>Esimene liituv pult:</SplitScreen_FirstPad>
+  <SplitScreen_IsPlayer1>on mängija 1, kellel on ka hiir ja klaviatuur</SplitScreen_IsPlayer1>
+  <SplitScreen_IsPlayer2>on mängija 2, mängijal 1 on hiir ja klaviatuur</SplitScreen_IsPlayer2>
+  <SplitScreen_CursorSpeed>Kursori kiirus: {0}</SplitScreen_CursorSpeed>
+  <SplitScreen_ViewSpeed>Vaate kiirus: {0}</SplitScreen_ViewSpeed>
+  <SplitScreen_ZoomSpeed>Suumi kiirus: {0}</SplitScreen_ZoomSpeed>
+  <SplitScreen_ShowHints>Näita alumiste vahekaartide asemel, mida puldi nupud teevad</SplitScreen_ShowHints>
+  <SplitScreen_Settle>Kursor haakub inimeste ja loomade külge</SplitScreen_Settle>
+  <SplitScreen_ThisMap>LB ja RB käivad läbi ainult vaadatava kaardi kolonistid</SplitScreen_ThisMap>
+  <SplitScreen_Background>Puldid töötavad ka siis, kui fookus on teisel aknal</SplitScreen_Background>
+  <SplitScreen_ArrangeWheel>Järjesta menüüratas...</SplitScreen_ArrangeWheel>
+  <SplitScreen_Players>Mängijad:</SplitScreen_Players>
+  <SplitScreen_WithMouse>hiir ja klaviatuur</SplitScreen_WithMouse>
+  <SplitScreen_PadGone>pult on kadunud</SplitScreen_PadGone>
+  <SplitScreen_WithPad>pult</SplitScreen_WithPad>
+  <SplitScreen_Remove>Eemalda</SplitScreen_Remove>
+  <SplitScreen_SteamInput>Puldid / Jagatud ekraan ei saa sinu pulti kasutada. Tõenäoliselt muudab Steam Input selle klaviatuuriks ja hiireks.\n\nSulge RimWorld. Paremklõpsa Steamis RimWorldil, vali Atribuudid (Properties) ja siis Pult (Controller). Seejärel tee üht:\n\n- Määra alistuseks „Disable Steam Input“ (keela Steam Input). Mitte PlayStationi ega Nintendo pultidele Windowsis.\n\n- Või jäta Steam Input alles ja vali paigutus „Gamepad“.</SplitScreen_SteamInput>
+  <SplitScreen_DontShowAgain>Ära enam näita</SplitScreen_DontShowAgain>
+  <SplitScreen_HelpDolly>Liiguta vaadet parema kangiga või lükka vasakuga kursor vastu serva.\n\nValitu juurde minekuks vajuta paremat kangi.</SplitScreen_HelpDolly>
+  <SplitScreen_HelpZoom>Suumi sisse: {0}. Suumi välja: {1}.</SplitScreen_HelpZoom>
+  <SplitScreen_HelpWorld>Pööra planeeti parema kangiga. Suumi sisse: {0}. Suumi välja: {1}.</SplitScreen_HelpWorld>
+  <SplitScreen_HelpPause>Pausiks või jätkamiseks vajuta {0}.\n\nPausi ajal saab käske anda.</SplitScreen_HelpPause>
+  <SplitScreen_HelpTime>Aega saab kiirendada: vajuta {0} ja vali menüürattast kiirus.</SplitScreen_HelpTime>
+  <SplitScreen_HelpDraft>Kolonistide otse juhtimiseks lahingus vali nad ja vajuta {0}, et saata nad võitlusesse. Seejärel vajuta {1} sinna, kuhu nad peavad minema, või sellele, keda nad peavad ründama.\n\nÄra hoia neid kaua võitlusrežiimis: nad ei saa töötada, süüa ega magada.</SplitScreen_HelpDraft>
+  <SplitScreen_HelpQueue>Mitme järjest täidetava käsu andmiseks hoia vasak kang all ({0}) ja vajuta {1}.\n\nKui hoiad seda all ja vajutad {2}, lisatakse valikule.</SplitScreen_HelpQueue>
+  <SplitScreen_HelpPad>Puldiga: kus on kirjas „klõpsa“, vajuta {0}. Kus on „paremklõps“ või „vasak päästik“, vajuta {1}.</SplitScreen_HelpPad>
+  <SplitScreen_HintsMore>Alumise riba nupujuhis...</SplitScreen_HintsMore>
+  <SplitScreen_HintsLayout>Kus näidata alumise riba vihjeid:</SplitScreen_HintsLayout>
+  <SplitScreen_HintsPerPlayer>Iga mängija all</SplitScreen_HintsPerPlayer>
+  <SplitScreen_HintsShared>Üks ühine riba</SplitScreen_HintsShared>
+  <SplitScreen_HintsRows>Igale mängijale täislaiuses rida</SplitScreen_HintsRows>
+  <SplitScreen_HintsSharedNote>Need kaks eeldavad kaht mängijat kõrvuti.</SplitScreen_HintsSharedNote>
+  <SplitScreen_EnglishText>Keela selle modi tõlked (kasuta inglise keelt)</SplitScreen_EnglishText>
+  <SplitScreen_ItemOptions>Valikud</SplitScreen_ItemOptions>
+  <SplitScreen_ChangeMaterial>Vaheta materjali</SplitScreen_ChangeMaterial>
+  <SplitScreen_ScrollBuild>Keri kõrget ehitusmenüüd, selle asemel et see ekraani kataks</SplitScreen_ScrollBuild>
+  <SplitScreen_HideUnfound>Ehitusmenüüs otsides peida mittesobivad, selle asemel et need tuhmiks muuta</SplitScreen_HideUnfound>
+  <SplitScreen_RemoveMark>Eemalda märge</SplitScreen_RemoveMark>
+  <SplitScreen_TabsButton>Vahelehed, mida {0} ja {1} läbivad...</SplitScreen_TabsButton>
+  <SplitScreen_TabsIntro>{0} ja {1} liiguvad avatud vahelehelt järgmisele märgitud vahelehele.</SplitScreen_TabsIntro>
+</LanguageData>

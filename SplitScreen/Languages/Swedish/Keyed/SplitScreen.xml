@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SplitScreen_ModName>Handkontroller / Delad skärm</SplitScreen_ModName>
+  <SplitScreen_Player>Spelare {0}</SplitScreen_Player>
+  <SplitScreen_BtnA>Markera, placera, välj</SplitScreen_BtnA>
+  <SplitScreen_Back>Tillbaka</SplitScreen_Back>
+  <SplitScreen_BtnX>Order, höger musknapp</SplitScreen_BtnX>
+  <SplitScreen_BtnY>Åtgärdshjul</SplitScreen_BtnY>
+  <SplitScreen_BtnLB>Föregående kolonist eller flik, rotera</SplitScreen_BtnLB>
+  <SplitScreen_BtnRB>Nästa kolonist eller flik, rotera</SplitScreen_BtnRB>
+  <SplitScreen_BtnSelect>”Gå till”-hjul</SplitScreen_BtnSelect>
+  <SplitScreen_BtnStart>Menyhjul, gå med</SplitScreen_BtnStart>
+  <SplitScreen_BtnLS>Håll: köa order, markera fler</SplitScreen_BtnLS>
+  <SplitScreen_BtnRS>Centrera på markeringen, fri pekare i fönster</SplitScreen_BtnRS>
+  <SplitScreen_BtnUp>Kommendera, håll: ta kontrollen, upp</SplitScreen_BtnUp>
+  <SplitScreen_BtnDown>Paus, ned</SplitScreen_BtnDown>
+  <SplitScreen_BtnLeft>Föregående sak, rotera, vänster</SplitScreen_BtnLeft>
+  <SplitScreen_BtnRight>Nästa sak, rotera, höger</SplitScreen_BtnRight>
+  <SplitScreen_LStickClick>Tryck in vänster spak</SplitScreen_LStickClick>
+  <SplitScreen_RStickClick>Tryck in höger spak</SplitScreen_RStickClick>
+  <SplitScreen_DUp>Styrkors upp</SplitScreen_DUp>
+  <SplitScreen_DDown>Styrkors ned</SplitScreen_DDown>
+  <SplitScreen_DLeft>Styrkors vänster</SplitScreen_DLeft>
+  <SplitScreen_DRight>Styrkors höger</SplitScreen_DRight>
+  <SplitScreen_Cross>Kryss</SplitScreen_Cross>
+  <SplitScreen_Circle>Ring</SplitScreen_Circle>
+  <SplitScreen_Square>Fyrkant</SplitScreen_Square>
+  <SplitScreen_Triangle>Triangel</SplitScreen_Triangle>
+  <SplitScreen_ButtonsIntro>Välj vad du vill ändra och tryck sedan på knappen för det på handkontrollen. De två byter plats.</SplitScreen_ButtonsIntro>
+  <SplitScreen_PressAButton>Tryck på en knapp...</SplitScreen_PressAButton>
+  <SplitScreen_StandardLayout>Standardlayout</SplitScreen_StandardLayout>
+  <SplitScreen_ControllerButtons>Handkontrollens knappar</SplitScreen_ControllerButtons>
+  <SplitScreen_ControllerButtonsMore>Handkontrollens knappar...</SplitScreen_ControllerButtonsMore>
+  <SplitScreen_PutDown>Ställ ned</SplitScreen_PutDown>
+  <SplitScreen_PickUp>Plocka upp</SplitScreen_PickUp>
+  <SplitScreen_Show>Visa</SplitScreen_Show>
+  <SplitScreen_Hide>Dölj</SplitScreen_Hide>
+  <SplitScreen_Page>Sida</SplitScreen_Page>
+  <SplitScreen_Done>Klar</SplitScreen_Done>
+  <SplitScreen_Choose>Välj</SplitScreen_Choose>
+  <SplitScreen_Close>Stäng</SplitScreen_Close>
+  <SplitScreen_More>Mer</SplitScreen_More>
+  <SplitScreen_Arrange>Ordna</SplitScreen_Arrange>
+  <SplitScreen_Type>Skriv</SplitScreen_Type>
+  <SplitScreen_Delete>Radera</SplitScreen_Delete>
+  <SplitScreen_Space>Blanksteg</SplitScreen_Space>
+  <SplitScreen_Capitals>Versaler</SplitScreen_Capitals>
+  <SplitScreen_Letters>Andra bokstäver</SplitScreen_Letters>
+  <SplitScreen_ChoosePlace>Välj plats</SplitScreen_ChoosePlace>
+  <SplitScreen_Next>Nästa</SplitScreen_Next>
+  <SplitScreen_Cancel>Avbryt</SplitScreen_Cancel>
+  <SplitScreen_Zoom>Zooma</SplitScreen_Zoom>
+  <SplitScreen_Select>Markera</SplitScreen_Select>
+  <SplitScreen_Actions>Åtgärder</SplitScreen_Actions>
+  <SplitScreen_Menu>Meny</SplitScreen_Menu>
+  <SplitScreen_GoTo>Gå till</SplitScreen_GoTo>
+  <SplitScreen_Buttons>Knappar</SplitScreen_Buttons>
+  <SplitScreen_Press>Tryck</SplitScreen_Press>
+  <SplitScreen_RightClick>Högerklick</SplitScreen_RightClick>
+  <SplitScreen_Highlight>Framhävning</SplitScreen_Highlight>
+  <SplitScreen_Change>Ändra</SplitScreen_Change>
+  <SplitScreen_Raise>Höj prioritet</SplitScreen_Raise>
+  <SplitScreen_Lower>Sänk prioritet</SplitScreen_Lower>
+  <SplitScreen_OnOff>På, av</SplitScreen_OnOff>
+  <SplitScreen_Set>Ange</SplitScreen_Set>
+  <SplitScreen_Randomize>Slumpa</SplitScreen_Randomize>
+  <SplitScreen_LeaveBehind>Lämna kvar</SplitScreen_LeaveBehind>
+  <SplitScreen_TakeAlong>Ta med</SplitScreen_TakeAlong>
+  <SplitScreen_Person>Person</SplitScreen_Person>
+  <SplitScreen_Tabs>Flikar</SplitScreen_Tabs>
+  <SplitScreen_PreviousPage>Föregående sida</SplitScreen_PreviousPage>
+  <SplitScreen_FreeCursor>Fri pekare</SplitScreen_FreeCursor>
+  <SplitScreen_NextPerson>Nästa person</SplitScreen_NextPerson>
+  <SplitScreen_StartGame>Starta spelet</SplitScreen_StartGame>
+  <SplitScreen_PagesHere>Sidor här</SplitScreen_PagesHere>
+  <SplitScreen_Pages>Sidor</SplitScreen_Pages>
+  <SplitScreen_DoAttack>Utför, anfall</SplitScreen_DoAttack>
+  <SplitScreen_LetGo>Släpp</SplitScreen_LetGo>
+  <SplitScreen_Target>Sikta</SplitScreen_Target>
+  <SplitScreen_PlaceDrag>Placera, håll: dra</SplitScreen_PlaceDrag>
+  <SplitScreen_Turn>Vrid</SplitScreen_Turn>
+  <SplitScreen_Shape>Form</SplitScreen_Shape>
+  <SplitScreen_WholeVein>Håll: hela malmådern</SplitScreen_WholeVein>
+  <SplitScreen_PutAway>Lägg undan</SplitScreen_PutAway>
+  <SplitScreen_BuildElse>Bygg annat</SplitScreen_BuildElse>
+  <SplitScreen_SelectMore>Markera fler</SplitScreen_SelectMore>
+  <SplitScreen_QueueOrder>Köa order</SplitScreen_QueueOrder>
+  <SplitScreen_Order>Order</SplitScreen_Order>
+  <SplitScreen_HoldQueue>Håll: köa</SplitScreen_HoldQueue>
+  <SplitScreen_Draft>Kommendera</SplitScreen_Draft>
+  <SplitScreen_Undraft>Upphäv kommendering</SplitScreen_Undraft>
+  <SplitScreen_HoldControl>{0}, håll: styr</SplitScreen_HoldControl>
+  <SplitScreen_Details>Detaljer</SplitScreen_Details>
+  <SplitScreen_Deselect>Avmarkera</SplitScreen_Deselect>
+  <SplitScreen_Colonists>Kolonister</SplitScreen_Colonists>
+  <SplitScreen_Resume>Fortsätt</SplitScreen_Resume>
+  <SplitScreen_Pause>Pausa</SplitScreen_Pause>
+  <SplitScreen_ToButtons>Till knapparna</SplitScreen_ToButtons>
+  <SplitScreen_ToTree>Till trädet</SplitScreen_ToTree>
+  <SplitScreen_HoldAddQueue>Håll: lägg till i kön</SplitScreen_HoldAddQueue>
+  <SplitScreen_TakeControl>Ta kontrollen</SplitScreen_TakeControl>
+  <SplitScreen_Speed>Hastighet {0}</SplitScreen_Speed>
+  <SplitScreen_Cameras>Kameror</SplitScreen_Cameras>
+  <SplitScreen_Options>Inställningar för handkontroll</SplitScreen_Options>
+  <SplitScreen_SwapSides>Byt sida</SplitScreen_SwapSides>
+  <SplitScreen_ChangePlaces>Byt plats</SplitScreen_ChangePlaces>
+  <SplitScreen_HideHelper>Dölj guiden</SplitScreen_HideHelper>
+  <SplitScreen_ShowHelper>Visa guiden</SplitScreen_ShowHelper>
+  <SplitScreen_MouseWith1>Mus: hos spelare 1</SplitScreen_MouseWith1>
+  <SplitScreen_MouseOwn>Mus: egen spelare</SplitScreen_MouseOwn>
+  <SplitScreen_LeaveGame>Lämna spelet</SplitScreen_LeaveGame>
+  <SplitScreen_PutPadAway>Lägg undan handkontrollen</SplitScreen_PutPadAway>
+  <SplitScreen_ChangePlacesWith>Byt plats med</SplitScreen_ChangePlacesWith>
+  <SplitScreen_Home>Hem</SplitScreen_Home>
+  <SplitScreen_MarkPlace>Markera platsen</SplitScreen_MarkPlace>
+  <SplitScreen_PlaceAt>Plats {0}, {1}</SplitScreen_PlaceAt>
+  <SplitScreen_EightEntries>Varje sida i hjulet har åtta poster. Tryck på {0} i själva hjulet för att göra samma sak.</SplitScreen_EightEntries>
+  <SplitScreen_Up>Upp</SplitScreen_Up>
+  <SplitScreen_Down>Ned</SplitScreen_Down>
+  <SplitScreen_StandardArrangement>Standardordning</SplitScreen_StandardArrangement>
+  <SplitScreen_Moving>(flyttas)</SplitScreen_Moving>
+  <SplitScreen_Hidden>(dold)</SplitScreen_Hidden>
+  <SplitScreen_WaitingFor>Pausat: väntar på {0}</SplitScreen_WaitingFor>
+  <SplitScreen_JoinedMouse>{0} anslöt med mus och tangentbord</SplitScreen_JoinedMouse>
+  <SplitScreen_NoPadYet>{0} har ingen handkontroll än. Anslut en eller tryck på Start på en ledig</SplitScreen_NoPadYet>
+  <SplitScreen_NoPadYetAlone>Ingen handkontroll än. Anslut en eller tryck på Start på en ledig</SplitScreen_NoPadYetAlone>
+  <SplitScreen_PadLost>{0} har tappat sin handkontroll. Tryck på Start på en för att fortsätta</SplitScreen_PadLost>
+  <SplitScreen_PadLostAlone>Handkontrollen är borta. Tryck på Start på en för att fortsätta</SplitScreen_PadLostAlone>
+  <SplitScreen_PressAnyToPlay>Tryck på valfri knapp på en handkontroll för att spela med den.</SplitScreen_PressAnyToPlay>
+  <SplitScreen_PressStartToPlay>Tryck på Start på en handkontroll för att spela med den.</SplitScreen_PressStartToPlay>
+  <SplitScreen_Back_>{0} är tillbaka</SplitScreen_Back_>
+  <SplitScreen_BackAlone>Handkontrollen är tillbaka</SplitScreen_BackAlone>
+  <SplitScreen_Joined>{0} anslöt</SplitScreen_Joined>
+  <SplitScreen_JoinedAlone>Du spelar med handkontrollen</SplitScreen_JoinedAlone>
+  <SplitScreen_MouseFull>{0} har också musen, eftersom det finns fyra handkontroller</SplitScreen_MouseFull>
+  <SplitScreen_HasMouse>{0} har mus och tangentbord</SplitScreen_HasMouse>
+  <SplitScreen_Left>{0} lämnade spelet</SplitScreen_Left>
+  <SplitScreen_CantUnpause>{0} kan inte fortsätta medan ett fönster är öppet</SplitScreen_CantUnpause>
+  <SplitScreen_CantUnpauseAlone>Det går inte att fortsätta medan ett fönster är öppet</SplitScreen_CantUnpauseAlone>
+  <SplitScreen_PausedBy>{0} pausade</SplitScreen_PausedBy>
+  <SplitScreen_Paused>Pausad</SplitScreen_Paused>
+  <SplitScreen_UnpausedBy>{0} fortsatte spelet</SplitScreen_UnpausedBy>
+  <SplitScreen_Unpaused>Spelet fortsätter</SplitScreen_Unpaused>
+  <SplitScreen_SpeedBy>{0} satte hastigheten till {1}</SplitScreen_SpeedBy>
+  <SplitScreen_ChangedWith>{0} bytte plats med {1}</SplitScreen_ChangedWith>
+  <SplitScreen_Controls>{0} styr redan {1}</SplitScreen_Controls>
+  <SplitScreen_CamAutoBy>{0}, kameror: slå ihop när nära</SplitScreen_CamAutoBy>
+  <SplitScreen_CamSplitBy>{0}, kameror: alltid delade</SplitScreen_CamSplitBy>
+  <SplitScreen_CamTogetherBy>{0}, kameror: alltid ihop</SplitScreen_CamTogetherBy>
+  <SplitScreen_Intro>Tryck på Start på en handkontroll under ett spel för att spela med den. Varje ytterligare handkontroll är en till spelare. Sluta genom att öppna menyhjulet med Start.</SplitScreen_Intro>
+  <SplitScreen_CamerasIntro>Med flera spelare, kameror för dem som tittar på samma plats:</SplitScreen_CamerasIntro>
+  <SplitScreen_CamAuto>Slå ihop när nära, dela när långt isär</SplitScreen_CamAuto>
+  <SplitScreen_CamSplit>Alltid delade</SplitScreen_CamSplit>
+  <SplitScreen_CamTogether>Alltid ihop</SplitScreen_CamTogether>
+  <SplitScreen_FirstPad>Den första handkontrollen som går med:</SplitScreen_FirstPad>
+  <SplitScreen_IsPlayer1>är spelare 1, även med mus och tangentbord</SplitScreen_IsPlayer1>
+  <SplitScreen_IsPlayer2>är spelare 2, spelare 1 har mus och tangentbord</SplitScreen_IsPlayer2>
+  <SplitScreen_CursorSpeed>Pekarhastighet: {0}</SplitScreen_CursorSpeed>
+  <SplitScreen_ViewSpeed>Vyhastighet: {0}</SplitScreen_ViewSpeed>
+  <SplitScreen_ZoomSpeed>Zoomhastighet: {0}</SplitScreen_ZoomSpeed>
+  <SplitScreen_ShowHints>Visa vad handkontrollens knappar gör, i stället för flikarna längst ned</SplitScreen_ShowHints>
+  <SplitScreen_Settle>Pekaren fastnar på personer och djur</SplitScreen_Settle>
+  <SplitScreen_ThisMap>LB och RB går bara igenom kolonisterna på kartan du tittar på</SplitScreen_ThisMap>
+  <SplitScreen_Background>Handkontroller fungerar även när ett annat fönster har fokus</SplitScreen_Background>
+  <SplitScreen_ArrangeWheel>Ordna menyhjulet...</SplitScreen_ArrangeWheel>
+  <SplitScreen_Players>Spelare:</SplitScreen_Players>
+  <SplitScreen_WithMouse>mus och tangentbord</SplitScreen_WithMouse>
+  <SplitScreen_PadGone>handkontrollen är borta</SplitScreen_PadGone>
+  <SplitScreen_WithPad>handkontroll</SplitScreen_WithPad>
+  <SplitScreen_Remove>Ta bort</SplitScreen_Remove>
+  <SplitScreen_SteamInput>Handkontroller / Delad skärm kan inte använda din handkontroll. Steam Input gör troligen om den till tangentbord och mus.\n\nStäng RimWorld. Högerklicka på RimWorld i Steam, välj Egenskaper och sedan Kontroll. Därefter antingen:\n\n- Ställ in överskridningen på ”Inaktivera Steam Input”. Inte för PlayStation- eller Nintendo-kontroller i Windows.\n\n- Eller behåll Steam Input och välj layouten ”Gamepad”.</SplitScreen_SteamInput>
+  <SplitScreen_DontShowAgain>Visa inte igen</SplitScreen_DontShowAgain>
+  <SplitScreen_HelpDolly>Flytta vyn med höger spak, eller tryck pekaren mot kanten med den vänstra.\n\nTryck in höger spak för att gå till det markerade.</SplitScreen_HelpDolly>
+  <SplitScreen_HelpZoom>Zooma in med {0} och ut med {1}.</SplitScreen_HelpZoom>
+  <SplitScreen_HelpWorld>Vrid planeten med höger spak. Zooma in med {0} och ut med {1}.</SplitScreen_HelpWorld>
+  <SplitScreen_HelpPause>Tryck på {0} för att pausa eller fortsätta.\n\nDu kan ge order medan spelet är pausat.</SplitScreen_HelpPause>
+  <SplitScreen_HelpTime>Du kan snabba på tiden: tryck på {0} och välj en hastighet i menyhjulet.</SplitScreen_HelpTime>
+  <SplitScreen_HelpDraft>För att styra kolonister direkt i strid, markera dem och tryck på {0} för att kommendera dem. Tryck sedan på {1} dit de ska gå, eller på dem de ska anfalla.\n\nLåt dem inte vara kommenderade länge: de kan inte arbeta, äta eller sova.</SplitScreen_HelpDraft>
+  <SplitScreen_HelpQueue>För att ge flera order som utförs efter varandra, håll in vänster spak ({0}) medan du trycker på {1}.\n\nHåller du in den medan du trycker på {2} läggs det till i markeringen.</SplitScreen_HelpQueue>
+  <SplitScreen_HelpPad>På handkontroll: där det står ”klicka”, tryck på {0}. Där det står ”högerklicka” eller ”vänster avtryckare”, tryck på {1}.</SplitScreen_HelpPad>
+  <SplitScreen_HintsMore>Knappguide längst ned...</SplitScreen_HintsMore>
+  <SplitScreen_HintsLayout>Var hjälpen i nedre raden visas:</SplitScreen_HintsLayout>
+  <SplitScreen_HintsPerPlayer>Under varje spelare</SplitScreen_HintsPerPlayer>
+  <SplitScreen_HintsShared>En gemensam panel</SplitScreen_HintsShared>
+  <SplitScreen_HintsRows>En rad i full bredd för varje spelare</SplitScreen_HintsRows>
+  <SplitScreen_HintsSharedNote>De här två kräver två spelare bredvid varandra.</SplitScreen_HintsSharedNote>
+  <SplitScreen_EnglishText>Stäng av modens översättningar (använd engelska)</SplitScreen_EnglishText>
+  <SplitScreen_ItemOptions>Val</SplitScreen_ItemOptions>
+  <SplitScreen_ChangeMaterial>Byt material</SplitScreen_ChangeMaterial>
+  <SplitScreen_ScrollBuild>Rulla i byggmenyn när den är hög, i stället för att den täcker skärmen</SplitScreen_ScrollBuild>
+  <SplitScreen_HideUnfound>Dölj det som inte matchar i stället för att tona ner det vid sökning i byggmenyn</SplitScreen_HideUnfound>
+  <SplitScreen_RemoveMark>Ta bort märket</SplitScreen_RemoveMark>
+  <SplitScreen_TabsButton>Flikar som {0} och {1} går igenom...</SplitScreen_TabsButton>
+  <SplitScreen_TabsIntro>{0} och {1} går från den öppna fliken till nästa som är förkryssad.</SplitScreen_TabsIntro>
+</LanguageData>

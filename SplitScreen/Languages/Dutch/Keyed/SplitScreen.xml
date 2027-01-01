@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SplitScreen_ModName>Controllers / Gedeeld scherm</SplitScreen_ModName>
+  <SplitScreen_Player>Speler {0}</SplitScreen_Player>
+  <SplitScreen_BtnA>Selecteren, plaatsen, kiezen</SplitScreen_BtnA>
+  <SplitScreen_Back>Terug</SplitScreen_Back>
+  <SplitScreen_BtnX>Bevel, rechtermuisknop</SplitScreen_BtnX>
+  <SplitScreen_BtnY>Actiewiel</SplitScreen_BtnY>
+  <SplitScreen_BtnLB>Vorige kolonist of tab, draaien</SplitScreen_BtnLB>
+  <SplitScreen_BtnRB>Volgende kolonist of tab, draaien</SplitScreen_BtnRB>
+  <SplitScreen_BtnSelect>‘Ga naar’-wiel</SplitScreen_BtnSelect>
+  <SplitScreen_BtnStart>Menuwiel, meedoen</SplitScreen_BtnStart>
+  <SplitScreen_BtnLS>Vasthouden: bevelen in wachtrij, meer selecteren</SplitScreen_BtnLS>
+  <SplitScreen_BtnRS>Centreren op selectie, vrije cursor in vensters</SplitScreen_BtnRS>
+  <SplitScreen_BtnUp>Wapen trekken, vasthouden: besturing overnemen, omhoog</SplitScreen_BtnUp>
+  <SplitScreen_BtnDown>Pauze, omlaag</SplitScreen_BtnDown>
+  <SplitScreen_BtnLeft>Vorig ding, draaien, links</SplitScreen_BtnLeft>
+  <SplitScreen_BtnRight>Volgend ding, draaien, rechts</SplitScreen_BtnRight>
+  <SplitScreen_LStickClick>Linkerstick indrukken</SplitScreen_LStickClick>
+  <SplitScreen_RStickClick>Rechterstick indrukken</SplitScreen_RStickClick>
+  <SplitScreen_DUp>D-pad omhoog</SplitScreen_DUp>
+  <SplitScreen_DDown>D-pad omlaag</SplitScreen_DDown>
+  <SplitScreen_DLeft>D-pad links</SplitScreen_DLeft>
+  <SplitScreen_DRight>D-pad rechts</SplitScreen_DRight>
+  <SplitScreen_Cross>Kruisje</SplitScreen_Cross>
+  <SplitScreen_Circle>Rondje</SplitScreen_Circle>
+  <SplitScreen_Square>Vierkant</SplitScreen_Square>
+  <SplitScreen_Triangle>Driehoek</SplitScreen_Triangle>
+  <SplitScreen_ButtonsIntro>Kies wat je wilt wijzigen en druk dan op de knop ervoor op de controller. De twee wisselen van plaats.</SplitScreen_ButtonsIntro>
+  <SplitScreen_PressAButton>Druk op een knop...</SplitScreen_PressAButton>
+  <SplitScreen_StandardLayout>Standaardindeling</SplitScreen_StandardLayout>
+  <SplitScreen_ControllerButtons>Controllerknoppen</SplitScreen_ControllerButtons>
+  <SplitScreen_ControllerButtonsMore>Controllerknoppen...</SplitScreen_ControllerButtonsMore>
+  <SplitScreen_PutDown>Neerzetten</SplitScreen_PutDown>
+  <SplitScreen_PickUp>Oppakken</SplitScreen_PickUp>
+  <SplitScreen_Show>Tonen</SplitScreen_Show>
+  <SplitScreen_Hide>Verbergen</SplitScreen_Hide>
+  <SplitScreen_Page>Pagina</SplitScreen_Page>
+  <SplitScreen_Done>Klaar</SplitScreen_Done>
+  <SplitScreen_Choose>Kiezen</SplitScreen_Choose>
+  <SplitScreen_Close>Sluiten</SplitScreen_Close>
+  <SplitScreen_More>Meer</SplitScreen_More>
+  <SplitScreen_Arrange>Indelen</SplitScreen_Arrange>
+  <SplitScreen_Type>Typen</SplitScreen_Type>
+  <SplitScreen_Delete>Wissen</SplitScreen_Delete>
+  <SplitScreen_Space>Spatie</SplitScreen_Space>
+  <SplitScreen_Capitals>Hoofdletters</SplitScreen_Capitals>
+  <SplitScreen_Letters>Andere letters</SplitScreen_Letters>
+  <SplitScreen_ChoosePlace>Plek kiezen</SplitScreen_ChoosePlace>
+  <SplitScreen_Next>Volgende</SplitScreen_Next>
+  <SplitScreen_Cancel>Annuleren</SplitScreen_Cancel>
+  <SplitScreen_Zoom>Zoomen</SplitScreen_Zoom>
+  <SplitScreen_Select>Selecteren</SplitScreen_Select>
+  <SplitScreen_Actions>Acties</SplitScreen_Actions>
+  <SplitScreen_Menu>Menu</SplitScreen_Menu>
+  <SplitScreen_GoTo>Ga naar</SplitScreen_GoTo>
+  <SplitScreen_Buttons>Knoppen</SplitScreen_Buttons>
+  <SplitScreen_Press>Drukken</SplitScreen_Press>
+  <SplitScreen_RightClick>Rechtsklik</SplitScreen_RightClick>
+  <SplitScreen_Highlight>Markering</SplitScreen_Highlight>
+  <SplitScreen_Change>Wijzigen</SplitScreen_Change>
+  <SplitScreen_Raise>Prioriteit verhogen</SplitScreen_Raise>
+  <SplitScreen_Lower>Prioriteit verlagen</SplitScreen_Lower>
+  <SplitScreen_OnOff>Aan, uit</SplitScreen_OnOff>
+  <SplitScreen_Set>Instellen</SplitScreen_Set>
+  <SplitScreen_Randomize>Willekeurig</SplitScreen_Randomize>
+  <SplitScreen_LeaveBehind>Achterlaten</SplitScreen_LeaveBehind>
+  <SplitScreen_TakeAlong>Meenemen</SplitScreen_TakeAlong>
+  <SplitScreen_Person>Persoon</SplitScreen_Person>
+  <SplitScreen_Tabs>Tabs</SplitScreen_Tabs>
+  <SplitScreen_PreviousPage>Vorige pagina</SplitScreen_PreviousPage>
+  <SplitScreen_FreeCursor>Vrije cursor</SplitScreen_FreeCursor>
+  <SplitScreen_NextPerson>Volgende persoon</SplitScreen_NextPerson>
+  <SplitScreen_StartGame>Spel starten</SplitScreen_StartGame>
+  <SplitScreen_PagesHere>Pagina's hierin</SplitScreen_PagesHere>
+  <SplitScreen_Pages>Pagina's</SplitScreen_Pages>
+  <SplitScreen_DoAttack>Doen, aanvallen</SplitScreen_DoAttack>
+  <SplitScreen_LetGo>Loslaten</SplitScreen_LetGo>
+  <SplitScreen_Target>Richten</SplitScreen_Target>
+  <SplitScreen_PlaceDrag>Plaatsen, vasthouden: slepen</SplitScreen_PlaceDrag>
+  <SplitScreen_Turn>Draaien</SplitScreen_Turn>
+  <SplitScreen_Shape>Vorm</SplitScreen_Shape>
+  <SplitScreen_WholeVein>Vasthouden: hele ertsader</SplitScreen_WholeVein>
+  <SplitScreen_PutAway>Wegleggen</SplitScreen_PutAway>
+  <SplitScreen_BuildElse>Iets anders bouwen</SplitScreen_BuildElse>
+  <SplitScreen_SelectMore>Meer selecteren</SplitScreen_SelectMore>
+  <SplitScreen_QueueOrder>In wachtrij</SplitScreen_QueueOrder>
+  <SplitScreen_Order>Bevel</SplitScreen_Order>
+  <SplitScreen_HoldQueue>Vasthouden: wachtrij</SplitScreen_HoldQueue>
+  <SplitScreen_Draft>Wapen trekken</SplitScreen_Draft>
+  <SplitScreen_Undraft>Wapen laten zakken</SplitScreen_Undraft>
+  <SplitScreen_HoldControl>{0}, vasthouden: besturen</SplitScreen_HoldControl>
+  <SplitScreen_Details>Details</SplitScreen_Details>
+  <SplitScreen_Deselect>Wis keuze</SplitScreen_Deselect>
+  <SplitScreen_Colonists>Kolonisten</SplitScreen_Colonists>
+  <SplitScreen_Resume>Hervatten</SplitScreen_Resume>
+  <SplitScreen_Pause>Pauze</SplitScreen_Pause>
+  <SplitScreen_ToButtons>Naar de knoppen</SplitScreen_ToButtons>
+  <SplitScreen_ToTree>Naar de boom</SplitScreen_ToTree>
+  <SplitScreen_HoldAddQueue>Vasthouden: aan wachtrij toevoegen</SplitScreen_HoldAddQueue>
+  <SplitScreen_TakeControl>Besturing overnemen</SplitScreen_TakeControl>
+  <SplitScreen_Speed>Snelheid {0}</SplitScreen_Speed>
+  <SplitScreen_Cameras>Camera's</SplitScreen_Cameras>
+  <SplitScreen_Options>Controlleropties</SplitScreen_Options>
+  <SplitScreen_SwapSides>Van kant wisselen</SplitScreen_SwapSides>
+  <SplitScreen_ChangePlaces>Van plek wisselen</SplitScreen_ChangePlaces>
+  <SplitScreen_HideHelper>Leerhulp verbergen</SplitScreen_HideHelper>
+  <SplitScreen_ShowHelper>Leerhulp tonen</SplitScreen_ShowHelper>
+  <SplitScreen_MouseWith1>Muis: bij speler 1</SplitScreen_MouseWith1>
+  <SplitScreen_MouseOwn>Muis: eigen speler</SplitScreen_MouseOwn>
+  <SplitScreen_LeaveGame>Spel verlaten</SplitScreen_LeaveGame>
+  <SplitScreen_PutPadAway>Controller wegleggen</SplitScreen_PutPadAway>
+  <SplitScreen_ChangePlacesWith>Van plek wisselen met</SplitScreen_ChangePlacesWith>
+  <SplitScreen_Home>Basis</SplitScreen_Home>
+  <SplitScreen_MarkPlace>Deze plek markeren</SplitScreen_MarkPlace>
+  <SplitScreen_PlaceAt>Plek {0}, {1}</SplitScreen_PlaceAt>
+  <SplitScreen_EightEntries>Elke pagina van het wiel heeft acht items. Druk in het wiel zelf op {0} om hetzelfde te doen.</SplitScreen_EightEntries>
+  <SplitScreen_Up>Omhoog</SplitScreen_Up>
+  <SplitScreen_Down>Omlaag</SplitScreen_Down>
+  <SplitScreen_StandardArrangement>Standaardvolgorde</SplitScreen_StandardArrangement>
+  <SplitScreen_Moving>(verplaatsen)</SplitScreen_Moving>
+  <SplitScreen_Hidden>(verborgen)</SplitScreen_Hidden>
+  <SplitScreen_WaitingFor>Gepauzeerd: wachten op {0}</SplitScreen_WaitingFor>
+  <SplitScreen_JoinedMouse>{0} doet mee met muis en toetsenbord</SplitScreen_JoinedMouse>
+  <SplitScreen_NoPadYet>{0} heeft nog geen controller. Sluit er een aan of druk op Start op een vrije</SplitScreen_NoPadYet>
+  <SplitScreen_NoPadYetAlone>Nog geen controller. Sluit er een aan of druk op Start op een vrije</SplitScreen_NoPadYetAlone>
+  <SplitScreen_PadLost>{0} is de controller kwijt. Druk op Start op een controller om verder te gaan</SplitScreen_PadLost>
+  <SplitScreen_PadLostAlone>De controller is weg. Druk op Start op een controller om verder te gaan</SplitScreen_PadLostAlone>
+  <SplitScreen_PressAnyToPlay>Druk op een willekeurige knop van een controller om ermee te spelen.</SplitScreen_PressAnyToPlay>
+  <SplitScreen_PressStartToPlay>Druk op Start op een controller om ermee te spelen.</SplitScreen_PressStartToPlay>
+  <SplitScreen_Back_>{0} is terug</SplitScreen_Back_>
+  <SplitScreen_BackAlone>De controller is terug</SplitScreen_BackAlone>
+  <SplitScreen_Joined>{0} doet mee</SplitScreen_Joined>
+  <SplitScreen_JoinedAlone>Je speelt met de controller</SplitScreen_JoinedAlone>
+  <SplitScreen_MouseFull>{0} heeft ook de muis, omdat er vier controllers zijn</SplitScreen_MouseFull>
+  <SplitScreen_HasMouse>{0} heeft muis en toetsenbord</SplitScreen_HasMouse>
+  <SplitScreen_Left>{0} is vertrokken</SplitScreen_Left>
+  <SplitScreen_CantUnpause>{0} kan niet hervatten zolang er een venster open is</SplitScreen_CantUnpause>
+  <SplitScreen_CantUnpauseAlone>Hervatten kan niet zolang er een venster open is</SplitScreen_CantUnpauseAlone>
+  <SplitScreen_PausedBy>{0} heeft gepauzeerd</SplitScreen_PausedBy>
+  <SplitScreen_Paused>Gepauzeerd</SplitScreen_Paused>
+  <SplitScreen_UnpausedBy>{0} heeft hervat</SplitScreen_UnpausedBy>
+  <SplitScreen_Unpaused>Hervat</SplitScreen_Unpaused>
+  <SplitScreen_SpeedBy>{0} zette de snelheid op {1}</SplitScreen_SpeedBy>
+  <SplitScreen_ChangedWith>{0} wisselde van plek met {1}</SplitScreen_ChangedWith>
+  <SplitScreen_Controls>{0} bestuurt {1} al</SplitScreen_Controls>
+  <SplitScreen_CamAutoBy>{0}, camera's: samen als dichtbij</SplitScreen_CamAutoBy>
+  <SplitScreen_CamSplitBy>{0}, camera's: altijd gesplitst</SplitScreen_CamSplitBy>
+  <SplitScreen_CamTogetherBy>{0}, camera's: altijd samen</SplitScreen_CamTogetherBy>
+  <SplitScreen_Intro>Druk tijdens een spel op Start op een controller om ermee te spelen. Elke extra controller is een extra speler. Om te stoppen open je met Start het menuwiel.</SplitScreen_Intro>
+  <SplitScreen_CamerasIntro>Bij meerdere spelers, camera's van wie naar dezelfde plek kijkt:</SplitScreen_CamerasIntro>
+  <SplitScreen_CamAuto>Samen als dichtbij, apart als ver weg</SplitScreen_CamAuto>
+  <SplitScreen_CamSplit>Altijd gesplitst</SplitScreen_CamSplit>
+  <SplitScreen_CamTogether>Altijd samen</SplitScreen_CamTogether>
+  <SplitScreen_FirstPad>De eerste controller die meedoet:</SplitScreen_FirstPad>
+  <SplitScreen_IsPlayer1>is speler 1, ook met muis en toetsenbord</SplitScreen_IsPlayer1>
+  <SplitScreen_IsPlayer2>is speler 2, speler 1 heeft muis en toetsenbord</SplitScreen_IsPlayer2>
+  <SplitScreen_CursorSpeed>Cursorsnelheid: {0}</SplitScreen_CursorSpeed>
+  <SplitScreen_ViewSpeed>Beeldsnelheid: {0}</SplitScreen_ViewSpeed>
+  <SplitScreen_ZoomSpeed>Zoomsnelheid: {0}</SplitScreen_ZoomSpeed>
+  <SplitScreen_ShowHints>Toon wat de controllerknoppen doen in plaats van de tabs onderaan</SplitScreen_ShowHints>
+  <SplitScreen_Settle>De cursor blijft hangen op mensen en dieren</SplitScreen_Settle>
+  <SplitScreen_ThisMap>LB en RB gaan alleen langs kolonisten op de kaart die je bekijkt</SplitScreen_ThisMap>
+  <SplitScreen_Background>Controllers werken ook als een ander venster de focus heeft</SplitScreen_Background>
+  <SplitScreen_ArrangeWheel>Menuwiel indelen...</SplitScreen_ArrangeWheel>
+  <SplitScreen_Players>Spelers:</SplitScreen_Players>
+  <SplitScreen_WithMouse>muis en toetsenbord</SplitScreen_WithMouse>
+  <SplitScreen_PadGone>controller is weg</SplitScreen_PadGone>
+  <SplitScreen_WithPad>controller</SplitScreen_WithPad>
+  <SplitScreen_Remove>Verwijderen</SplitScreen_Remove>
+  <SplitScreen_SteamInput>Controllers / Gedeeld scherm kan je controller niet gebruiken. Waarschijnlijk maakt Steam Input er een toetsenbord en muis van.\n\nSluit RimWorld. Klik in Steam met rechts op RimWorld, kies Eigenschappen en dan Controller. Daarna:\n\n- Zet de overschrijving op ‘Steam Input uitschakelen’. Niet voor PlayStation- of Nintendo-controllers op Windows.\n\n- Of houd Steam Input aan en kies de indeling ‘Gamepad’.</SplitScreen_SteamInput>
+  <SplitScreen_DontShowAgain>Niet meer tonen</SplitScreen_DontShowAgain>
+  <SplitScreen_HelpDolly>Verplaats het beeld met de rechterstick, of duw met de linker de cursor tegen de rand.\n\nDruk de rechterstick in om naar de selectie te gaan.</SplitScreen_HelpDolly>
+  <SplitScreen_HelpZoom>Zoom in met {0} en uit met {1}.</SplitScreen_HelpZoom>
+  <SplitScreen_HelpWorld>Draai de planeet met de rechterstick. Zoom in met {0} en uit met {1}.</SplitScreen_HelpWorld>
+  <SplitScreen_HelpPause>Druk op {0} om te pauzeren of te hervatten.\n\nTijdens de pauze kun je bevelen geven.</SplitScreen_HelpPause>
+  <SplitScreen_HelpTime>Je kunt de tijd versnellen: druk op {0} en kies een snelheid in het menuwiel.</SplitScreen_HelpTime>
+  <SplitScreen_HelpDraft>Om kolonisten in gevechten direct te besturen, selecteer je ze en druk je op {0} om ze de wapens te laten trekken. Druk dan op {1} waar ze heen moeten of op wie ze moeten aanvallen.\n\nHoud ze niet lang gewapend: ze kunnen niet werken, eten of slapen.</SplitScreen_HelpDraft>
+  <SplitScreen_HelpQueue>Om meerdere bevelen na elkaar te laten uitvoeren, houd je de linkerstick ingedrukt ({0}) terwijl je op {1} drukt.\n\nAls je hem ingedrukt houdt terwijl je op {2} drukt, voeg je toe aan de selectie.</SplitScreen_HelpQueue>
+  <SplitScreen_HelpPad>Op een controller: waar ‘klikken’ staat, druk op {0}. Waar ‘rechtsklikken’ of ‘linkertrigger’ staat, druk op {1}.</SplitScreen_HelpPad>
+  <SplitScreen_HintsMore>Knoppengids onderaan...</SplitScreen_HintsMore>
+  <SplitScreen_HintsLayout>Waar de hulp van de balk onderaan staat:</SplitScreen_HintsLayout>
+  <SplitScreen_HintsPerPlayer>Onder elke speler</SplitScreen_HintsPerPlayer>
+  <SplitScreen_HintsShared>Eén gedeelde balk</SplitScreen_HintsShared>
+  <SplitScreen_HintsRows>Een regel over de volle breedte per speler</SplitScreen_HintsRows>
+  <SplitScreen_HintsSharedNote>Voor deze twee moeten twee spelers naast elkaar spelen.</SplitScreen_HintsSharedNote>
+  <SplitScreen_EnglishText>Vertalingen van deze mod uitschakelen (Engels gebruiken)</SplitScreen_EnglishText>
+  <SplitScreen_ItemOptions>Opties</SplitScreen_ItemOptions>
+  <SplitScreen_ChangeMaterial>Materiaal wijzigen</SplitScreen_ChangeMaterial>
+  <SplitScreen_ScrollBuild>Een hoog bouwmenu laten scrollen in plaats van het scherm te vullen</SplitScreen_ScrollBuild>
+  <SplitScreen_HideUnfound>Bij zoeken in het bouwmenu niet-passende items verbergen in plaats van grijs maken</SplitScreen_HideUnfound>
+  <SplitScreen_RemoveMark>Markering verwijderen</SplitScreen_RemoveMark>
+  <SplitScreen_TabsButton>Tabbladen waar {0} en {1} langsgaan...</SplitScreen_TabsButton>
+  <SplitScreen_TabsIntro>{0} en {1} gaan van het open tabblad naar het volgende dat is aangevinkt.</SplitScreen_TabsIntro>
+</LanguageData>

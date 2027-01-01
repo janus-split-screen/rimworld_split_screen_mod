@@ -4,6 +4,8 @@ using RimWorld;
 using UnityEngine;
 using Verse;
 
+using static SplitScreen.Lang;
+
 namespace SplitScreen;
 
 /// One person at the screen, with everything the game normally has exactly one of.
@@ -58,9 +60,8 @@ public class Player {
     public Window FreeIn;            // the window in which the stick moves a cursor instead of the highlight, see Pads.Free
     internal bool FreeByItself; internal int EmptyFrames;
     public Typing Typing;
-    public readonly List<(string name, Map map, Vector3 at)> Marks = new(); // places to go back to
     internal string name;
-    public string Name { get => name ?? "Player " + (Index + 1); set => name = value; }
+    public string Name { get => name ?? T("Player", Index + 1); set => name = value; }
 
     public Player() => Nav = new Nav(this);
 

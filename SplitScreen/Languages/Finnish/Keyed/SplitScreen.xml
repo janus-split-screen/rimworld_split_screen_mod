@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SplitScreen_ModName>Ohjaimet / Jaettu näyttö</SplitScreen_ModName>
+  <SplitScreen_Player>Pelaaja {0}</SplitScreen_Player>
+  <SplitScreen_BtnA>Valitse, sijoita, hyväksy</SplitScreen_BtnA>
+  <SplitScreen_Back>Takaisin</SplitScreen_Back>
+  <SplitScreen_BtnX>Käsky, hiiren oikea painike</SplitScreen_BtnX>
+  <SplitScreen_BtnY>Toimintokehä</SplitScreen_BtnY>
+  <SplitScreen_BtnLB>Edellinen yhdyskuntalainen tai välilehti, kierrä</SplitScreen_BtnLB>
+  <SplitScreen_BtnRB>Seuraava yhdyskuntalainen tai välilehti, kierrä</SplitScreen_BtnRB>
+  <SplitScreen_BtnSelect>Siirry-kehä</SplitScreen_BtnSelect>
+  <SplitScreen_BtnStart>Valikkokehä, liity</SplitScreen_BtnStart>
+  <SplitScreen_BtnLS>Pidä: käskyt jonoon, valitse lisää</SplitScreen_BtnLS>
+  <SplitScreen_BtnRS>Keskitä valintaan, vapaa osoitin ikkunoissa</SplitScreen_BtnRS>
+  <SplitScreen_BtnUp>Värvää, pidä: ota hallintaan, ylös</SplitScreen_BtnUp>
+  <SplitScreen_BtnDown>Tauko, alas</SplitScreen_BtnDown>
+  <SplitScreen_BtnLeft>Edellinen kohde, kierrä, vasemmalle</SplitScreen_BtnLeft>
+  <SplitScreen_BtnRight>Seuraava kohde, kierrä, oikealle</SplitScreen_BtnRight>
+  <SplitScreen_LStickClick>Vasemman sauvan painallus</SplitScreen_LStickClick>
+  <SplitScreen_RStickClick>Oikean sauvan painallus</SplitScreen_RStickClick>
+  <SplitScreen_DUp>Ristiohjain ylös</SplitScreen_DUp>
+  <SplitScreen_DDown>Ristiohjain alas</SplitScreen_DDown>
+  <SplitScreen_DLeft>Ristiohjain vasemmalle</SplitScreen_DLeft>
+  <SplitScreen_DRight>Ristiohjain oikealle</SplitScreen_DRight>
+  <SplitScreen_Cross>Rasti</SplitScreen_Cross>
+  <SplitScreen_Circle>Ympyrä</SplitScreen_Circle>
+  <SplitScreen_Square>Neliö</SplitScreen_Square>
+  <SplitScreen_Triangle>Kolmio</SplitScreen_Triangle>
+  <SplitScreen_ButtonsIntro>Valitse muutettava toiminto ja paina sitten ohjaimesta sille haluamaasi painiketta. Ne vaihtavat paikkaa.</SplitScreen_ButtonsIntro>
+  <SplitScreen_PressAButton>Paina painiketta...</SplitScreen_PressAButton>
+  <SplitScreen_StandardLayout>Oletusasettelu</SplitScreen_StandardLayout>
+  <SplitScreen_ControllerButtons>Ohjaimen painikkeet</SplitScreen_ControllerButtons>
+  <SplitScreen_ControllerButtonsMore>Ohjaimen painikkeet...</SplitScreen_ControllerButtonsMore>
+  <SplitScreen_PutDown>Laske</SplitScreen_PutDown>
+  <SplitScreen_PickUp>Poimi</SplitScreen_PickUp>
+  <SplitScreen_Show>Näytä</SplitScreen_Show>
+  <SplitScreen_Hide>Piilota</SplitScreen_Hide>
+  <SplitScreen_Page>Sivu</SplitScreen_Page>
+  <SplitScreen_Done>Valmis</SplitScreen_Done>
+  <SplitScreen_Choose>Valitse</SplitScreen_Choose>
+  <SplitScreen_Close>Sulje</SplitScreen_Close>
+  <SplitScreen_More>Lisää</SplitScreen_More>
+  <SplitScreen_Arrange>Järjestä</SplitScreen_Arrange>
+  <SplitScreen_Type>Kirjoita</SplitScreen_Type>
+  <SplitScreen_Delete>Poista</SplitScreen_Delete>
+  <SplitScreen_Space>Välilyönti</SplitScreen_Space>
+  <SplitScreen_Capitals>Isot kirjaimet</SplitScreen_Capitals>
+  <SplitScreen_Letters>Muut kirjaimet</SplitScreen_Letters>
+  <SplitScreen_ChoosePlace>Valitse paikka</SplitScreen_ChoosePlace>
+  <SplitScreen_Next>Seuraava</SplitScreen_Next>
+  <SplitScreen_Cancel>Peruuta</SplitScreen_Cancel>
+  <SplitScreen_Zoom>Zoomaa</SplitScreen_Zoom>
+  <SplitScreen_Select>Valitse</SplitScreen_Select>
+  <SplitScreen_Actions>Toiminnot</SplitScreen_Actions>
+  <SplitScreen_Menu>Valikko</SplitScreen_Menu>
+  <SplitScreen_GoTo>Siirry</SplitScreen_GoTo>
+  <SplitScreen_Buttons>Painikkeet</SplitScreen_Buttons>
+  <SplitScreen_Press>Paina</SplitScreen_Press>
+  <SplitScreen_RightClick>Oikea napsautus</SplitScreen_RightClick>
+  <SplitScreen_Highlight>Korostus</SplitScreen_Highlight>
+  <SplitScreen_Change>Muuta</SplitScreen_Change>
+  <SplitScreen_Raise>Nosta tärkeyttä</SplitScreen_Raise>
+  <SplitScreen_Lower>Laske tärkeyttä</SplitScreen_Lower>
+  <SplitScreen_OnOff>Päälle, pois</SplitScreen_OnOff>
+  <SplitScreen_Set>Aseta</SplitScreen_Set>
+  <SplitScreen_Randomize>Satunnaista</SplitScreen_Randomize>
+  <SplitScreen_LeaveBehind>Jätä</SplitScreen_LeaveBehind>
+  <SplitScreen_TakeAlong>Ota mukaan</SplitScreen_TakeAlong>
+  <SplitScreen_Person>Henkilö</SplitScreen_Person>
+  <SplitScreen_Tabs>Välilehdet</SplitScreen_Tabs>
+  <SplitScreen_PreviousPage>Edellinen sivu</SplitScreen_PreviousPage>
+  <SplitScreen_FreeCursor>Vapaa osoitin</SplitScreen_FreeCursor>
+  <SplitScreen_NextPerson>Seuraava henkilö</SplitScreen_NextPerson>
+  <SplitScreen_StartGame>Aloita peli</SplitScreen_StartGame>
+  <SplitScreen_PagesHere>Tämän sivut</SplitScreen_PagesHere>
+  <SplitScreen_Pages>Sivut</SplitScreen_Pages>
+  <SplitScreen_DoAttack>Tee, hyökkää</SplitScreen_DoAttack>
+  <SplitScreen_LetGo>Päästä irti</SplitScreen_LetGo>
+  <SplitScreen_Target>Tähtää</SplitScreen_Target>
+  <SplitScreen_PlaceDrag>Sijoita, pidä: vedä</SplitScreen_PlaceDrag>
+  <SplitScreen_Turn>Kierrä</SplitScreen_Turn>
+  <SplitScreen_Shape>Muoto</SplitScreen_Shape>
+  <SplitScreen_WholeVein>Pidä: koko suoni</SplitScreen_WholeVein>
+  <SplitScreen_PutAway>Laita pois</SplitScreen_PutAway>
+  <SplitScreen_BuildElse>Rakenna muuta</SplitScreen_BuildElse>
+  <SplitScreen_SelectMore>Valitse lisää</SplitScreen_SelectMore>
+  <SplitScreen_QueueOrder>Käsky jonoon</SplitScreen_QueueOrder>
+  <SplitScreen_Order>Käske</SplitScreen_Order>
+  <SplitScreen_HoldQueue>Pidä: jonoon</SplitScreen_HoldQueue>
+  <SplitScreen_Draft>Värvää</SplitScreen_Draft>
+  <SplitScreen_Undraft>Vapauta</SplitScreen_Undraft>
+  <SplitScreen_HoldControl>{0}, pidä: ohjaa</SplitScreen_HoldControl>
+  <SplitScreen_Details>Tiedot</SplitScreen_Details>
+  <SplitScreen_Deselect>Poista valinta</SplitScreen_Deselect>
+  <SplitScreen_Colonists>Yhdyskuntalaiset</SplitScreen_Colonists>
+  <SplitScreen_Resume>Jatka</SplitScreen_Resume>
+  <SplitScreen_Pause>Tauko</SplitScreen_Pause>
+  <SplitScreen_ToButtons>Painikkeisiin</SplitScreen_ToButtons>
+  <SplitScreen_ToTree>Puuhun</SplitScreen_ToTree>
+  <SplitScreen_HoldAddQueue>Pidä: lisää jonoon</SplitScreen_HoldAddQueue>
+  <SplitScreen_TakeControl>Ota hallintaan</SplitScreen_TakeControl>
+  <SplitScreen_Speed>Nopeus {0}</SplitScreen_Speed>
+  <SplitScreen_Cameras>Kamerat</SplitScreen_Cameras>
+  <SplitScreen_Options>Ohjaimen asetukset</SplitScreen_Options>
+  <SplitScreen_SwapSides>Vaihda puolia</SplitScreen_SwapSides>
+  <SplitScreen_ChangePlaces>Vaihda paikkaa</SplitScreen_ChangePlaces>
+  <SplitScreen_HideHelper>Piilota opastaja</SplitScreen_HideHelper>
+  <SplitScreen_ShowHelper>Näytä opastaja</SplitScreen_ShowHelper>
+  <SplitScreen_MouseWith1>Hiiri: pelaajalla 1</SplitScreen_MouseWith1>
+  <SplitScreen_MouseOwn>Hiiri: oma pelaaja</SplitScreen_MouseOwn>
+  <SplitScreen_LeaveGame>Poistu pelistä</SplitScreen_LeaveGame>
+  <SplitScreen_PutPadAway>Laita ohjain pois</SplitScreen_PutPadAway>
+  <SplitScreen_ChangePlacesWith>Vaihda paikkaa:</SplitScreen_ChangePlacesWith>
+  <SplitScreen_Home>Koti</SplitScreen_Home>
+  <SplitScreen_MarkPlace>Merkitse paikka</SplitScreen_MarkPlace>
+  <SplitScreen_PlaceAt>Paikka {0}, {1}</SplitScreen_PlaceAt>
+  <SplitScreen_EightEntries>Kehän jokaisella sivulla on kahdeksan kohtaa. Itse kehässä saman voi tehdä painamalla {0}.</SplitScreen_EightEntries>
+  <SplitScreen_Up>Ylös</SplitScreen_Up>
+  <SplitScreen_Down>Alas</SplitScreen_Down>
+  <SplitScreen_StandardArrangement>Oletusjärjestys</SplitScreen_StandardArrangement>
+  <SplitScreen_Moving>(siirretään)</SplitScreen_Moving>
+  <SplitScreen_Hidden>(piilotettu)</SplitScreen_Hidden>
+  <SplitScreen_WaitingFor>Tauolla, odotetaan: {0}</SplitScreen_WaitingFor>
+  <SplitScreen_JoinedMouse>{0} liittyi hiirellä ja näppäimistöllä</SplitScreen_JoinedMouse>
+  <SplitScreen_NoPadYet>{0}: ohjainta ei vielä ole. Kytke ohjain tai paina Start vapaasta</SplitScreen_NoPadYet>
+  <SplitScreen_NoPadYetAlone>Ohjainta ei vielä ole. Kytke ohjain tai paina Start vapaasta</SplitScreen_NoPadYetAlone>
+  <SplitScreen_PadLost>{0} menetti ohjaimensa. Jatka painamalla Start jostakin ohjaimesta</SplitScreen_PadLost>
+  <SplitScreen_PadLostAlone>Ohjain katosi. Jatka painamalla Start jostakin ohjaimesta</SplitScreen_PadLostAlone>
+  <SplitScreen_PressAnyToPlay>Pelaa ohjaimella painamalla mitä tahansa sen painiketta.</SplitScreen_PressAnyToPlay>
+  <SplitScreen_PressStartToPlay>Pelaa ohjaimella painamalla sen Start-painiketta.</SplitScreen_PressStartToPlay>
+  <SplitScreen_Back_>{0} palasi</SplitScreen_Back_>
+  <SplitScreen_BackAlone>Ohjain palasi</SplitScreen_BackAlone>
+  <SplitScreen_Joined>{0} liittyi</SplitScreen_Joined>
+  <SplitScreen_JoinedAlone>Pelataan ohjaimella</SplitScreen_JoinedAlone>
+  <SplitScreen_MouseFull>{0} saa myös hiiren, koska ohjaimia on neljä</SplitScreen_MouseFull>
+  <SplitScreen_HasMouse>{0}: hiiri ja näppäimistö</SplitScreen_HasMouse>
+  <SplitScreen_Left>{0} poistui</SplitScreen_Left>
+  <SplitScreen_CantUnpause>{0} ei voi jatkaa, kun ikkuna on auki</SplitScreen_CantUnpause>
+  <SplitScreen_CantUnpauseAlone>Peliä ei voi jatkaa, kun ikkuna on auki</SplitScreen_CantUnpauseAlone>
+  <SplitScreen_PausedBy>{0} keskeytti pelin</SplitScreen_PausedBy>
+  <SplitScreen_Paused>Tauolla</SplitScreen_Paused>
+  <SplitScreen_UnpausedBy>{0} jatkoi peliä</SplitScreen_UnpausedBy>
+  <SplitScreen_Unpaused>Peli jatkuu</SplitScreen_Unpaused>
+  <SplitScreen_SpeedBy>{0} asetti nopeuden {1}</SplitScreen_SpeedBy>
+  <SplitScreen_ChangedWith>{0} ja {1} vaihtoivat paikkaa</SplitScreen_ChangedWith>
+  <SplitScreen_Controls>{0} ohjaa jo hahmoa {1}</SplitScreen_Controls>
+  <SplitScreen_CamAutoBy>{0}, kamerat: yhdistä lähekkäin</SplitScreen_CamAutoBy>
+  <SplitScreen_CamSplitBy>{0}, kamerat: aina jaettu</SplitScreen_CamSplitBy>
+  <SplitScreen_CamTogetherBy>{0}, kamerat: aina yhdessä</SplitScreen_CamTogetherBy>
+  <SplitScreen_Intro>Pelaa ohjaimella painamalla sen Start-painiketta pelin aikana. Jokainen lisäohjain on uusi pelaaja. Lopeta avaamalla valikkokehä Start-painikkeella.</SplitScreen_Intro>
+  <SplitScreen_CamerasIntro>Kun pelaajia on useita, samaa paikkaa katsovien kamerat:</SplitScreen_CamerasIntro>
+  <SplitScreen_CamAuto>Yhdistä lähekkäin, jaa etäällä</SplitScreen_CamAuto>
+  <SplitScreen_CamSplit>Aina jaettu</SplitScreen_CamSplit>
+  <SplitScreen_CamTogether>Aina yhdessä</SplitScreen_CamTogether>
+  <SplitScreen_FirstPad>Ensimmäinen liittyvä ohjain:</SplitScreen_FirstPad>
+  <SplitScreen_IsPlayer1>on pelaaja 1, jolla on myös hiiri ja näppäimistö</SplitScreen_IsPlayer1>
+  <SplitScreen_IsPlayer2>on pelaaja 2, pelaajalla 1 on hiiri ja näppäimistö</SplitScreen_IsPlayer2>
+  <SplitScreen_CursorSpeed>Osoittimen nopeus: {0}</SplitScreen_CursorSpeed>
+  <SplitScreen_ViewSpeed>Näkymän nopeus: {0}</SplitScreen_ViewSpeed>
+  <SplitScreen_ZoomSpeed>Zoomausnopeus: {0}</SplitScreen_ZoomSpeed>
+  <SplitScreen_ShowHints>Näytä ohjaimen painikkeiden toiminnot alareunan välilehtien sijaan</SplitScreen_ShowHints>
+  <SplitScreen_Settle>Osoitin tarttuu ihmisiin ja eläimiin</SplitScreen_Settle>
+  <SplitScreen_ThisMap>LB ja RB käyvät läpi vain näkyvän kartan yhdyskuntalaiset</SplitScreen_ThisMap>
+  <SplitScreen_Background>Ohjaimet toimivat myös, kun toinen ikkuna on aktiivinen</SplitScreen_Background>
+  <SplitScreen_ArrangeWheel>Järjestä valikkokehä...</SplitScreen_ArrangeWheel>
+  <SplitScreen_Players>Pelaajat:</SplitScreen_Players>
+  <SplitScreen_WithMouse>hiiri ja näppäimistö</SplitScreen_WithMouse>
+  <SplitScreen_PadGone>ohjain katosi</SplitScreen_PadGone>
+  <SplitScreen_WithPad>ohjain</SplitScreen_WithPad>
+  <SplitScreen_Remove>Poista</SplitScreen_Remove>
+  <SplitScreen_SteamInput>Ohjaimet / Jaettu näyttö ei voi käyttää ohjaintasi. Steam Input luultavasti muuttaa sen näppäimistöksi ja hiireksi.\n\nSulje RimWorld. Napsauta Steamissa RimWorldia hiiren oikealla, valitse Ominaisuudet ja sitten Ohjain. Tee sitten jompikumpi:\n\n- Aseta ohitukseksi ”Ota Steam-syöte pois käytöstä”. Ei PlayStation- tai Nintendo-ohjaimille Windowsissa.\n\n- Tai pidä Steam Input ja valitse asettelu ”Ohjain”.</SplitScreen_SteamInput>
+  <SplitScreen_DontShowAgain>Älä näytä uudelleen</SplitScreen_DontShowAgain>
+  <SplitScreen_HelpDolly>Siirrä näkymää oikealla sauvalla tai työnnä osoitin reunaan vasemmalla.\n\nPainamalla oikeaa sauvaa siirryt valittuun kohteeseen.</SplitScreen_HelpDolly>
+  <SplitScreen_HelpZoom>Lähennä: {0}. Loitonna: {1}.</SplitScreen_HelpZoom>
+  <SplitScreen_HelpWorld>Käännä planeettaa oikealla sauvalla. Lähennä: {0}. Loitonna: {1}.</SplitScreen_HelpWorld>
+  <SplitScreen_HelpPause>Keskeytä tai jatka painamalla {0}.\n\nVoit antaa käskyjä tauon aikana.</SplitScreen_HelpPause>
+  <SplitScreen_HelpTime>Voit nopeuttaa aikaa: paina {0} ja valitse nopeus valikkokehästä.</SplitScreen_HelpTime>
+  <SplitScreen_HelpDraft>Ohjataksesi yhdyskuntalaisia suoraan taistelussa valitse heidät ja värvää heidät painamalla {0}. Paina sitten {1} siinä, minne heidän pitää mennä, tai kohteessa, jonka kimppuun heidän pitää hyökätä.\n\nÄlä pidä heitä värvättyinä pitkään: he eivät voi tehdä töitä, syödä eivätkä nukkua.</SplitScreen_HelpDraft>
+  <SplitScreen_HelpQueue>Antaaksesi useita peräkkäin suoritettavia käskyjä pidä vasen sauva painettuna ({0}) ja paina {1}.\n\nJos pidät sitä painettuna, kun painat {2}, kohde lisätään valintaan.</SplitScreen_HelpQueue>
+  <SplitScreen_HelpPad>Ohjaimella: kun tekstissä lukee ”napsauta”, paina {0}. Kun lukee ”napsauta oikealla” tai ”vasen liipaisin”, paina {1}.</SplitScreen_HelpPad>
+  <SplitScreen_HintsMore>Alapalkin painikeopas...</SplitScreen_HintsMore>
+  <SplitScreen_HintsLayout>Alapalkin vihjeiden paikka:</SplitScreen_HintsLayout>
+  <SplitScreen_HintsPerPlayer>Kunkin pelaajan alla</SplitScreen_HintsPerPlayer>
+  <SplitScreen_HintsShared>Yksi yhteinen palkki</SplitScreen_HintsShared>
+  <SplitScreen_HintsRows>Koko leveyden rivi kullekin pelaajalle</SplitScreen_HintsRows>
+  <SplitScreen_HintsSharedNote>Nämä kaksi vaativat kaksi pelaajaa vierekkäin.</SplitScreen_HintsSharedNote>
+  <SplitScreen_EnglishText>Poista tämän modin käännökset käytöstä (käytä englantia)</SplitScreen_EnglishText>
+  <SplitScreen_ItemOptions>Valinnat</SplitScreen_ItemOptions>
+  <SplitScreen_ChangeMaterial>Vaihda materiaali</SplitScreen_ChangeMaterial>
+  <SplitScreen_ScrollBuild>Vieritä korkeaa rakennusvalikkoa sen sijaan, että se peittää näytön</SplitScreen_ScrollBuild>
+  <SplitScreen_HideUnfound>Kun rakennusvalikosta haetaan, piilota muut sen sijaan, että ne himmennetään</SplitScreen_HideUnfound>
+  <SplitScreen_RemoveMark>Poista merkki</SplitScreen_RemoveMark>
+  <SplitScreen_TabsButton>Välilehdet, joita {0} ja {1} selaavat...</SplitScreen_TabsButton>
+  <SplitScreen_TabsIntro>{0} ja {1} siirtyvät avoimelta välilehdeltä seuraavalle valitulle.</SplitScreen_TabsIntro>
+</LanguageData>

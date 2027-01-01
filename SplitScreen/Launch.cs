@@ -84,7 +84,7 @@ public static class Launch {
             } else if (Split.Players.Exists(q => q.Own == null)) { Bad("pads", pads[i], "only one player can have the keyboard"); pad = new Awaited(i); }
             var p = Split.Add(pad);
             if (i < names.Length && names[i].Trim().Length > 0) p.Name = names[i].Trim();
-            Log.Message($"[SplitScreen] player {i + 1}: {p.Name}, {pad?.Name ?? "mouse and keyboard"}");
+            Log.Message($"[SplitScreen] player {i + 1}: {(p.name == null ? "" : p.name + ", ")}{pad?.Name ?? "mouse and keyboard"}");
         }
         if (given.TryGetValue("places", out var places)) {
             var order = places.Split(',').Select(x => int.TryParse(x.Trim(), out int v) ? v - 1 : -1).ToList();

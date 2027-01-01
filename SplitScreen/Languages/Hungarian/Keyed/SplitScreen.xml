@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SplitScreen_ModName>Kontrollerek / Osztott képernyő</SplitScreen_ModName>
+  <SplitScreen_Player>{0}. játékos</SplitScreen_Player>
+  <SplitScreen_BtnA>Kijelölés, elhelyezés, választás</SplitScreen_BtnA>
+  <SplitScreen_Back>Vissza</SplitScreen_Back>
+  <SplitScreen_BtnX>Parancs, jobb egérgomb</SplitScreen_BtnX>
+  <SplitScreen_BtnY>Műveletkerék</SplitScreen_BtnY>
+  <SplitScreen_BtnLB>Előző gyarmatos vagy fül, forgatás</SplitScreen_BtnLB>
+  <SplitScreen_BtnRB>Következő gyarmatos vagy fül, forgatás</SplitScreen_BtnRB>
+  <SplitScreen_BtnSelect>„Ugrás” kerék</SplitScreen_BtnSelect>
+  <SplitScreen_BtnStart>Menükerék, csatlakozás</SplitScreen_BtnStart>
+  <SplitScreen_BtnLS>Tartva: parancsok sorba, több kijelölése</SplitScreen_BtnLS>
+  <SplitScreen_BtnRS>Középre a kijelölésre, szabad kurzor ablakokban</SplitScreen_BtnRS>
+  <SplitScreen_BtnUp>Besorozás, tartva: irányítás átvétele, fel</SplitScreen_BtnUp>
+  <SplitScreen_BtnDown>Szünet, le</SplitScreen_BtnDown>
+  <SplitScreen_BtnLeft>Előző dolog, forgatás, balra</SplitScreen_BtnLeft>
+  <SplitScreen_BtnRight>Következő dolog, forgatás, jobbra</SplitScreen_BtnRight>
+  <SplitScreen_LStickClick>Bal kar lenyomása</SplitScreen_LStickClick>
+  <SplitScreen_RStickClick>Jobb kar lenyomása</SplitScreen_RStickClick>
+  <SplitScreen_DUp>Iránygomb fel</SplitScreen_DUp>
+  <SplitScreen_DDown>Iránygomb le</SplitScreen_DDown>
+  <SplitScreen_DLeft>Iránygomb balra</SplitScreen_DLeft>
+  <SplitScreen_DRight>Iránygomb jobbra</SplitScreen_DRight>
+  <SplitScreen_Cross>Kereszt</SplitScreen_Cross>
+  <SplitScreen_Circle>Kör</SplitScreen_Circle>
+  <SplitScreen_Square>Négyzet</SplitScreen_Square>
+  <SplitScreen_Triangle>Háromszög</SplitScreen_Triangle>
+  <SplitScreen_ButtonsIntro>Válaszd ki, mit módosítasz, majd nyomd meg hozzá a gombot a kontrolleren. A kettő helyet cserél.</SplitScreen_ButtonsIntro>
+  <SplitScreen_PressAButton>Nyomj meg egy gombot...</SplitScreen_PressAButton>
+  <SplitScreen_StandardLayout>Alapkiosztás</SplitScreen_StandardLayout>
+  <SplitScreen_ControllerButtons>Kontroller gombjai</SplitScreen_ControllerButtons>
+  <SplitScreen_ControllerButtonsMore>Kontroller gombjai...</SplitScreen_ControllerButtonsMore>
+  <SplitScreen_PutDown>Lerakás</SplitScreen_PutDown>
+  <SplitScreen_PickUp>Felvétel</SplitScreen_PickUp>
+  <SplitScreen_Show>Megjelenítés</SplitScreen_Show>
+  <SplitScreen_Hide>Elrejtés</SplitScreen_Hide>
+  <SplitScreen_Page>Oldal</SplitScreen_Page>
+  <SplitScreen_Done>Kész</SplitScreen_Done>
+  <SplitScreen_Choose>Választás</SplitScreen_Choose>
+  <SplitScreen_Close>Bezárás</SplitScreen_Close>
+  <SplitScreen_More>Továbbiak</SplitScreen_More>
+  <SplitScreen_Arrange>Rendezés</SplitScreen_Arrange>
+  <SplitScreen_Type>Írás</SplitScreen_Type>
+  <SplitScreen_Delete>Törlés</SplitScreen_Delete>
+  <SplitScreen_Space>Szóköz</SplitScreen_Space>
+  <SplitScreen_Capitals>Nagybetűk</SplitScreen_Capitals>
+  <SplitScreen_Letters>Más betűk</SplitScreen_Letters>
+  <SplitScreen_ChoosePlace>Hely választása</SplitScreen_ChoosePlace>
+  <SplitScreen_Next>Tovább</SplitScreen_Next>
+  <SplitScreen_Cancel>Mégse</SplitScreen_Cancel>
+  <SplitScreen_Zoom>Zoom</SplitScreen_Zoom>
+  <SplitScreen_Select>Kijelölés</SplitScreen_Select>
+  <SplitScreen_Actions>Műveletek</SplitScreen_Actions>
+  <SplitScreen_Menu>Menü</SplitScreen_Menu>
+  <SplitScreen_GoTo>Ugrás</SplitScreen_GoTo>
+  <SplitScreen_Buttons>Gombok</SplitScreen_Buttons>
+  <SplitScreen_Press>Megnyomás</SplitScreen_Press>
+  <SplitScreen_RightClick>Jobb kattintás</SplitScreen_RightClick>
+  <SplitScreen_Highlight>Kiemelés</SplitScreen_Highlight>
+  <SplitScreen_Change>Módosítás</SplitScreen_Change>
+  <SplitScreen_Raise>Prioritás növelése</SplitScreen_Raise>
+  <SplitScreen_Lower>Prioritás csökkentése</SplitScreen_Lower>
+  <SplitScreen_OnOff>Be, ki</SplitScreen_OnOff>
+  <SplitScreen_Set>Beállítás</SplitScreen_Set>
+  <SplitScreen_Randomize>Véletlenszerű</SplitScreen_Randomize>
+  <SplitScreen_LeaveBehind>Hátrahagyás</SplitScreen_LeaveBehind>
+  <SplitScreen_TakeAlong>Vidd magaddal</SplitScreen_TakeAlong>
+  <SplitScreen_Person>Személy</SplitScreen_Person>
+  <SplitScreen_Tabs>Fülek</SplitScreen_Tabs>
+  <SplitScreen_PreviousPage>Előző oldal</SplitScreen_PreviousPage>
+  <SplitScreen_FreeCursor>Szabad kurzor</SplitScreen_FreeCursor>
+  <SplitScreen_NextPerson>Következő személy</SplitScreen_NextPerson>
+  <SplitScreen_StartGame>Játék indítása</SplitScreen_StartGame>
+  <SplitScreen_PagesHere>Itteni lapok</SplitScreen_PagesHere>
+  <SplitScreen_Pages>Lapok</SplitScreen_Pages>
+  <SplitScreen_DoAttack>Művelet, támadás</SplitScreen_DoAttack>
+  <SplitScreen_LetGo>Elengedés</SplitScreen_LetGo>
+  <SplitScreen_Target>Célzás</SplitScreen_Target>
+  <SplitScreen_PlaceDrag>Elhelyezés, tartva húzás</SplitScreen_PlaceDrag>
+  <SplitScreen_Turn>Forgatás</SplitScreen_Turn>
+  <SplitScreen_Shape>Alakzat</SplitScreen_Shape>
+  <SplitScreen_WholeVein>Tartva: teljes telér</SplitScreen_WholeVein>
+  <SplitScreen_PutAway>Elrakás</SplitScreen_PutAway>
+  <SplitScreen_BuildElse>Más építése</SplitScreen_BuildElse>
+  <SplitScreen_SelectMore>Több kijelölése</SplitScreen_SelectMore>
+  <SplitScreen_QueueOrder>Parancs sorba</SplitScreen_QueueOrder>
+  <SplitScreen_Order>Parancs</SplitScreen_Order>
+  <SplitScreen_HoldQueue>Tartva: sorba</SplitScreen_HoldQueue>
+  <SplitScreen_Draft>Besorozás</SplitScreen_Draft>
+  <SplitScreen_Undraft>Leszerelés</SplitScreen_Undraft>
+  <SplitScreen_HoldControl>{0}, tartva: irányítás</SplitScreen_HoldControl>
+  <SplitScreen_Details>Részletek</SplitScreen_Details>
+  <SplitScreen_Deselect>Kijelölés törlése</SplitScreen_Deselect>
+  <SplitScreen_Colonists>Gyarmatosok</SplitScreen_Colonists>
+  <SplitScreen_Resume>Folytatás</SplitScreen_Resume>
+  <SplitScreen_Pause>Szünet</SplitScreen_Pause>
+  <SplitScreen_ToButtons>A gombokhoz</SplitScreen_ToButtons>
+  <SplitScreen_ToTree>A fához</SplitScreen_ToTree>
+  <SplitScreen_HoldAddQueue>Tartva: sorhoz adás</SplitScreen_HoldAddQueue>
+  <SplitScreen_TakeControl>Irányítás átvétele</SplitScreen_TakeControl>
+  <SplitScreen_Speed>{0}. sebesség</SplitScreen_Speed>
+  <SplitScreen_Cameras>Kamerák</SplitScreen_Cameras>
+  <SplitScreen_Options>Kontroller beállításai</SplitScreen_Options>
+  <SplitScreen_SwapSides>Oldalcsere</SplitScreen_SwapSides>
+  <SplitScreen_ChangePlaces>Helycsere</SplitScreen_ChangePlaces>
+  <SplitScreen_HideHelper>Oktató elrejtése</SplitScreen_HideHelper>
+  <SplitScreen_ShowHelper>Oktató megjelenítése</SplitScreen_ShowHelper>
+  <SplitScreen_MouseWith1>Egér: az 1. játékosnál</SplitScreen_MouseWith1>
+  <SplitScreen_MouseOwn>Egér: külön játékos</SplitScreen_MouseOwn>
+  <SplitScreen_LeaveGame>Kilépés a játékból</SplitScreen_LeaveGame>
+  <SplitScreen_PutPadAway>Kontroller letétele</SplitScreen_PutPadAway>
+  <SplitScreen_ChangePlacesWith>Helycsere vele:</SplitScreen_ChangePlacesWith>
+  <SplitScreen_Home>Otthon</SplitScreen_Home>
+  <SplitScreen_MarkPlace>Hely megjelölése</SplitScreen_MarkPlace>
+  <SplitScreen_PlaceAt>Hely: {0}, {1}</SplitScreen_PlaceAt>
+  <SplitScreen_EightEntries>A kerék minden oldalán nyolc elem van. Magában a kerékben a {0} gombbal teheted meg ugyanezt.</SplitScreen_EightEntries>
+  <SplitScreen_Up>Fel</SplitScreen_Up>
+  <SplitScreen_Down>Le</SplitScreen_Down>
+  <SplitScreen_StandardArrangement>Alapelrendezés</SplitScreen_StandardArrangement>
+  <SplitScreen_Moving>(mozgatás)</SplitScreen_Moving>
+  <SplitScreen_Hidden>(rejtett)</SplitScreen_Hidden>
+  <SplitScreen_WaitingFor>Szünet: várakozás rá: {0}</SplitScreen_WaitingFor>
+  <SplitScreen_JoinedMouse>{0} csatlakozott egérrel és billentyűzettel</SplitScreen_JoinedMouse>
+  <SplitScreen_NoPadYet>{0}: még nincs kontrollere. Csatlakoztass egyet, vagy nyomj Startot egy szabadon</SplitScreen_NoPadYet>
+  <SplitScreen_NoPadYetAlone>Még nincs kontroller. Csatlakoztass egyet, vagy nyomj Startot egy szabadon</SplitScreen_NoPadYetAlone>
+  <SplitScreen_PadLost>{0} elvesztette a kontrollerét. A folytatáshoz nyomj Startot egy másikon</SplitScreen_PadLost>
+  <SplitScreen_PadLostAlone>Eltűnt a kontroller. A folytatáshoz nyomj Startot egy másikon</SplitScreen_PadLostAlone>
+  <SplitScreen_PressAnyToPlay>Nyomd meg a kontroller bármelyik gombját, hogy azzal játssz.</SplitScreen_PressAnyToPlay>
+  <SplitScreen_PressStartToPlay>Nyomj Startot a kontrolleren, hogy azzal játssz.</SplitScreen_PressStartToPlay>
+  <SplitScreen_Back_>{0} visszatért</SplitScreen_Back_>
+  <SplitScreen_BackAlone>A kontroller visszatért</SplitScreen_BackAlone>
+  <SplitScreen_Joined>{0} csatlakozott</SplitScreen_Joined>
+  <SplitScreen_JoinedAlone>Játék kontrollerrel</SplitScreen_JoinedAlone>
+  <SplitScreen_MouseFull>{0} kapja az egeret is, mert négy kontroller van</SplitScreen_MouseFull>
+  <SplitScreen_HasMouse>{0}: egér és billentyűzet</SplitScreen_HasMouse>
+  <SplitScreen_Left>{0} kilépett</SplitScreen_Left>
+  <SplitScreen_CantUnpause>{0} nem folytathatja, amíg nyitva van egy ablak</SplitScreen_CantUnpause>
+  <SplitScreen_CantUnpauseAlone>Nem folytatható, amíg nyitva van egy ablak</SplitScreen_CantUnpauseAlone>
+  <SplitScreen_PausedBy>{0} szüneteltette a játékot</SplitScreen_PausedBy>
+  <SplitScreen_Paused>Szünetel</SplitScreen_Paused>
+  <SplitScreen_UnpausedBy>{0} folytatta a játékot</SplitScreen_UnpausedBy>
+  <SplitScreen_Unpaused>A játék folytatódik</SplitScreen_Unpaused>
+  <SplitScreen_SpeedBy>{0} beállította: {1}. sebesség</SplitScreen_SpeedBy>
+  <SplitScreen_ChangedWith>{0} és {1} helyet cserélt</SplitScreen_ChangedWith>
+  <SplitScreen_Controls>{0} már irányítja őt: {1}</SplitScreen_Controls>
+  <SplitScreen_CamAutoBy>{0}, kamerák: közelben egyesítve</SplitScreen_CamAutoBy>
+  <SplitScreen_CamSplitBy>{0}, kamerák: mindig osztva</SplitScreen_CamSplitBy>
+  <SplitScreen_CamTogetherBy>{0}, kamerák: mindig együtt</SplitScreen_CamTogetherBy>
+  <SplitScreen_Intro>Játék közben nyomj Startot egy kontrolleren, hogy azzal játssz. Minden további kontroller egy újabb játékos. A befejezéshez nyisd meg Starttal a menükereket.</SplitScreen_Intro>
+  <SplitScreen_CamerasIntro>Több játékosnál az ugyanoda nézők kamerái:</SplitScreen_CamerasIntro>
+  <SplitScreen_CamAuto>Közel egyesítve, távol osztva</SplitScreen_CamAuto>
+  <SplitScreen_CamSplit>Mindig osztva</SplitScreen_CamSplit>
+  <SplitScreen_CamTogether>Mindig együtt</SplitScreen_CamTogether>
+  <SplitScreen_FirstPad>Az elsőnek csatlakozó kontroller:</SplitScreen_FirstPad>
+  <SplitScreen_IsPlayer1>az 1. játékos, akié az egér és billentyűzet is</SplitScreen_IsPlayer1>
+  <SplitScreen_IsPlayer2>a 2. játékos; az 1.-é az egér és billentyűzet</SplitScreen_IsPlayer2>
+  <SplitScreen_CursorSpeed>Kurzor sebessége: {0}</SplitScreen_CursorSpeed>
+  <SplitScreen_ViewSpeed>Nézet sebessége: {0}</SplitScreen_ViewSpeed>
+  <SplitScreen_ZoomSpeed>Nagyítás sebessége: {0}</SplitScreen_ZoomSpeed>
+  <SplitScreen_ShowHints>Az alsó fülek helyett a kontroller gombjainak szerepe látszik</SplitScreen_ShowHints>
+  <SplitScreen_Settle>A kurzor rátapad az emberekre és állatokra</SplitScreen_Settle>
+  <SplitScreen_ThisMap>Az LB és RB csak a nézett térkép gyarmatosain lépked</SplitScreen_ThisMap>
+  <SplitScreen_Background>A kontrollerek akkor is működnek, ha másik ablak aktív</SplitScreen_Background>
+  <SplitScreen_ArrangeWheel>Menükerék rendezése...</SplitScreen_ArrangeWheel>
+  <SplitScreen_Players>Játékosok:</SplitScreen_Players>
+  <SplitScreen_WithMouse>egér és billentyűzet</SplitScreen_WithMouse>
+  <SplitScreen_PadGone>eltűnt a kontroller</SplitScreen_PadGone>
+  <SplitScreen_WithPad>kontroller</SplitScreen_WithPad>
+  <SplitScreen_Remove>Eltávolítás</SplitScreen_Remove>
+  <SplitScreen_SteamInput>A Kontrollerek / Osztott képernyő nem tudja használni a kontrolleredet. Valószínűleg a Steam Input billentyűzetté és egérré alakítja.\n\nZárd be a RimWorldöt. A Steamben kattints jobb gombbal a RimWorldre, válaszd a Tulajdonságok, majd a Játékvezérlő lapot. Ezután:\n\n- Állítsd a felülbírálást erre: „Steam Bevitel kikapcsolása”. Windowson PlayStation és Nintendo kontrollerhez nem jó.\n\n- Vagy hagyd meg a Steam Inputot, és válaszd a „Gamepad” kiosztást.</SplitScreen_SteamInput>
+  <SplitScreen_DontShowAgain>Ne jelenjen meg újra</SplitScreen_DontShowAgain>
+  <SplitScreen_HelpDolly>A nézetet a jobb karral mozgathatod, vagy a ballal told a kurzort a képernyő szélének.\n\nA jobb kar lenyomásával a kijelöltre ugrasz.</SplitScreen_HelpDolly>
+  <SplitScreen_HelpZoom>Közelítés: {0}. Távolítás: {1}.</SplitScreen_HelpZoom>
+  <SplitScreen_HelpWorld>A bolygót a jobb karral forgathatod. Közelítés: {0}. Távolítás: {1}.</SplitScreen_HelpWorld>
+  <SplitScreen_HelpPause>A {0} gombbal szüneteltethetsz vagy folytathatsz.\n\nSzünet alatt is adhatsz parancsot.</SplitScreen_HelpPause>
+  <SplitScreen_HelpTime>Felgyorsíthatod az időt: nyomd meg a {0} gombot, és válassz sebességet a menükerékben.</SplitScreen_HelpTime>
+  <SplitScreen_HelpDraft>Ha harcban közvetlenül akarod irányítani a gyarmatosokat, jelöld ki őket, és a {0} gombbal sorozd be őket. Aztán nyomd meg a {1} gombot ott, ahová menjenek, vagy azon, akit támadjanak.\n\nNe hagyd őket sokáig besorozva: nem tudnak dolgozni, enni vagy aludni.</SplitScreen_HelpDraft>
+  <SplitScreen_HelpQueue>Több, egymás után végrehajtandó parancshoz tartsd lenyomva a bal kart ({0}), miközben a {1} gombot nyomod.\n\nHa a {2} gomb közben tartod, a kijelöléshez adsz.</SplitScreen_HelpQueue>
+  <SplitScreen_HelpPad>Kontrollerrel: ahol kattintást ír, nyomd meg: {0}. Ahol jobb kattintást vagy bal ravaszt ír, nyomd meg: {1}.</SplitScreen_HelpPad>
+  <SplitScreen_HintsMore>Alsó gombsúgó sáv...</SplitScreen_HintsMore>
+  <SplitScreen_HintsLayout>Hol jelenjen meg az alsó sáv súgója:</SplitScreen_HintsLayout>
+  <SplitScreen_HintsPerPlayer>Minden játékos alatt</SplitScreen_HintsPerPlayer>
+  <SplitScreen_HintsShared>Egy közös sáv</SplitScreen_HintsShared>
+  <SplitScreen_HintsRows>Játékosonként egy teljes szélességű sor</SplitScreen_HintsRows>
+  <SplitScreen_HintsSharedNote>Ehhez a kettőhöz két játékos kell egymás mellett.</SplitScreen_HintsSharedNote>
+  <SplitScreen_EnglishText>A mod fordításainak kikapcsolása (angol nyelv)</SplitScreen_EnglishText>
+  <SplitScreen_ItemOptions>Beállítások</SplitScreen_ItemOptions>
+  <SplitScreen_ChangeMaterial>Anyag cseréje</SplitScreen_ChangeMaterial>
+  <SplitScreen_ScrollBuild>A magas építési menü görgethető legyen, ne takarja el a képernyőt</SplitScreen_ScrollBuild>
+  <SplitScreen_HideUnfound>Keresés közben az építési menü rejtse el a nem egyezőket ahelyett, hogy kiszürkítené őket</SplitScreen_HideUnfound>
+  <SplitScreen_RemoveMark>Jelölés törlése</SplitScreen_RemoveMark>
+  <SplitScreen_TabsButton>A(z) {0} és {1} által bejárt lapok...</SplitScreen_TabsButton>
+  <SplitScreen_TabsIntro>A(z) {0} és {1} a nyitott lapról a következő bejelölt lapra lép.</SplitScreen_TabsIntro>
+</LanguageData>

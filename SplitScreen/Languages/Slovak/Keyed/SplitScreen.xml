@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SplitScreen_ModName>Ovládače / Rozdelená obrazovka</SplitScreen_ModName>
+  <SplitScreen_Player>Hráč {0}</SplitScreen_Player>
+  <SplitScreen_BtnA>Vybrať, umiestniť, potvrdiť</SplitScreen_BtnA>
+  <SplitScreen_Back>Späť</SplitScreen_Back>
+  <SplitScreen_BtnX>Rozkaz, pravé tlačidlo myši</SplitScreen_BtnX>
+  <SplitScreen_BtnY>Koleso akcií</SplitScreen_BtnY>
+  <SplitScreen_BtnLB>Predchádzajúci kolonista alebo karta, otočiť</SplitScreen_BtnLB>
+  <SplitScreen_BtnRB>Ďalší kolonista alebo karta, otočiť</SplitScreen_BtnRB>
+  <SplitScreen_BtnSelect>Koleso „Prejsť na“</SplitScreen_BtnSelect>
+  <SplitScreen_BtnStart>Koleso ponuky, pripojiť sa</SplitScreen_BtnStart>
+  <SplitScreen_BtnLS>Držať: rozkazy do radu, vybrať viac</SplitScreen_BtnLS>
+  <SplitScreen_BtnRS>Vycentrovať na výber, voľný kurzor v oknách</SplitScreen_BtnRS>
+  <SplitScreen_BtnUp>Bojový režim, držať: prevziať riadenie, nahor</SplitScreen_BtnUp>
+  <SplitScreen_BtnDown>Pauza, nadol</SplitScreen_BtnDown>
+  <SplitScreen_BtnLeft>Predchádzajúca vec, otočiť, doľava</SplitScreen_BtnLeft>
+  <SplitScreen_BtnRight>Ďalšia vec, otočiť, doprava</SplitScreen_BtnRight>
+  <SplitScreen_LStickClick>Stlačenie ľavej páčky</SplitScreen_LStickClick>
+  <SplitScreen_RStickClick>Stlačenie pravej páčky</SplitScreen_RStickClick>
+  <SplitScreen_DUp>Smerový kríž nahor</SplitScreen_DUp>
+  <SplitScreen_DDown>Smerový kríž nadol</SplitScreen_DDown>
+  <SplitScreen_DLeft>Smerový kríž doľava</SplitScreen_DLeft>
+  <SplitScreen_DRight>Smerový kríž doprava</SplitScreen_DRight>
+  <SplitScreen_Cross>Krížik</SplitScreen_Cross>
+  <SplitScreen_Circle>Krúžok</SplitScreen_Circle>
+  <SplitScreen_Square>Štvorec</SplitScreen_Square>
+  <SplitScreen_Triangle>Trojuholník</SplitScreen_Triangle>
+  <SplitScreen_ButtonsIntro>Vyberte, čo zmeniť, a potom na ovládači stlačte tlačidlo pre túto funkciu. Obe si vymenia miesto.</SplitScreen_ButtonsIntro>
+  <SplitScreen_PressAButton>Stlačte tlačidlo...</SplitScreen_PressAButton>
+  <SplitScreen_StandardLayout>Predvolené rozloženie</SplitScreen_StandardLayout>
+  <SplitScreen_ControllerButtons>Tlačidlá ovládača</SplitScreen_ControllerButtons>
+  <SplitScreen_ControllerButtonsMore>Tlačidlá ovládača...</SplitScreen_ControllerButtonsMore>
+  <SplitScreen_PutDown>Položiť</SplitScreen_PutDown>
+  <SplitScreen_PickUp>Zdvihnúť</SplitScreen_PickUp>
+  <SplitScreen_Show>Zobraziť</SplitScreen_Show>
+  <SplitScreen_Hide>Skryť</SplitScreen_Hide>
+  <SplitScreen_Page>Stránka</SplitScreen_Page>
+  <SplitScreen_Done>Hotovo</SplitScreen_Done>
+  <SplitScreen_Choose>Zvoliť</SplitScreen_Choose>
+  <SplitScreen_Close>Zavrieť</SplitScreen_Close>
+  <SplitScreen_More>Viac</SplitScreen_More>
+  <SplitScreen_Arrange>Usporiadať</SplitScreen_Arrange>
+  <SplitScreen_Type>Písať</SplitScreen_Type>
+  <SplitScreen_Delete>Vymazať</SplitScreen_Delete>
+  <SplitScreen_Space>Medzera</SplitScreen_Space>
+  <SplitScreen_Capitals>Veľké písmená</SplitScreen_Capitals>
+  <SplitScreen_Letters>Iné písmená</SplitScreen_Letters>
+  <SplitScreen_ChoosePlace>Vybrať miesto</SplitScreen_ChoosePlace>
+  <SplitScreen_Next>Ďalej</SplitScreen_Next>
+  <SplitScreen_Cancel>Zrušiť</SplitScreen_Cancel>
+  <SplitScreen_Zoom>Zoom</SplitScreen_Zoom>
+  <SplitScreen_Select>Vybrať</SplitScreen_Select>
+  <SplitScreen_Actions>Akcie</SplitScreen_Actions>
+  <SplitScreen_Menu>Ponuka</SplitScreen_Menu>
+  <SplitScreen_GoTo>Prejsť na</SplitScreen_GoTo>
+  <SplitScreen_Buttons>Tlačidlá</SplitScreen_Buttons>
+  <SplitScreen_Press>Stlačiť</SplitScreen_Press>
+  <SplitScreen_RightClick>Pravý klik</SplitScreen_RightClick>
+  <SplitScreen_Highlight>Zvýraznenie</SplitScreen_Highlight>
+  <SplitScreen_Change>Zmeniť</SplitScreen_Change>
+  <SplitScreen_Raise>Zvýšiť prioritu</SplitScreen_Raise>
+  <SplitScreen_Lower>Znížiť prioritu</SplitScreen_Lower>
+  <SplitScreen_OnOff>Zap., vyp.</SplitScreen_OnOff>
+  <SplitScreen_Set>Nastaviť</SplitScreen_Set>
+  <SplitScreen_Randomize>Náhodne</SplitScreen_Randomize>
+  <SplitScreen_LeaveBehind>Nechať tu</SplitScreen_LeaveBehind>
+  <SplitScreen_TakeAlong>Vziať so sebou</SplitScreen_TakeAlong>
+  <SplitScreen_Person>Osoba</SplitScreen_Person>
+  <SplitScreen_Tabs>Karty</SplitScreen_Tabs>
+  <SplitScreen_PreviousPage>Predchádzajúca stránka</SplitScreen_PreviousPage>
+  <SplitScreen_FreeCursor>Voľný kurzor</SplitScreen_FreeCursor>
+  <SplitScreen_NextPerson>Ďalšia osoba</SplitScreen_NextPerson>
+  <SplitScreen_StartGame>Spustiť hru</SplitScreen_StartGame>
+  <SplitScreen_PagesHere>Stránky tu</SplitScreen_PagesHere>
+  <SplitScreen_Pages>Stránky</SplitScreen_Pages>
+  <SplitScreen_DoAttack>Vykonať, zaútočiť</SplitScreen_DoAttack>
+  <SplitScreen_LetGo>Pustiť</SplitScreen_LetGo>
+  <SplitScreen_Target>Zamieriť</SplitScreen_Target>
+  <SplitScreen_PlaceDrag>Umiestniť, držať: ťahať</SplitScreen_PlaceDrag>
+  <SplitScreen_Turn>Otočiť</SplitScreen_Turn>
+  <SplitScreen_Shape>Tvar</SplitScreen_Shape>
+  <SplitScreen_WholeVein>Držať: celá žila</SplitScreen_WholeVein>
+  <SplitScreen_PutAway>Odložiť</SplitScreen_PutAway>
+  <SplitScreen_BuildElse>Iná stavba</SplitScreen_BuildElse>
+  <SplitScreen_SelectMore>Vybrať viac</SplitScreen_SelectMore>
+  <SplitScreen_QueueOrder>Rozkaz do poradia</SplitScreen_QueueOrder>
+  <SplitScreen_Order>Rozkaz</SplitScreen_Order>
+  <SplitScreen_HoldQueue>Držať: do radu</SplitScreen_HoldQueue>
+  <SplitScreen_Draft>Bojový režim</SplitScreen_Draft>
+  <SplitScreen_Undraft>Ukončiť bojový režim</SplitScreen_Undraft>
+  <SplitScreen_HoldControl>{0}, držať: ovládať</SplitScreen_HoldControl>
+  <SplitScreen_Details>Detaily</SplitScreen_Details>
+  <SplitScreen_Deselect>Odznačiť</SplitScreen_Deselect>
+  <SplitScreen_Colonists>Kolonisti</SplitScreen_Colonists>
+  <SplitScreen_Resume>Pokračovať</SplitScreen_Resume>
+  <SplitScreen_Pause>Pauza</SplitScreen_Pause>
+  <SplitScreen_ToButtons>Na tlačidlá</SplitScreen_ToButtons>
+  <SplitScreen_ToTree>Do stromu</SplitScreen_ToTree>
+  <SplitScreen_HoldAddQueue>Držať: pridať do radu</SplitScreen_HoldAddQueue>
+  <SplitScreen_TakeControl>Prevziať riadenie</SplitScreen_TakeControl>
+  <SplitScreen_Speed>Rýchlosť {0}</SplitScreen_Speed>
+  <SplitScreen_Cameras>Kamery</SplitScreen_Cameras>
+  <SplitScreen_Options>Nastavenia ovládača</SplitScreen_Options>
+  <SplitScreen_SwapSides>Vymeniť strany</SplitScreen_SwapSides>
+  <SplitScreen_ChangePlaces>Vymeniť miesta</SplitScreen_ChangePlaces>
+  <SplitScreen_HideHelper>Skryť pomocníka</SplitScreen_HideHelper>
+  <SplitScreen_ShowHelper>Zobraziť pomocníka</SplitScreen_ShowHelper>
+  <SplitScreen_MouseWith1>Myš: u hráča 1</SplitScreen_MouseWith1>
+  <SplitScreen_MouseOwn>Myš: vlastný hráč</SplitScreen_MouseOwn>
+  <SplitScreen_LeaveGame>Opustiť hru</SplitScreen_LeaveGame>
+  <SplitScreen_PutPadAway>Odložiť ovládač</SplitScreen_PutPadAway>
+  <SplitScreen_ChangePlacesWith>Vymeniť si miesto s</SplitScreen_ChangePlacesWith>
+  <SplitScreen_Home>Domov</SplitScreen_Home>
+  <SplitScreen_MarkPlace>Označiť toto miesto</SplitScreen_MarkPlace>
+  <SplitScreen_PlaceAt>Miesto {0}, {1}</SplitScreen_PlaceAt>
+  <SplitScreen_EightEntries>Na každej stránke kolesa je osem položiek. Priamo v kolese to isté urobíte tlačidlom {0}.</SplitScreen_EightEntries>
+  <SplitScreen_Up>Nahor</SplitScreen_Up>
+  <SplitScreen_Down>Nadol</SplitScreen_Down>
+  <SplitScreen_StandardArrangement>Predvolené usporiadanie</SplitScreen_StandardArrangement>
+  <SplitScreen_Moving>(presúvanie)</SplitScreen_Moving>
+  <SplitScreen_Hidden>(skryté)</SplitScreen_Hidden>
+  <SplitScreen_WaitingFor>Pauza: čaká sa na: {0}</SplitScreen_WaitingFor>
+  <SplitScreen_JoinedMouse>{0} sa pripája s myšou a klávesnicou</SplitScreen_JoinedMouse>
+  <SplitScreen_NoPadYet>{0} zatiaľ nemá ovládač. Pripojte ho alebo stlačte Start na voľnom</SplitScreen_NoPadYet>
+  <SplitScreen_NoPadYetAlone>Zatiaľ žiadny ovládač. Pripojte ho alebo stlačte Start na voľnom</SplitScreen_NoPadYetAlone>
+  <SplitScreen_PadLost>{0} prichádza o ovládač. Pokračujte stlačením Start na inom</SplitScreen_PadLost>
+  <SplitScreen_PadLostAlone>Ovládač zmizol. Pokračujte stlačením Start na inom</SplitScreen_PadLostAlone>
+  <SplitScreen_PressAnyToPlay>Ak chcete hrať s ovládačom, stlačte na ňom ľubovoľné tlačidlo.</SplitScreen_PressAnyToPlay>
+  <SplitScreen_PressStartToPlay>Ak chcete hrať s ovládačom, stlačte na ňom Start.</SplitScreen_PressStartToPlay>
+  <SplitScreen_Back_>{0} je späť</SplitScreen_Back_>
+  <SplitScreen_BackAlone>Ovládač je späť</SplitScreen_BackAlone>
+  <SplitScreen_Joined>{0} sa pripája</SplitScreen_Joined>
+  <SplitScreen_JoinedAlone>Hráte s ovládačom</SplitScreen_JoinedAlone>
+  <SplitScreen_MouseFull>{0} má aj myš, pretože sú štyri ovládače</SplitScreen_MouseFull>
+  <SplitScreen_HasMouse>{0} má myš a klávesnicu</SplitScreen_HasMouse>
+  <SplitScreen_Left>{0} odchádza</SplitScreen_Left>
+  <SplitScreen_CantUnpause>{0} nemôže pokračovať, kým je otvorené okno</SplitScreen_CantUnpause>
+  <SplitScreen_CantUnpauseAlone>Nemožno pokračovať, kým je otvorené okno</SplitScreen_CantUnpauseAlone>
+  <SplitScreen_PausedBy>{0} pozastavuje hru</SplitScreen_PausedBy>
+  <SplitScreen_Paused>Pozastavené</SplitScreen_Paused>
+  <SplitScreen_UnpausedBy>{0} obnovuje hru</SplitScreen_UnpausedBy>
+  <SplitScreen_Unpaused>Hra pokračuje</SplitScreen_Unpaused>
+  <SplitScreen_SpeedBy>{0} nastavuje rýchlosť {1}</SplitScreen_SpeedBy>
+  <SplitScreen_ChangedWith>{0} a {1} si menia miesta</SplitScreen_ChangedWith>
+  <SplitScreen_Controls>{0} už ovláda postavu {1}</SplitScreen_Controls>
+  <SplitScreen_CamAutoBy>{0}, kamery: spojiť, keď sú blízko</SplitScreen_CamAutoBy>
+  <SplitScreen_CamSplitBy>{0}, kamery: vždy rozdelené</SplitScreen_CamSplitBy>
+  <SplitScreen_CamTogetherBy>{0}, kamery: vždy spolu</SplitScreen_CamTogetherBy>
+  <SplitScreen_Intro>Počas hry stlačte na ovládači Start a môžete s ním hrať. Každý ďalší ovládač je ďalší hráč. Skončíte tak, že tlačidlom Start otvoríte koleso ponuky.</SplitScreen_Intro>
+  <SplitScreen_CamerasIntro>Pri viacerých hráčoch kamery tých, čo sa pozerajú na rovnaké miesto:</SplitScreen_CamerasIntro>
+  <SplitScreen_CamAuto>Blízko spojiť, ďaleko rozdeliť</SplitScreen_CamAuto>
+  <SplitScreen_CamSplit>Vždy rozdelené</SplitScreen_CamSplit>
+  <SplitScreen_CamTogether>Vždy spolu</SplitScreen_CamTogether>
+  <SplitScreen_FirstPad>Prvý pripojený ovládač:</SplitScreen_FirstPad>
+  <SplitScreen_IsPlayer1>je hráč 1, ktorý má aj myš a klávesnicu</SplitScreen_IsPlayer1>
+  <SplitScreen_IsPlayer2>je hráč 2, hráč 1 má myš a klávesnicu</SplitScreen_IsPlayer2>
+  <SplitScreen_CursorSpeed>Rýchlosť kurzora: {0}</SplitScreen_CursorSpeed>
+  <SplitScreen_ViewSpeed>Rýchlosť pohľadu: {0}</SplitScreen_ViewSpeed>
+  <SplitScreen_ZoomSpeed>Rýchlosť priblíženia: {0}</SplitScreen_ZoomSpeed>
+  <SplitScreen_ShowHints>Namiesto kariet dole zobrazovať, čo robia tlačidlá ovládača</SplitScreen_ShowHints>
+  <SplitScreen_Settle>Kurzor sa prichytáva k ľuďom a zvieratám</SplitScreen_Settle>
+  <SplitScreen_ThisMap>LB a RB prechádzajú len kolonistov na zobrazenej mape</SplitScreen_ThisMap>
+  <SplitScreen_Background>Ovládače fungujú, aj keď je aktívne iné okno</SplitScreen_Background>
+  <SplitScreen_ArrangeWheel>Usporiadať koleso ponuky...</SplitScreen_ArrangeWheel>
+  <SplitScreen_Players>Hráči:</SplitScreen_Players>
+  <SplitScreen_WithMouse>myš a klávesnica</SplitScreen_WithMouse>
+  <SplitScreen_PadGone>ovládač zmizol</SplitScreen_PadGone>
+  <SplitScreen_WithPad>ovládač</SplitScreen_WithPad>
+  <SplitScreen_Remove>Odstrániť</SplitScreen_Remove>
+  <SplitScreen_SteamInput>Ovládače / Rozdelená obrazovka nemôže použiť váš ovládač. Steam Input z neho zrejme robí klávesnicu a myš.\n\nZavrite RimWorld. V službe Steam kliknite pravým tlačidlom na RimWorld, zvoľte Vlastnosti (Properties) a potom Ovládač (Controller). Potom buď:\n\n- Nastavte prepísanie na „Disable Steam Input“ (vypnúť Steam Input). Neplatí pre ovládače PlayStation a Nintendo vo Windows.\n\n- Alebo Steam Input ponechajte a zvoľte rozloženie „Gamepad“.</SplitScreen_SteamInput>
+  <SplitScreen_DontShowAgain>Nabudúce nezobrazovať</SplitScreen_DontShowAgain>
+  <SplitScreen_HelpDolly>Pohľadom hýbte pravou páčkou alebo ľavou zatlačte kurzor k okraju.\n\nStlačením pravej páčky prejdete na vybranú vec.</SplitScreen_HelpDolly>
+  <SplitScreen_HelpZoom>Priblížiť: {0}. Oddialiť: {1}.</SplitScreen_HelpZoom>
+  <SplitScreen_HelpWorld>Planétu otáčajte pravou páčkou. Priblížiť: {0}. Oddialiť: {1}.</SplitScreen_HelpWorld>
+  <SplitScreen_HelpPause>Stlačením {0} hru pozastavíte alebo obnovíte.\n\nPočas pauzy môžete dávať rozkazy.</SplitScreen_HelpPause>
+  <SplitScreen_HelpTime>Čas môžete zrýchliť: stlačte {0} a v kolese ponuky zvoľte rýchlosť.</SplitScreen_HelpTime>
+  <SplitScreen_HelpDraft>Ak chcete kolonistov v boji priamo riadiť, vyberte ich a stlačením {0} zapnite bojový režim. Potom stlačte {1} tam, kam majú ísť, alebo na tom, na koho majú zaútočiť.\n\nNenechávajte ich v bojovom režime dlho: nemôžu pracovať, jesť ani spať.</SplitScreen_HelpDraft>
+  <SplitScreen_HelpQueue>Ak chcete zadať viac rozkazov po sebe, držte stlačenú ľavú páčku ({0}) a stláčajte {1}.\n\nKeď ju držíte a stlačíte {2}, pridáte k výberu.</SplitScreen_HelpQueue>
+  <SplitScreen_HelpPad>S ovládačom: kde sa píše o kliknutí, stlačte {0}. Kde je „pravý klik“ alebo „ľavá spúšť“, stlačte {1}.</SplitScreen_HelpPad>
+  <SplitScreen_HintsMore>Sprievodca tlačidlami na spodnej lište...</SplitScreen_HintsMore>
+  <SplitScreen_HintsLayout>Kde sa zobrazí nápoveda zo spodnej lišty:</SplitScreen_HintsLayout>
+  <SplitScreen_HintsPerPlayer>Pod každým hráčom</SplitScreen_HintsPerPlayer>
+  <SplitScreen_HintsShared>Jeden spoločný pruh</SplitScreen_HintsShared>
+  <SplitScreen_HintsRows>Riadok na celú šírku pre každého hráča</SplitScreen_HintsRows>
+  <SplitScreen_HintsSharedNote>Tieto dve voľby vyžadujú dvoch hráčov vedľa seba.</SplitScreen_HintsSharedNote>
+  <SplitScreen_EnglishText>Vypnúť preklady tohto modu (použiť angličtinu)</SplitScreen_EnglishText>
+  <SplitScreen_ItemOptions>Možnosti</SplitScreen_ItemOptions>
+  <SplitScreen_ChangeMaterial>Zmeniť materiál</SplitScreen_ChangeMaterial>
+  <SplitScreen_ScrollBuild>Vysokú ponuku stavieb posúvať, namiesto aby zakryla obrazovku</SplitScreen_ScrollBuild>
+  <SplitScreen_HideUnfound>Pri hľadaní v ponuke stavieb skryť, čo nevyhovuje, namiesto zošednutia</SplitScreen_HideUnfound>
+  <SplitScreen_RemoveMark>Odstrániť značku</SplitScreen_RemoveMark>
+  <SplitScreen_TabsButton>Karty, ktorými prechádzajú {0} a {1}...</SplitScreen_TabsButton>
+  <SplitScreen_TabsIntro>{0} a {1} prechádzajú z otvorenej karty na ďalšiu začiarknutú.</SplitScreen_TabsIntro>
+</LanguageData>

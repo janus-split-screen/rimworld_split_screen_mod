@@ -22,6 +22,7 @@ public static class Startup {
         h.PatchAll(typeof(Startup).Assembly);
         Recompile(h);
         LongEventHandler.ExecuteWhenFinished(() => Foreign_Patches.Find(h));
+        LongEventHandler.ExecuteWhenFinished(() => { if (Settings.Cur.english) SplitScreenMod.ApplyKeyNames(); });
         Log.Message("[SplitScreen] ready");
     }
 

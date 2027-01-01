@@ -7,16 +7,19 @@ using Verse.Sound;
 using RimWorld;
 using HarmonyLib;
 
+using static SplitScreen.Lang;
+
 namespace SplitScreen;
 
 /// Which button does what. Every button has the place of one button in the standard layout; changing one swaps two.
 public static class Buttons {
-    private static readonly (Btn does, string name, string what)[] all = {
-        (Btn.A, "A", "Select, place, choose"), (Btn.B, "B", "Back"), (Btn.X, "X", "Order, right mouse button"), (Btn.Y, "Y", "Action wheel"),
-        (Btn.LB, "LB", "Previous colonist or tab, rotate"), (Btn.RB, "RB", "Next colonist or tab, rotate"), (Btn.Select, "Select", "Go-to wheel"), (Btn.Start, "Start", "Menu wheel, join"),
-        (Btn.LS, "Left stick click", "Hold: queue orders, select more"), (Btn.RS, "Right stick click", "Centre on the selection, free cursor in windows"),
-        (Btn.Up, "D-pad up", "Draft, hold: take control, up"), (Btn.Down, "D-pad down", "Pause, down"), (Btn.Left, "D-pad left", "Previous thing, rotate, left"), (Btn.Right, "D-pad right", "Next thing, rotate, right"),
+    private static readonly (Btn does, string name, string what)[] all = { // keys of texts, but for the names that stand on the controller
+        (Btn.A, "A", "BtnA"), (Btn.B, "B", "Back"), (Btn.X, "X", "BtnX"), (Btn.Y, "Y", "BtnY"),
+        (Btn.LB, "LB", "BtnLB"), (Btn.RB, "RB", "BtnRB"), (Btn.Select, "Select", "BtnSelect"), (Btn.Start, "Start", "BtnStart"),
+        (Btn.LS, "LStickClick", "BtnLS"), (Btn.RS, "RStickClick", "BtnRS"),
+        (Btn.Up, "DUp", "BtnUp"), (Btn.Down, "DDown", "BtnDown"), (Btn.Left, "DLeft", "BtnLeft"), (Btn.Right, "DRight", "BtnRight"),
     };
+    private static string Called(string name) => name.Length > 1 && name is not ("LB" or "RB" or "Select" or "Start") ? T(name) : name;
     private static readonly Dictionary<Btn, Btn> by = new(); // button pressed -> button of the standard layout, only the changed ones
 
     // Waiting for the button that is to do something
@@ -79,16 +82,16 @@ public static class Buttons {
         public override void DoWindowContents(Rect r) {
             var l = new Listing_Standard();
             l.Begin(new Rect(r.x, r.y, r.width, r.height - CloseButSize.y - 10));
-            l.Label("Choose what to change, then press the button for it on the controller. The two change places.");
+            l.Label(T("ButtonsIntro"));
             l.Gap(6);
             foreach (var (does, _, what) in all)
-                if (l.ButtonTextLabeled(what, waiting == does ? "Press a button..." : Name(For(does)))) { if (Devices.Pads.Count > 0) Wait(does); else Find.WindowStack.Add(new FloatMenu(all.Select(b => new FloatMenuOption(b.name, () => Set(does, b.does))).ToList())); }
+                if (l.ButtonTextLabeled(T(what), waiting == does ? T("PressAButton") : Name(For(does)))) { if (Devices.Pads.Count > 0) Wait(does); else Find.WindowStack.Add(new FloatMenu(all.Select(b => new FloatMenuOption(Called(b.name), () => Set(does, b.does))).ToList())); }
             l.Gap();
-            if (l.ButtonText("Standard layout")) by.Clear();
+            if (l.ButtonText(T("StandardLayout"))) by.Clear();
             l.End();
         }
 
-        private static string Name(Btn b) => all.First(x => x.does == b).name;
+        private static string Name(Btn b) => Called(all.First(x => x.does == b).name);
         public override void PreClose() { base.PreClose(); waiting = null; SplitScreenMod.Save(); }
     }
 }
@@ -103,6 +106,6 @@ internal static class Buttons_InOptions {
     private static void Below(Listing_Standard __instance, string label) {
         if (!open || label != "KeyboardConfig".Translate()) return;
         open = false;
-        if (__instance.ButtonTextLabeledPct("Controller buttons", "ModifyConfig".Translate(), 0.6f, TextAnchor.MiddleLeft)) Find.WindowStack.Add(new Buttons.Window());
+        if (__instance.ButtonTextLabeledPct(T("ControllerButtons"), "ModifyConfig".Translate(), 0.6f, TextAnchor.MiddleLeft)) Find.WindowStack.Add(new Buttons.Window());
     }
 }

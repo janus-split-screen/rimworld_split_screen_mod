@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SplitScreen_ModName>컨트롤러 / 화면 분할</SplitScreen_ModName>
+  <SplitScreen_Player>플레이어 {0}</SplitScreen_Player>
+  <SplitScreen_BtnA>선택, 배치, 확인</SplitScreen_BtnA>
+  <SplitScreen_Back>뒤로</SplitScreen_Back>
+  <SplitScreen_BtnX>명령, 마우스 오른쪽 버튼</SplitScreen_BtnX>
+  <SplitScreen_BtnY>행동 휠</SplitScreen_BtnY>
+  <SplitScreen_BtnLB>이전 정착민 또는 탭, 회전</SplitScreen_BtnLB>
+  <SplitScreen_BtnRB>다음 정착민 또는 탭, 회전</SplitScreen_BtnRB>
+  <SplitScreen_BtnSelect>이동 휠</SplitScreen_BtnSelect>
+  <SplitScreen_BtnStart>메뉴 휠, 참가</SplitScreen_BtnStart>
+  <SplitScreen_BtnLS>길게: 명령 예약, 추가 선택</SplitScreen_BtnLS>
+  <SplitScreen_BtnRS>선택 대상 보기, 창에서 자유 커서</SplitScreen_BtnRS>
+  <SplitScreen_BtnUp>소집, 길게: 직접 조종, 위</SplitScreen_BtnUp>
+  <SplitScreen_BtnDown>일시중지, 아래</SplitScreen_BtnDown>
+  <SplitScreen_BtnLeft>이전 물건, 회전, 왼쪽</SplitScreen_BtnLeft>
+  <SplitScreen_BtnRight>다음 물건, 회전, 오른쪽</SplitScreen_BtnRight>
+  <SplitScreen_LStickClick>왼쪽 스틱 누르기</SplitScreen_LStickClick>
+  <SplitScreen_RStickClick>오른쪽 스틱 누르기</SplitScreen_RStickClick>
+  <SplitScreen_DUp>십자키 위</SplitScreen_DUp>
+  <SplitScreen_DDown>십자키 아래</SplitScreen_DDown>
+  <SplitScreen_DLeft>십자키 왼쪽</SplitScreen_DLeft>
+  <SplitScreen_DRight>십자키 오른쪽</SplitScreen_DRight>
+  <SplitScreen_Cross>× 버튼</SplitScreen_Cross>
+  <SplitScreen_Circle>○ 버튼</SplitScreen_Circle>
+  <SplitScreen_Square>□ 버튼</SplitScreen_Square>
+  <SplitScreen_Triangle>△ 버튼</SplitScreen_Triangle>
+  <SplitScreen_ButtonsIntro>바꿀 기능을 고른 뒤 컨트롤러에서 사용할 버튼을 누르세요. 두 버튼이 서로 바뀝니다.</SplitScreen_ButtonsIntro>
+  <SplitScreen_PressAButton>버튼을 누르세요...</SplitScreen_PressAButton>
+  <SplitScreen_StandardLayout>기본 배치</SplitScreen_StandardLayout>
+  <SplitScreen_ControllerButtons>컨트롤러 버튼</SplitScreen_ControllerButtons>
+  <SplitScreen_ControllerButtonsMore>컨트롤러 버튼...</SplitScreen_ControllerButtonsMore>
+  <SplitScreen_PutDown>내려놓기</SplitScreen_PutDown>
+  <SplitScreen_PickUp>집기</SplitScreen_PickUp>
+  <SplitScreen_Show>표시</SplitScreen_Show>
+  <SplitScreen_Hide>숨기기</SplitScreen_Hide>
+  <SplitScreen_Page>페이지</SplitScreen_Page>
+  <SplitScreen_Done>완료</SplitScreen_Done>
+  <SplitScreen_Choose>선택</SplitScreen_Choose>
+  <SplitScreen_Close>닫기</SplitScreen_Close>
+  <SplitScreen_More>더 보기</SplitScreen_More>
+  <SplitScreen_Arrange>순서 변경</SplitScreen_Arrange>
+  <SplitScreen_Type>입력</SplitScreen_Type>
+  <SplitScreen_Delete>지우기</SplitScreen_Delete>
+  <SplitScreen_Space>띄어쓰기</SplitScreen_Space>
+  <SplitScreen_Capitals>대문자</SplitScreen_Capitals>
+  <SplitScreen_Letters>다른 문자</SplitScreen_Letters>
+  <SplitScreen_ChoosePlace>장소 선택</SplitScreen_ChoosePlace>
+  <SplitScreen_Next>다음</SplitScreen_Next>
+  <SplitScreen_Cancel>취소</SplitScreen_Cancel>
+  <SplitScreen_Zoom>확대/축소</SplitScreen_Zoom>
+  <SplitScreen_Select>선택</SplitScreen_Select>
+  <SplitScreen_Actions>행동</SplitScreen_Actions>
+  <SplitScreen_Menu>메뉴</SplitScreen_Menu>
+  <SplitScreen_GoTo>이동</SplitScreen_GoTo>
+  <SplitScreen_Buttons>버튼</SplitScreen_Buttons>
+  <SplitScreen_Press>누르기</SplitScreen_Press>
+  <SplitScreen_RightClick>우클릭</SplitScreen_RightClick>
+  <SplitScreen_Highlight>강조 표시</SplitScreen_Highlight>
+  <SplitScreen_Change>변경</SplitScreen_Change>
+  <SplitScreen_Raise>우선순위 올리기</SplitScreen_Raise>
+  <SplitScreen_Lower>우선순위 내리기</SplitScreen_Lower>
+  <SplitScreen_OnOff>켜기, 끄기</SplitScreen_OnOff>
+  <SplitScreen_Set>지정</SplitScreen_Set>
+  <SplitScreen_Randomize>섞기</SplitScreen_Randomize>
+  <SplitScreen_LeaveBehind>두고 가기</SplitScreen_LeaveBehind>
+  <SplitScreen_TakeAlong>데려가기</SplitScreen_TakeAlong>
+  <SplitScreen_Person>인물</SplitScreen_Person>
+  <SplitScreen_Tabs>탭</SplitScreen_Tabs>
+  <SplitScreen_PreviousPage>이전 페이지</SplitScreen_PreviousPage>
+  <SplitScreen_FreeCursor>자유 커서</SplitScreen_FreeCursor>
+  <SplitScreen_NextPerson>다음 사람</SplitScreen_NextPerson>
+  <SplitScreen_StartGame>게임 시작</SplitScreen_StartGame>
+  <SplitScreen_PagesHere>내부 페이지</SplitScreen_PagesHere>
+  <SplitScreen_Pages>페이지</SplitScreen_Pages>
+  <SplitScreen_DoAttack>실행, 공격</SplitScreen_DoAttack>
+  <SplitScreen_LetGo>조종 해제</SplitScreen_LetGo>
+  <SplitScreen_Target>조준</SplitScreen_Target>
+  <SplitScreen_PlaceDrag>배치, 길게: 끌기</SplitScreen_PlaceDrag>
+  <SplitScreen_Turn>회전</SplitScreen_Turn>
+  <SplitScreen_Shape>모양</SplitScreen_Shape>
+  <SplitScreen_WholeVein>길게: 광맥 전체</SplitScreen_WholeVein>
+  <SplitScreen_PutAway>도구 해제</SplitScreen_PutAway>
+  <SplitScreen_BuildElse>다른 것 건설</SplitScreen_BuildElse>
+  <SplitScreen_SelectMore>추가 선택</SplitScreen_SelectMore>
+  <SplitScreen_QueueOrder>명령 예약</SplitScreen_QueueOrder>
+  <SplitScreen_Order>명령</SplitScreen_Order>
+  <SplitScreen_HoldQueue>길게: 예약</SplitScreen_HoldQueue>
+  <SplitScreen_Draft>소집</SplitScreen_Draft>
+  <SplitScreen_Undraft>해제</SplitScreen_Undraft>
+  <SplitScreen_HoldControl>{0}, 길게: 직접 조종</SplitScreen_HoldControl>
+  <SplitScreen_Details>상세</SplitScreen_Details>
+  <SplitScreen_Deselect>선택 해제</SplitScreen_Deselect>
+  <SplitScreen_Colonists>정착민</SplitScreen_Colonists>
+  <SplitScreen_Resume>계속</SplitScreen_Resume>
+  <SplitScreen_Pause>일시중지</SplitScreen_Pause>
+  <SplitScreen_ToButtons>버튼으로</SplitScreen_ToButtons>
+  <SplitScreen_ToTree>연구 트리로</SplitScreen_ToTree>
+  <SplitScreen_HoldAddQueue>길게: 대기열에 추가</SplitScreen_HoldAddQueue>
+  <SplitScreen_TakeControl>직접 조종</SplitScreen_TakeControl>
+  <SplitScreen_Speed>속도 {0}</SplitScreen_Speed>
+  <SplitScreen_Cameras>카메라</SplitScreen_Cameras>
+  <SplitScreen_Options>컨트롤러 설정</SplitScreen_Options>
+  <SplitScreen_SwapSides>좌우 바꾸기</SplitScreen_SwapSides>
+  <SplitScreen_ChangePlaces>자리 바꾸기</SplitScreen_ChangePlaces>
+  <SplitScreen_HideHelper>도우미 숨기기</SplitScreen_HideHelper>
+  <SplitScreen_ShowHelper>도우미 표시</SplitScreen_ShowHelper>
+  <SplitScreen_MouseWith1>마우스: 플레이어 1</SplitScreen_MouseWith1>
+  <SplitScreen_MouseOwn>마우스: 별도 플레이어</SplitScreen_MouseOwn>
+  <SplitScreen_LeaveGame>게임에서 나가기</SplitScreen_LeaveGame>
+  <SplitScreen_PutPadAway>컨트롤러 내려놓기</SplitScreen_PutPadAway>
+  <SplitScreen_ChangePlacesWith>자리를 바꿀 상대</SplitScreen_ChangePlacesWith>
+  <SplitScreen_Home>기지</SplitScreen_Home>
+  <SplitScreen_MarkPlace>이 위치 저장</SplitScreen_MarkPlace>
+  <SplitScreen_PlaceAt>위치 {0}, {1}</SplitScreen_PlaceAt>
+  <SplitScreen_EightEntries>휠 한 페이지에는 여덟 항목이 있습니다. 휠에서 {0} 버튼을 눌러도 순서를 바꿀 수 있습니다.</SplitScreen_EightEntries>
+  <SplitScreen_Up>위로</SplitScreen_Up>
+  <SplitScreen_Down>아래로</SplitScreen_Down>
+  <SplitScreen_StandardArrangement>기본 순서</SplitScreen_StandardArrangement>
+  <SplitScreen_Moving>(이동 중)</SplitScreen_Moving>
+  <SplitScreen_Hidden>(숨김)</SplitScreen_Hidden>
+  <SplitScreen_WaitingFor>일시중지: {0} 대기 중</SplitScreen_WaitingFor>
+  <SplitScreen_JoinedMouse>{0}: 마우스와 키보드로 참가</SplitScreen_JoinedMouse>
+  <SplitScreen_NoPadYet>{0}: 아직 컨트롤러가 없습니다. 연결하거나 남는 컨트롤러에서 Start를 누르세요</SplitScreen_NoPadYet>
+  <SplitScreen_NoPadYetAlone>아직 컨트롤러가 없습니다. 연결하거나 남는 컨트롤러에서 Start를 누르세요</SplitScreen_NoPadYetAlone>
+  <SplitScreen_PadLost>{0}: 컨트롤러 연결이 끊겼습니다. 아무 컨트롤러에서 Start를 눌러 계속하세요</SplitScreen_PadLost>
+  <SplitScreen_PadLostAlone>컨트롤러 연결이 끊겼습니다. 아무 컨트롤러에서 Start를 눌러 계속하세요</SplitScreen_PadLostAlone>
+  <SplitScreen_PressAnyToPlay>컨트롤러의 아무 버튼이나 누르면 그 컨트롤러로 플레이합니다.</SplitScreen_PressAnyToPlay>
+  <SplitScreen_PressStartToPlay>컨트롤러에서 Start를 누르면 그 컨트롤러로 플레이합니다.</SplitScreen_PressStartToPlay>
+  <SplitScreen_Back_>{0}: 다시 참가</SplitScreen_Back_>
+  <SplitScreen_BackAlone>컨트롤러가 다시 연결되었습니다</SplitScreen_BackAlone>
+  <SplitScreen_Joined>{0}: 참가</SplitScreen_Joined>
+  <SplitScreen_JoinedAlone>컨트롤러로 플레이 중</SplitScreen_JoinedAlone>
+  <SplitScreen_MouseFull>{0}: 컨트롤러가 네 개라서 마우스도 사용합니다</SplitScreen_MouseFull>
+  <SplitScreen_HasMouse>{0}: 마우스와 키보드 사용</SplitScreen_HasMouse>
+  <SplitScreen_Left>{0}: 나감</SplitScreen_Left>
+  <SplitScreen_CantUnpause>{0}: 창이 열려 있으면 재개할 수 없습니다</SplitScreen_CantUnpause>
+  <SplitScreen_CantUnpauseAlone>창이 열려 있으면 재개할 수 없습니다</SplitScreen_CantUnpauseAlone>
+  <SplitScreen_PausedBy>{0}: 일시중지</SplitScreen_PausedBy>
+  <SplitScreen_Paused>일시중지됨</SplitScreen_Paused>
+  <SplitScreen_UnpausedBy>{0}: 일시중지 해제</SplitScreen_UnpausedBy>
+  <SplitScreen_Unpaused>일시중지 해제됨</SplitScreen_Unpaused>
+  <SplitScreen_SpeedBy>{0}: 속도 {1}</SplitScreen_SpeedBy>
+  <SplitScreen_ChangedWith>{0}: {1}와(과) 자리를 바꿈</SplitScreen_ChangedWith>
+  <SplitScreen_Controls>{0}: 이미 {1} 조종 중</SplitScreen_Controls>
+  <SplitScreen_CamAutoBy>{0}: 카메라를 가까우면 합치기로 설정</SplitScreen_CamAutoBy>
+  <SplitScreen_CamSplitBy>{0}: 카메라를 항상 분할로 설정</SplitScreen_CamSplitBy>
+  <SplitScreen_CamTogetherBy>{0}: 카메라를 항상 합치기로 설정</SplitScreen_CamTogetherBy>
+  <SplitScreen_Intro>게임 중에 컨트롤러에서 Start를 누르면 그 컨트롤러로 플레이합니다. 컨트롤러가 늘 때마다 플레이어가 늘어납니다. 그만하려면 Start로 메뉴 휠을 여세요.</SplitScreen_Intro>
+  <SplitScreen_CamerasIntro>여러 명이 플레이할 때, 같은 곳을 보는 카메라:</SplitScreen_CamerasIntro>
+  <SplitScreen_CamAuto>가까우면 합치고, 멀면 분할</SplitScreen_CamAuto>
+  <SplitScreen_CamSplit>항상 분할</SplitScreen_CamSplit>
+  <SplitScreen_CamTogether>항상 합치기</SplitScreen_CamTogether>
+  <SplitScreen_FirstPad>처음 참가하는 컨트롤러:</SplitScreen_FirstPad>
+  <SplitScreen_IsPlayer1>플레이어 1이며 마우스와 키보드도 사용</SplitScreen_IsPlayer1>
+  <SplitScreen_IsPlayer2>플레이어 2이며 플레이어 1은 마우스와 키보드</SplitScreen_IsPlayer2>
+  <SplitScreen_CursorSpeed>커서 속도: {0}</SplitScreen_CursorSpeed>
+  <SplitScreen_ViewSpeed>시점 속도: {0}</SplitScreen_ViewSpeed>
+  <SplitScreen_ZoomSpeed>확대/축소 속도: {0}</SplitScreen_ZoomSpeed>
+  <SplitScreen_ShowHints>하단 탭 대신 컨트롤러 버튼 안내 표시</SplitScreen_ShowHints>
+  <SplitScreen_Settle>커서가 사람과 동물에 붙기</SplitScreen_Settle>
+  <SplitScreen_ThisMap>LB와 RB는 보고 있는 지도의 정착민만 전환</SplitScreen_ThisMap>
+  <SplitScreen_Background>다른 창이 활성화되어도 컨트롤러 작동</SplitScreen_Background>
+  <SplitScreen_ArrangeWheel>메뉴 휠 순서 변경...</SplitScreen_ArrangeWheel>
+  <SplitScreen_Players>플레이어:</SplitScreen_Players>
+  <SplitScreen_WithMouse>마우스와 키보드</SplitScreen_WithMouse>
+  <SplitScreen_PadGone>컨트롤러 연결 끊김</SplitScreen_PadGone>
+  <SplitScreen_WithPad>컨트롤러</SplitScreen_WithPad>
+  <SplitScreen_Remove>제거</SplitScreen_Remove>
+  <SplitScreen_SteamInput>"컨트롤러 / 화면 분할"이 컨트롤러를 사용할 수 없습니다. Steam Input이 키보드와 마우스로 바꾸고 있는 것 같습니다.\n\nRimWorld를 종료하세요. Steam에서 RimWorld를 우클릭하고 속성, 컨트롤러를 선택하세요. 그런 다음 하나를 선택하세요:\n\n- 덮어쓰기를 "Steam Input 사용 안 함"으로 설정. Windows의 PlayStation이나 Nintendo 컨트롤러에는 해당되지 않습니다.\n\n- 또는 Steam Input을 유지하고 "게임패드" 배치를 선택.</SplitScreen_SteamInput>
+  <SplitScreen_DontShowAgain>다시 보지 않기</SplitScreen_DontShowAgain>
+  <SplitScreen_HelpDolly>오른쪽 스틱으로 시점을 움직이거나, 왼쪽 스틱으로 커서를 화면 가장자리에 밀어 붙이세요.\n\n오른쪽 스틱을 누르면 선택한 대상으로 이동합니다.</SplitScreen_HelpDolly>
+  <SplitScreen_HelpZoom>{0} 버튼으로 확대, {1} 버튼으로 축소합니다.</SplitScreen_HelpZoom>
+  <SplitScreen_HelpWorld>오른쪽 스틱으로 행성을 돌립니다. {0} 버튼으로 확대, {1} 버튼으로 축소합니다.</SplitScreen_HelpWorld>
+  <SplitScreen_HelpPause>{0} 버튼으로 일시중지하거나 재개합니다.\n\n일시중지 중에도 명령할 수 있습니다.</SplitScreen_HelpPause>
+  <SplitScreen_HelpTime>시간을 빠르게 할 수 있습니다. {0} 버튼을 누르고 메뉴 휠에서 속도를 고르세요.</SplitScreen_HelpTime>
+  <SplitScreen_HelpDraft>전투에서 정착민을 직접 지휘하려면 선택한 뒤 {0} 버튼으로 소집하세요. 그다음 갈 곳이나 공격할 대상에서 {1} 버튼을 누르세요.\n\n오래 소집해 두지 마세요. 일하거나 먹거나 잘 수 없습니다.</SplitScreen_HelpDraft>
+  <SplitScreen_HelpQueue>여러 명령을 차례로 내리려면 왼쪽 스틱을 누른 채({0}) {1} 버튼을 누르세요.\n\n누른 채 {2} 버튼을 누르면 선택에 추가됩니다.</SplitScreen_HelpQueue>
+  <SplitScreen_HelpPad>컨트롤러에서는: "클릭"은 {0} 버튼, "우클릭"이나 "왼쪽 트리거"는 {1} 버튼을 누르세요.</SplitScreen_HelpPad>
+  <SplitScreen_HintsMore>하단 버튼 안내 표시줄...</SplitScreen_HintsMore>
+  <SplitScreen_HintsLayout>하단 표시줄 안내 위치:</SplitScreen_HintsLayout>
+  <SplitScreen_HintsPerPlayer>각 플레이어 화면 아래</SplitScreen_HintsPerPlayer>
+  <SplitScreen_HintsShared>공용 표시줄 하나</SplitScreen_HintsShared>
+  <SplitScreen_HintsRows>플레이어마다 전체 너비 한 줄</SplitScreen_HintsRows>
+  <SplitScreen_HintsSharedNote>이 두 가지는 두 플레이어가 좌우로 나란히 있어야 합니다.</SplitScreen_HintsSharedNote>
+  <SplitScreen_EnglishText>이 모드의 번역 끄기 (영어 사용)</SplitScreen_EnglishText>
+  <SplitScreen_ItemOptions>옵션</SplitScreen_ItemOptions>
+  <SplitScreen_ChangeMaterial>재료 바꾸기</SplitScreen_ChangeMaterial>
+  <SplitScreen_ScrollBuild>건설 메뉴가 높으면 화면을 덮지 않고 스크롤</SplitScreen_ScrollBuild>
+  <SplitScreen_HideUnfound>건설 메뉴에서 검색할 때 일치하지 않는 항목을 흐리게 하지 않고 숨기기</SplitScreen_HideUnfound>
+  <SplitScreen_RemoveMark>표시 삭제</SplitScreen_RemoveMark>
+  <SplitScreen_TabsButton>{0}, {1}(으)로 넘기는 탭...</SplitScreen_TabsButton>
+  <SplitScreen_TabsIntro>{0}, {1} 버튼은 열린 탭에서 다음으로 체크된 탭으로 넘어갑니다.</SplitScreen_TabsIntro>
+</LanguageData>

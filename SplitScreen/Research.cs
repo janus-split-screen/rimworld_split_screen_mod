@@ -9,6 +9,8 @@ using UnityEngine;
 using Verse;
 using Verse.Sound;
 
+using static SplitScreen.Lang;
+
 namespace SplitScreen;
 
 /// Research trees of other mods: a picture larger than the window, which the mouse drags, and zooms with its wheel. For a controller the
@@ -226,9 +228,9 @@ public static class Research {
 
     internal static void Hints(Player p, Window w, Action<string, Btn[]> add) {
         if (Of(p, w) is not { } t) return;
-        if (p.FreeIn != w) add(NodeAt(t, p) >= 0 ? "To the buttons" : "To the tree", new[] { Btn.Y });
-        if (t.Kind.ShiftAdds) add("Hold: add to the queue", new[] { Btn.LS });
-        add("Zoom", new[] { Btn.LT, Btn.RT });
+        if (p.FreeIn != w) add(T(NodeAt(t, p) >= 0 ? "ToButtons" : "ToTree"), new[] { Btn.Y });
+        if (t.Kind.ShiftAdds) add(T("HoldAddQueue"), new[] { Btn.LS });
+        add(T("Zoom"), new[] { Btn.LT, Btn.RT });
     }
 
     internal static Rect Shown(Rect r) => Nav.OnScreen(Split.Cur, r);

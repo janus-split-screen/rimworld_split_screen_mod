@@ -29,7 +29,7 @@ public static class Pads {
         if (pressed != 0) p.ActedAt = Time.unscaledTime;
         if (p != Whole.P && (pressed != 0 || s.Left.magnitude > 0.5f)) Whole.Last = p.Pad;
         if (p.Wheel != null) { OnWheel(p, s, pressed, released); Buttons(p, false, false); return; }
-        if (p.Typing != null) { if (!p.Typing.Drive(p, s, pressed)) { p.Typing = null; GUIUtility.keyboardControl = 0; } Buttons(p, false, false); return; }
+        if (p.Typing != null) { if (!p.Typing.Drive(p, s, pressed)) { p.Typing = null; GUIUtility.keyboardControl = 0; BuildMenu_Search.Done(p); } Buttons(p, false, false); return; }
         if (p == Whole.P) { Whole.Drive(p, s, pressed, dt); if (p.Wheel != null) Buttons(p, false, false); return; }
 
         var target = p.Nav.Target();
@@ -121,9 +121,10 @@ public static class Pads {
             return;
         }
         if ((pressed & Btn.Y) != 0 && w.Owner != null) { w.Arrange(true); return; }
+        if ((pressed & Btn.Y) != 0 && w.Current?.Remove != null) { w.Remove(() => Wheels.GoTo(p)); return; }
         if ((pressed & Btn.LB) != 0) w.Turn(-1);
         if ((pressed & Btn.RB) != 0) w.Turn(1);
-        bool flick = (released & w.Opener) != 0 && Time.unscaledTime - w.OpenedAt > 0.25f && w.Current != null;
+        bool flick = !w.Stays && (released & w.Opener) != 0 && Time.unscaledTime - w.OpenedAt > 0.25f && w.Current != null;
         if ((pressed & Btn.A) != 0 || flick) {
             if (w.Current is not { Disabled: false } it) { SoundDefOf.ClickReject.PlayOneShotOnCamera(); return; }
             p.Wheel = null;
@@ -167,7 +168,7 @@ public static class Pads {
             else if (Find.Targeter.IsTargeting) Find.Targeter.StopTargeting();
             else if (sel.NumSelected > 0) sel.ClearSelection();
         }
-        if ((pressed & Btn.Y) != 0 && tool != null && Building(p)) { Find.DesignatorManager.Deselect(); SoundDefOf.CancelMode.PlayOneShotOnCamera(); Buttons(p, false, false); return; } // back to what else can be built
+        if ((pressed & Btn.Y) != 0 && tool != null && p != Whole.P) { Open(p, BuildMenu_Options.For(p, tool), Btn.Y); Buttons(p, false, false); return; }
         if ((pressed & Btn.Y) != 0) { Open(p, Wheels.Actions(p), Btn.Y); Buttons(p, false, false); return; }
         bool turns = Turns(tool), shapes = Shapes(tool);
         if (!turns && !shapes) {
@@ -258,6 +259,8 @@ public static class Pads {
         if (scroll != Vector2.zero && w is IInspectPane && nav.TabMiddle() is { } middle) p.Pointer.Pos = middle;
         // Sideways is for the wide list, wherever the highlight is.
         if (Mathf.Abs(scroll.x) > Mathf.Abs(scroll.y) && nav.Wide is { } wide && !wide.Contains(p.Pointer.Pos)) p.Pointer.Pos = wide.center;
+        // Up and down scrolls the window's list also when the highlight is beside it, such as on the buttons below a trade.
+        if (Mathf.Abs(scroll.y) > Mathf.Abs(scroll.x) && w is not IInspectPane && !nav.CanScroll(p.Pointer.Pos) && nav.ListMiddle() is { } list) p.Pointer.Pos = list;
         // With nothing to scroll in it, the stick is for the map behind.
         if (scroll != Vector2.zero && p != Whole.P && p.Driver != null && !w.absorbInputAroundWindow && !Foreign.Is(w) && !nav.CanScroll(null)) {
             var by = scroll * (Settings.Cur.panSpeed * 2f * p.Driver.rootSize * dt);

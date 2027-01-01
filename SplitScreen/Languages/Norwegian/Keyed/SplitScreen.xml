@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SplitScreen_ModName>Kontrollere / Delt skjerm</SplitScreen_ModName>
+  <SplitScreen_Player>Spiller {0}</SplitScreen_Player>
+  <SplitScreen_BtnA>Velg, plasser, bekreft</SplitScreen_BtnA>
+  <SplitScreen_Back>Tilbake</SplitScreen_Back>
+  <SplitScreen_BtnX>Ordre, høyre museknapp</SplitScreen_BtnX>
+  <SplitScreen_BtnY>Handlingshjul</SplitScreen_BtnY>
+  <SplitScreen_BtnLB>Forrige kolonist eller fane, roter</SplitScreen_BtnLB>
+  <SplitScreen_BtnRB>Neste kolonist eller fane, roter</SplitScreen_BtnRB>
+  <SplitScreen_BtnSelect>«Gå til»-hjul</SplitScreen_BtnSelect>
+  <SplitScreen_BtnStart>Menyhjul, bli med</SplitScreen_BtnStart>
+  <SplitScreen_BtnLS>Hold: sett ordrer i kø, velg flere</SplitScreen_BtnLS>
+  <SplitScreen_BtnRS>Sentrer på utvalget, fri markør i vinduer</SplitScreen_BtnRS>
+  <SplitScreen_BtnUp>Verv, hold: ta kontrollen, opp</SplitScreen_BtnUp>
+  <SplitScreen_BtnDown>Pause, ned</SplitScreen_BtnDown>
+  <SplitScreen_BtnLeft>Forrige ting, roter, venstre</SplitScreen_BtnLeft>
+  <SplitScreen_BtnRight>Neste ting, roter, høyre</SplitScreen_BtnRight>
+  <SplitScreen_LStickClick>Klikk venstre spak</SplitScreen_LStickClick>
+  <SplitScreen_RStickClick>Klikk høyre spak</SplitScreen_RStickClick>
+  <SplitScreen_DUp>Styrekryss opp</SplitScreen_DUp>
+  <SplitScreen_DDown>Styrekryss ned</SplitScreen_DDown>
+  <SplitScreen_DLeft>Styrekryss venstre</SplitScreen_DLeft>
+  <SplitScreen_DRight>Styrekryss høyre</SplitScreen_DRight>
+  <SplitScreen_Cross>Kryss</SplitScreen_Cross>
+  <SplitScreen_Circle>Sirkel</SplitScreen_Circle>
+  <SplitScreen_Square>Firkant</SplitScreen_Square>
+  <SplitScreen_Triangle>Trekant</SplitScreen_Triangle>
+  <SplitScreen_ButtonsIntro>Velg hva du vil endre, og trykk så knappen for det på kontrolleren. De to bytter plass.</SplitScreen_ButtonsIntro>
+  <SplitScreen_PressAButton>Trykk en knapp...</SplitScreen_PressAButton>
+  <SplitScreen_StandardLayout>Standardoppsett</SplitScreen_StandardLayout>
+  <SplitScreen_ControllerButtons>Kontrollerknapper</SplitScreen_ControllerButtons>
+  <SplitScreen_ControllerButtonsMore>Kontrollerknapper...</SplitScreen_ControllerButtonsMore>
+  <SplitScreen_PutDown>Sett ned</SplitScreen_PutDown>
+  <SplitScreen_PickUp>Plukk opp</SplitScreen_PickUp>
+  <SplitScreen_Show>Vis</SplitScreen_Show>
+  <SplitScreen_Hide>Skjul</SplitScreen_Hide>
+  <SplitScreen_Page>Side</SplitScreen_Page>
+  <SplitScreen_Done>Ferdig</SplitScreen_Done>
+  <SplitScreen_Choose>Velg</SplitScreen_Choose>
+  <SplitScreen_Close>Lukk</SplitScreen_Close>
+  <SplitScreen_More>Mer</SplitScreen_More>
+  <SplitScreen_Arrange>Ordne</SplitScreen_Arrange>
+  <SplitScreen_Type>Skriv</SplitScreen_Type>
+  <SplitScreen_Delete>Slett</SplitScreen_Delete>
+  <SplitScreen_Space>Mellomrom</SplitScreen_Space>
+  <SplitScreen_Capitals>Store bokstaver</SplitScreen_Capitals>
+  <SplitScreen_Letters>Andre bokstaver</SplitScreen_Letters>
+  <SplitScreen_ChoosePlace>Velg sted</SplitScreen_ChoosePlace>
+  <SplitScreen_Next>Neste</SplitScreen_Next>
+  <SplitScreen_Cancel>Avbryt</SplitScreen_Cancel>
+  <SplitScreen_Zoom>Zoom</SplitScreen_Zoom>
+  <SplitScreen_Select>Velg</SplitScreen_Select>
+  <SplitScreen_Actions>Handlinger</SplitScreen_Actions>
+  <SplitScreen_Menu>Meny</SplitScreen_Menu>
+  <SplitScreen_GoTo>Gå til</SplitScreen_GoTo>
+  <SplitScreen_Buttons>Knapper</SplitScreen_Buttons>
+  <SplitScreen_Press>Trykk</SplitScreen_Press>
+  <SplitScreen_RightClick>Høyreklikk</SplitScreen_RightClick>
+  <SplitScreen_Highlight>Markering</SplitScreen_Highlight>
+  <SplitScreen_Change>Endre</SplitScreen_Change>
+  <SplitScreen_Raise>Øk prioritet</SplitScreen_Raise>
+  <SplitScreen_Lower>Senk prioritet</SplitScreen_Lower>
+  <SplitScreen_OnOff>Av, på</SplitScreen_OnOff>
+  <SplitScreen_Set>Angi</SplitScreen_Set>
+  <SplitScreen_Randomize>Tilfeldig</SplitScreen_Randomize>
+  <SplitScreen_LeaveBehind>Etterlat</SplitScreen_LeaveBehind>
+  <SplitScreen_TakeAlong>Ta med</SplitScreen_TakeAlong>
+  <SplitScreen_Person>Person</SplitScreen_Person>
+  <SplitScreen_Tabs>Faner</SplitScreen_Tabs>
+  <SplitScreen_PreviousPage>Forrige side</SplitScreen_PreviousPage>
+  <SplitScreen_FreeCursor>Fri markør</SplitScreen_FreeCursor>
+  <SplitScreen_NextPerson>Neste person</SplitScreen_NextPerson>
+  <SplitScreen_StartGame>Start spillet</SplitScreen_StartGame>
+  <SplitScreen_PagesHere>Sider her</SplitScreen_PagesHere>
+  <SplitScreen_Pages>Sider</SplitScreen_Pages>
+  <SplitScreen_DoAttack>Utfør, angrip</SplitScreen_DoAttack>
+  <SplitScreen_LetGo>Slipp</SplitScreen_LetGo>
+  <SplitScreen_Target>Sikt</SplitScreen_Target>
+  <SplitScreen_PlaceDrag>Plasser, hold: dra</SplitScreen_PlaceDrag>
+  <SplitScreen_Turn>Roter</SplitScreen_Turn>
+  <SplitScreen_Shape>Form</SplitScreen_Shape>
+  <SplitScreen_WholeVein>Hold: hele malmåren</SplitScreen_WholeVein>
+  <SplitScreen_PutAway>Legg bort</SplitScreen_PutAway>
+  <SplitScreen_BuildElse>Bygg annet</SplitScreen_BuildElse>
+  <SplitScreen_SelectMore>Velg flere</SplitScreen_SelectMore>
+  <SplitScreen_QueueOrder>Sett i kø</SplitScreen_QueueOrder>
+  <SplitScreen_Order>Ordre</SplitScreen_Order>
+  <SplitScreen_HoldQueue>Hold: sett i kø</SplitScreen_HoldQueue>
+  <SplitScreen_Draft>Verv</SplitScreen_Draft>
+  <SplitScreen_Undraft>Dimitter</SplitScreen_Undraft>
+  <SplitScreen_HoldControl>{0}, hold: styr</SplitScreen_HoldControl>
+  <SplitScreen_Details>Detaljer</SplitScreen_Details>
+  <SplitScreen_Deselect>Fjern valg</SplitScreen_Deselect>
+  <SplitScreen_Colonists>Kolonister</SplitScreen_Colonists>
+  <SplitScreen_Resume>Fortsett</SplitScreen_Resume>
+  <SplitScreen_Pause>Pause</SplitScreen_Pause>
+  <SplitScreen_ToButtons>Til knappene</SplitScreen_ToButtons>
+  <SplitScreen_ToTree>Til treet</SplitScreen_ToTree>
+  <SplitScreen_HoldAddQueue>Hold: legg til i køen</SplitScreen_HoldAddQueue>
+  <SplitScreen_TakeControl>Ta kontrollen</SplitScreen_TakeControl>
+  <SplitScreen_Speed>Hastighet {0}</SplitScreen_Speed>
+  <SplitScreen_Cameras>Kameraer</SplitScreen_Cameras>
+  <SplitScreen_Options>Kontrollerinnstillinger</SplitScreen_Options>
+  <SplitScreen_SwapSides>Bytt side</SplitScreen_SwapSides>
+  <SplitScreen_ChangePlaces>Bytt plass</SplitScreen_ChangePlaces>
+  <SplitScreen_HideHelper>Skjul læringshjelpen</SplitScreen_HideHelper>
+  <SplitScreen_ShowHelper>Vis læringshjelpen</SplitScreen_ShowHelper>
+  <SplitScreen_MouseWith1>Mus: hos spiller 1</SplitScreen_MouseWith1>
+  <SplitScreen_MouseOwn>Mus: egen spiller</SplitScreen_MouseOwn>
+  <SplitScreen_LeaveGame>Forlat spillet</SplitScreen_LeaveGame>
+  <SplitScreen_PutPadAway>Legg bort kontrolleren</SplitScreen_PutPadAway>
+  <SplitScreen_ChangePlacesWith>Bytt plass med</SplitScreen_ChangePlacesWith>
+  <SplitScreen_Home>Hjem</SplitScreen_Home>
+  <SplitScreen_MarkPlace>Merk dette stedet</SplitScreen_MarkPlace>
+  <SplitScreen_PlaceAt>Sted {0}, {1}</SplitScreen_PlaceAt>
+  <SplitScreen_EightEntries>Hver side av hjulet har åtte oppføringer. Trykk {0} i selve hjulet for å gjøre det samme.</SplitScreen_EightEntries>
+  <SplitScreen_Up>Opp</SplitScreen_Up>
+  <SplitScreen_Down>Ned</SplitScreen_Down>
+  <SplitScreen_StandardArrangement>Standardrekkefølge</SplitScreen_StandardArrangement>
+  <SplitScreen_Moving>(flyttes)</SplitScreen_Moving>
+  <SplitScreen_Hidden>(skjult)</SplitScreen_Hidden>
+  <SplitScreen_WaitingFor>Pause: venter på {0}</SplitScreen_WaitingFor>
+  <SplitScreen_JoinedMouse>{0} deltar med mus og tastatur</SplitScreen_JoinedMouse>
+  <SplitScreen_NoPadYet>{0} har ingen kontroller ennå. Koble til en, eller trykk Start på en ledig</SplitScreen_NoPadYet>
+  <SplitScreen_NoPadYetAlone>Ingen kontroller ennå. Koble til en, eller trykk Start på en ledig</SplitScreen_NoPadYetAlone>
+  <SplitScreen_PadLost>{0} har mistet kontrolleren. Trykk Start på en for å fortsette</SplitScreen_PadLost>
+  <SplitScreen_PadLostAlone>Kontrolleren er borte. Trykk Start på en for å fortsette</SplitScreen_PadLostAlone>
+  <SplitScreen_PressAnyToPlay>Trykk en hvilken som helst knapp på en kontroller for å spille med den.</SplitScreen_PressAnyToPlay>
+  <SplitScreen_PressStartToPlay>Trykk Start på en kontroller for å spille med den.</SplitScreen_PressStartToPlay>
+  <SplitScreen_Back_>{0} er tilbake</SplitScreen_Back_>
+  <SplitScreen_BackAlone>Kontrolleren er tilbake</SplitScreen_BackAlone>
+  <SplitScreen_Joined>{0} ble med</SplitScreen_Joined>
+  <SplitScreen_JoinedAlone>Du spiller med kontrolleren</SplitScreen_JoinedAlone>
+  <SplitScreen_MouseFull>{0} har også musen, fordi det er fire kontrollere</SplitScreen_MouseFull>
+  <SplitScreen_HasMouse>{0} har mus og tastatur</SplitScreen_HasMouse>
+  <SplitScreen_Left>{0} forlot spillet</SplitScreen_Left>
+  <SplitScreen_CantUnpause>{0} kan ikke fortsette mens et vindu er åpent</SplitScreen_CantUnpause>
+  <SplitScreen_CantUnpauseAlone>Kan ikke fortsette mens et vindu er åpent</SplitScreen_CantUnpauseAlone>
+  <SplitScreen_PausedBy>{0} satte på pause</SplitScreen_PausedBy>
+  <SplitScreen_Paused>Pauset</SplitScreen_Paused>
+  <SplitScreen_UnpausedBy>{0} fortsatte spillet</SplitScreen_UnpausedBy>
+  <SplitScreen_Unpaused>Spillet fortsetter</SplitScreen_Unpaused>
+  <SplitScreen_SpeedBy>{0} satte hastigheten til {1}</SplitScreen_SpeedBy>
+  <SplitScreen_ChangedWith>{0} byttet plass med {1}</SplitScreen_ChangedWith>
+  <SplitScreen_Controls>{0} styrer allerede {1}</SplitScreen_Controls>
+  <SplitScreen_CamAutoBy>{0}, kameraer: slå sammen når de er nære</SplitScreen_CamAutoBy>
+  <SplitScreen_CamSplitBy>{0}, kameraer: alltid delt</SplitScreen_CamSplitBy>
+  <SplitScreen_CamTogetherBy>{0}, kameraer: alltid samlet</SplitScreen_CamTogetherBy>
+  <SplitScreen_Intro>Trykk Start på en kontroller under et spill for å spille med den. Hver ekstra kontroller er en ekstra spiller. Slutt ved å åpne menyhjulet med Start.</SplitScreen_Intro>
+  <SplitScreen_CamerasIntro>Med flere spillere, kameraene til dem som ser på samme sted:</SplitScreen_CamerasIntro>
+  <SplitScreen_CamAuto>Slå sammen når de er nære, del når de er langt unna</SplitScreen_CamAuto>
+  <SplitScreen_CamSplit>Alltid delt</SplitScreen_CamSplit>
+  <SplitScreen_CamTogether>Alltid samlet</SplitScreen_CamTogether>
+  <SplitScreen_FirstPad>Den første kontrolleren som blir med:</SplitScreen_FirstPad>
+  <SplitScreen_IsPlayer1>er spiller 1, også med mus og tastatur</SplitScreen_IsPlayer1>
+  <SplitScreen_IsPlayer2>er spiller 2, spiller 1 har mus og tastatur</SplitScreen_IsPlayer2>
+  <SplitScreen_CursorSpeed>Markørhastighet: {0}</SplitScreen_CursorSpeed>
+  <SplitScreen_ViewSpeed>Visningshastighet: {0}</SplitScreen_ViewSpeed>
+  <SplitScreen_ZoomSpeed>Zoomhastighet: {0}</SplitScreen_ZoomSpeed>
+  <SplitScreen_ShowHints>Vis hva kontrollerknappene gjør, i stedet for fanene nederst</SplitScreen_ShowHints>
+  <SplitScreen_Settle>Markøren fester seg på folk og dyr</SplitScreen_Settle>
+  <SplitScreen_ThisMap>LB og RB går bare gjennom kolonistene på kartet du ser på</SplitScreen_ThisMap>
+  <SplitScreen_Background>Kontrollere virker også når et annet vindu har fokus</SplitScreen_Background>
+  <SplitScreen_ArrangeWheel>Ordne menyhjulet...</SplitScreen_ArrangeWheel>
+  <SplitScreen_Players>Spillere:</SplitScreen_Players>
+  <SplitScreen_WithMouse>mus og tastatur</SplitScreen_WithMouse>
+  <SplitScreen_PadGone>kontrolleren er borte</SplitScreen_PadGone>
+  <SplitScreen_WithPad>kontroller</SplitScreen_WithPad>
+  <SplitScreen_Remove>Fjern</SplitScreen_Remove>
+  <SplitScreen_SteamInput>Kontrollere / Delt skjerm kan ikke bruke kontrolleren din. Steam Input gjør den sannsynligvis om til tastatur og mus.\n\nLukk RimWorld. Høyreklikk RimWorld i Steam, velg Egenskaper og så Kontroller. Deretter enten:\n\n- Sett overstyringen til «Slå av Steam Input». Ikke for PlayStation- eller Nintendo-kontrollere på Windows.\n\n- Eller behold Steam Input, og velg oppsettet «Gamepad».</SplitScreen_SteamInput>
+  <SplitScreen_DontShowAgain>Ikke vis igjen</SplitScreen_DontShowAgain>
+  <SplitScreen_HelpDolly>Flytt visningen med høyre spak, eller skyv markøren mot kanten med venstre.\n\nKlikk inn høyre spak for å gå til det valgte.</SplitScreen_HelpDolly>
+  <SplitScreen_HelpZoom>Zoom inn med {0} og ut med {1}.</SplitScreen_HelpZoom>
+  <SplitScreen_HelpWorld>Roter planeten med høyre spak. Zoom inn med {0} og ut med {1}.</SplitScreen_HelpWorld>
+  <SplitScreen_HelpPause>Trykk {0} for å pause eller fortsette.\n\nDu kan gi ordrer mens spillet er pauset.</SplitScreen_HelpPause>
+  <SplitScreen_HelpTime>Du kan få tiden til å gå raskere: trykk {0} og velg en hastighet i menyhjulet.</SplitScreen_HelpTime>
+  <SplitScreen_HelpDraft>For å styre kolonister direkte i kamp, velg dem og trykk {0} for å verve dem. Trykk så {1} dit de skal gå, eller på dem de skal angripe.\n\nIkke la dem være vervet lenge: de kan ikke jobbe, spise eller sove.</SplitScreen_HelpDraft>
+  <SplitScreen_HelpQueue>For å gi flere ordrer som utføres etter hverandre, hold venstre spak inne ({0}) mens du trykker {1}.\n\nHoldes den inne mens du trykker {2}, legges det til utvalget.</SplitScreen_HelpQueue>
+  <SplitScreen_HelpPad>På kontroller: der det står «klikk», trykk {0}. Der det står «høyreklikk» eller «venstre avtrekker», trykk {1}.</SplitScreen_HelpPad>
+  <SplitScreen_HintsMore>Knappeguide nederst...</SplitScreen_HintsMore>
+  <SplitScreen_HintsLayout>Hvor hjelpen i bunnlinjen vises:</SplitScreen_HintsLayout>
+  <SplitScreen_HintsPerPlayer>Under hver spiller</SplitScreen_HintsPerPlayer>
+  <SplitScreen_HintsShared>Ett felles panel</SplitScreen_HintsShared>
+  <SplitScreen_HintsRows>En linje i full bredde for hver spiller</SplitScreen_HintsRows>
+  <SplitScreen_HintsSharedNote>Disse to krever to spillere side om side.</SplitScreen_HintsSharedNote>
+  <SplitScreen_EnglishText>Slå av oversettelsene i denne moden (bruk engelsk)</SplitScreen_EnglishText>
+  <SplitScreen_ItemOptions>Valg</SplitScreen_ItemOptions>
+  <SplitScreen_ChangeMaterial>Bytt materiale</SplitScreen_ChangeMaterial>
+  <SplitScreen_ScrollBuild>Rull i byggemenyen når den er høy, i stedet for at den dekker skjermen</SplitScreen_ScrollBuild>
+  <SplitScreen_HideUnfound>Skjul det som ikke passer i stedet for å gråtone det når du søker i byggemenyen</SplitScreen_HideUnfound>
+  <SplitScreen_RemoveMark>Fjern merket</SplitScreen_RemoveMark>
+  <SplitScreen_TabsButton>Faner som {0} og {1} går gjennom...</SplitScreen_TabsButton>
+  <SplitScreen_TabsIntro>{0} og {1} går fra den åpne fanen til den neste som er avkrysset.</SplitScreen_TabsIntro>
+</LanguageData>

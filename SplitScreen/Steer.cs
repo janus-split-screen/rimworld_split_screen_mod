@@ -4,6 +4,8 @@ using Verse;
 using Verse.AI;
 using Verse.Sound;
 
+using static SplitScreen.Lang;
+
 namespace SplitScreen;
 
 /// Direct control of one colonist: the left stick walks them, the right stick points around them, and the view stays with them. It is made of
@@ -16,7 +18,7 @@ public static class Steer {
 
     public static void Start(Player p, Pawn q) {
         if (!Can(q)) { SoundDefOf.ClickReject.PlayOneShotOnCamera(); return; }
-        if (Split.Players.Find(o => o != p && o.Steered == q) is { } other) { Shared.Toast(other, "already controls " + q.LabelShortCap); SoundDefOf.ClickReject.PlayOneShotOnCamera(); return; }
+        if (Split.Players.Find(o => o != p && o.Steered == q) is { } other) { Shared.Toast(other, T("Controls", other.Name, q.LabelShortCap)); SoundDefOf.ClickReject.PlayOneShotOnCamera(); return; }
         if (p.Steered != null && p.Steered != q) Stop(p, false);
         p.Steered = q; p.SteerDrafted = !q.Drafted; p.SteerWalks = false; p.SteerAhead = q.Rotation.FacingCell.ToVector3();
         if (!q.Drafted) q.drafter.Drafted = true;

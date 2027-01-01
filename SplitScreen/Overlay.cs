@@ -1,6 +1,8 @@
 using UnityEngine;
 using Verse;
 
+using static SplitScreen.Lang;
+
 namespace SplitScreen;
 
 /// What the mod draws over the game: cursors, the highlight, wheels, dividers and notices.
@@ -45,12 +47,12 @@ public static class Overlay {
             }
         }
         if (p.Wheel != null) DrawWheel(p, p.Wheel);
-        p.Typing?.Draw(p);
         Hints.Draw(p);
         // The divider: a line on every side that borders on another player.
         GUI.color = new Color(0.05f, 0.05f, 0.05f, Merge.Divider);
-        if (p.Region.x > 0) GUI.DrawTexture(new Rect(0, 0, 1, UI.screenHeight), BaseContent.WhiteTex);
-        if (p.Region.xMax < Split.FullW) GUI.DrawTexture(new Rect(UI.screenWidth - 1, 0, 1, UI.screenHeight), BaseContent.WhiteTex);
+        float tall = UI.screenHeight - (p != Whole.P && Hints.Spanning ? 35 : 0); // a bar over both is not cut in two
+        if (p.Region.x > 0) GUI.DrawTexture(new Rect(0, 0, 1, tall), BaseContent.WhiteTex);
+        if (p.Region.xMax < Split.FullW) GUI.DrawTexture(new Rect(UI.screenWidth - 1, 0, 1, tall), BaseContent.WhiteTex);
         if (p.Region.y > 0) GUI.DrawTexture(new Rect(0, 0, UI.screenWidth, 1), BaseContent.WhiteTex);
         if (p.Region.yMax < Split.FullH) GUI.DrawTexture(new Rect(0, UI.screenHeight - 1, UI.screenWidth, 1), BaseContent.WhiteTex);
         if (Shared.ToastText != null && Time.unscaledTime < Shared.ToastUntil) {
@@ -60,12 +62,13 @@ public static class Overlay {
             GUI.color = Shared.ToastColor with { a = a }; Text.Anchor = TextAnchor.MiddleCenter; Widgets.Label(r, Shared.ToastText);
         }
         else if (p != Whole.P && Asks.WaitingFor(p) is { } busy) {
-            string text = "Paused: waiting for " + busy.Name; float w = Text.CalcSize(text).x + 24;
+            string text = T("WaitingFor", busy.Name); float w = Text.CalcSize(text).x + 24;
             var r = new Rect((UI.screenWidth - w) / 2, UI.screenHeight * 0.17f, w, 28);
             GUI.color = new Color(0.08f, 0.09f, 0.1f, 0.85f); GUI.DrawTexture(r, BaseContent.WhiteTex);
             GUI.color = busy.Color; Text.Anchor = TextAnchor.MiddleCenter; Widgets.Label(r, text);
         }
         GUI.color = Color.white; Text.Anchor = TextAnchor.UpperLeft;
+        p.Typing?.Draw(p); // over the notices, which would hide keys of it
     }
 
     /// On a joined picture a cursor can be where somebody else has a window open: then it is under it.
@@ -143,7 +146,7 @@ public static class Overlay {
         GUI.DrawTexture(new Rect(c.x - radius * 0.34f, c.y - radius * 0.34f, radius * 0.68f, radius * 0.68f), Ring2);
         GUI.color = Color.white;
         var middle = w.Current;
-        Widgets.Label(new Rect(c.x - m / 2, c.y - m / 2, m, m * 0.72f), middle == null ? w.Arranging ? "Arrange" : w.Title : middle.Label + (w.Carrying ? "\n(moving)" : middle.Hidden ? "\n(hidden)" : middle.Note.NullOrEmpty() ? "" : "\n" + middle.Note.Truncate(m)));
+        Widgets.Label(new Rect(c.x - m / 2, c.y - m / 2, m, m * 0.72f), middle == null ? w.Arranging ? T("Arrange") : w.Title : middle.Label + (w.Carrying ? "\n" + T("Moving") : middle.Hidden ? "\n" + T("Hidden") : middle.Note.NullOrEmpty() ? "" : "\n" + middle.Note.Truncate(m)));
         if (w.Pages > 1) { Text.Font = GameFont.Tiny; GUI.color = new Color(1, 1, 1, 0.7f); Widgets.Label(new Rect(c.x - m / 2, c.y + m * 0.22f, m, 20), "LB  " + (w.Page + 1) + " / " + w.Pages + "  RB"); }
         Text.Font = GameFont.Small;
     }

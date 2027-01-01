@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SplitScreen_ModName>Геймпады / Разделённый экран</SplitScreen_ModName>
+  <SplitScreen_Player>Игрок {0}</SplitScreen_Player>
+  <SplitScreen_BtnA>Выбрать, разместить, подтвердить</SplitScreen_BtnA>
+  <SplitScreen_Back>Назад</SplitScreen_Back>
+  <SplitScreen_BtnX>Приказ, правая кнопка мыши</SplitScreen_BtnX>
+  <SplitScreen_BtnY>Колесо действий</SplitScreen_BtnY>
+  <SplitScreen_BtnLB>Пред. поселенец или вкладка, поворот</SplitScreen_BtnLB>
+  <SplitScreen_BtnRB>След. поселенец или вкладка, поворот</SplitScreen_BtnRB>
+  <SplitScreen_BtnSelect>Колесо «Перейти»</SplitScreen_BtnSelect>
+  <SplitScreen_BtnStart>Колесо меню, подключиться</SplitScreen_BtnStart>
+  <SplitScreen_BtnLS>Удерживать: приказы в очередь, выбрать ещё</SplitScreen_BtnLS>
+  <SplitScreen_BtnRS>Камера на выбранное, свободный курсор в окнах</SplitScreen_BtnRS>
+  <SplitScreen_BtnUp>К бою, удерживать: взять управление, вверх</SplitScreen_BtnUp>
+  <SplitScreen_BtnDown>Пауза, вниз</SplitScreen_BtnDown>
+  <SplitScreen_BtnLeft>Пред. предмет, поворот, влево</SplitScreen_BtnLeft>
+  <SplitScreen_BtnRight>След. предмет, поворот, вправо</SplitScreen_BtnRight>
+  <SplitScreen_LStickClick>Нажатие левого стика</SplitScreen_LStickClick>
+  <SplitScreen_RStickClick>Нажатие правого стика</SplitScreen_RStickClick>
+  <SplitScreen_DUp>Крестовина вверх</SplitScreen_DUp>
+  <SplitScreen_DDown>Крестовина вниз</SplitScreen_DDown>
+  <SplitScreen_DLeft>Крестовина влево</SplitScreen_DLeft>
+  <SplitScreen_DRight>Крестовина вправо</SplitScreen_DRight>
+  <SplitScreen_Cross>Крест</SplitScreen_Cross>
+  <SplitScreen_Circle>Круг</SplitScreen_Circle>
+  <SplitScreen_Square>Квадрат</SplitScreen_Square>
+  <SplitScreen_Triangle>Треугольник</SplitScreen_Triangle>
+  <SplitScreen_ButtonsIntro>Выберите, что изменить, и нажмите на геймпаде нужную для этого кнопку. Они поменяются местами.</SplitScreen_ButtonsIntro>
+  <SplitScreen_PressAButton>Нажмите кнопку...</SplitScreen_PressAButton>
+  <SplitScreen_StandardLayout>Стандартная раскладка</SplitScreen_StandardLayout>
+  <SplitScreen_ControllerButtons>Кнопки геймпада</SplitScreen_ControllerButtons>
+  <SplitScreen_ControllerButtonsMore>Кнопки геймпада...</SplitScreen_ControllerButtonsMore>
+  <SplitScreen_PutDown>Положить</SplitScreen_PutDown>
+  <SplitScreen_PickUp>Взять</SplitScreen_PickUp>
+  <SplitScreen_Show>Показать</SplitScreen_Show>
+  <SplitScreen_Hide>Скрыть</SplitScreen_Hide>
+  <SplitScreen_Page>Страница</SplitScreen_Page>
+  <SplitScreen_Done>Готово</SplitScreen_Done>
+  <SplitScreen_Choose>Выбрать</SplitScreen_Choose>
+  <SplitScreen_Close>Закрыть</SplitScreen_Close>
+  <SplitScreen_More>Ещё</SplitScreen_More>
+  <SplitScreen_Arrange>Расставить</SplitScreen_Arrange>
+  <SplitScreen_Type>Ввести</SplitScreen_Type>
+  <SplitScreen_Delete>Стереть</SplitScreen_Delete>
+  <SplitScreen_Space>Пробел</SplitScreen_Space>
+  <SplitScreen_Capitals>Заглавные</SplitScreen_Capitals>
+  <SplitScreen_Letters>Другие буквы</SplitScreen_Letters>
+  <SplitScreen_ChoosePlace>Выбрать место</SplitScreen_ChoosePlace>
+  <SplitScreen_Next>Далее</SplitScreen_Next>
+  <SplitScreen_Cancel>Отмена</SplitScreen_Cancel>
+  <SplitScreen_Zoom>Масштаб</SplitScreen_Zoom>
+  <SplitScreen_Select>Выбрать</SplitScreen_Select>
+  <SplitScreen_Actions>Действия</SplitScreen_Actions>
+  <SplitScreen_Menu>Меню</SplitScreen_Menu>
+  <SplitScreen_GoTo>Перейти</SplitScreen_GoTo>
+  <SplitScreen_Buttons>Кнопки</SplitScreen_Buttons>
+  <SplitScreen_Press>Нажать</SplitScreen_Press>
+  <SplitScreen_RightClick>Правый клик</SplitScreen_RightClick>
+  <SplitScreen_Highlight>Подсветка</SplitScreen_Highlight>
+  <SplitScreen_Change>Изменить</SplitScreen_Change>
+  <SplitScreen_Raise>Повысить приоритет</SplitScreen_Raise>
+  <SplitScreen_Lower>Понизить приоритет</SplitScreen_Lower>
+  <SplitScreen_OnOff>Вкл., выкл.</SplitScreen_OnOff>
+  <SplitScreen_Set>Назначить</SplitScreen_Set>
+  <SplitScreen_Randomize>Случайно</SplitScreen_Randomize>
+  <SplitScreen_LeaveBehind>Оставить</SplitScreen_LeaveBehind>
+  <SplitScreen_TakeAlong>Взять с собой</SplitScreen_TakeAlong>
+  <SplitScreen_Person>Человек</SplitScreen_Person>
+  <SplitScreen_Tabs>Вкладки</SplitScreen_Tabs>
+  <SplitScreen_PreviousPage>Пред. страница</SplitScreen_PreviousPage>
+  <SplitScreen_FreeCursor>Свободный курсор</SplitScreen_FreeCursor>
+  <SplitScreen_NextPerson>След. человек</SplitScreen_NextPerson>
+  <SplitScreen_StartGame>Начать игру</SplitScreen_StartGame>
+  <SplitScreen_PagesHere>Страницы здесь</SplitScreen_PagesHere>
+  <SplitScreen_Pages>Страницы</SplitScreen_Pages>
+  <SplitScreen_DoAttack>Действие, атака</SplitScreen_DoAttack>
+  <SplitScreen_LetGo>Отпустить</SplitScreen_LetGo>
+  <SplitScreen_Target>Цель</SplitScreen_Target>
+  <SplitScreen_PlaceDrag>Разместить, удерж.: тянуть</SplitScreen_PlaceDrag>
+  <SplitScreen_Turn>Повернуть</SplitScreen_Turn>
+  <SplitScreen_Shape>Форма</SplitScreen_Shape>
+  <SplitScreen_WholeVein>Удерж.: вся жила</SplitScreen_WholeVein>
+  <SplitScreen_PutAway>Убрать</SplitScreen_PutAway>
+  <SplitScreen_BuildElse>Строить другое</SplitScreen_BuildElse>
+  <SplitScreen_SelectMore>Выбрать ещё</SplitScreen_SelectMore>
+  <SplitScreen_QueueOrder>Приказ в очередь</SplitScreen_QueueOrder>
+  <SplitScreen_Order>Приказ</SplitScreen_Order>
+  <SplitScreen_HoldQueue>Удерж.: в очередь</SplitScreen_HoldQueue>
+  <SplitScreen_Draft>К бою</SplitScreen_Draft>
+  <SplitScreen_Undraft>Роспуск</SplitScreen_Undraft>
+  <SplitScreen_HoldControl>{0}, удерж.: управлять</SplitScreen_HoldControl>
+  <SplitScreen_Details>Детали</SplitScreen_Details>
+  <SplitScreen_Deselect>Снять выбор</SplitScreen_Deselect>
+  <SplitScreen_Colonists>Поселенцы</SplitScreen_Colonists>
+  <SplitScreen_Resume>Продолжить</SplitScreen_Resume>
+  <SplitScreen_Pause>Пауза</SplitScreen_Pause>
+  <SplitScreen_ToButtons>К кнопкам</SplitScreen_ToButtons>
+  <SplitScreen_ToTree>К дереву</SplitScreen_ToTree>
+  <SplitScreen_HoldAddQueue>Удерживать: добавить в очередь</SplitScreen_HoldAddQueue>
+  <SplitScreen_TakeControl>Взять управление</SplitScreen_TakeControl>
+  <SplitScreen_Speed>Скорость {0}</SplitScreen_Speed>
+  <SplitScreen_Cameras>Камеры</SplitScreen_Cameras>
+  <SplitScreen_Options>Настройки геймпада</SplitScreen_Options>
+  <SplitScreen_SwapSides>Поменяться сторонами</SplitScreen_SwapSides>
+  <SplitScreen_ChangePlaces>Поменяться местами</SplitScreen_ChangePlaces>
+  <SplitScreen_HideHelper>Скрыть обучение</SplitScreen_HideHelper>
+  <SplitScreen_ShowHelper>Показать обучение</SplitScreen_ShowHelper>
+  <SplitScreen_MouseWith1>Мышь: у игрока 1</SplitScreen_MouseWith1>
+  <SplitScreen_MouseOwn>Мышь: отдельный игрок</SplitScreen_MouseOwn>
+  <SplitScreen_LeaveGame>Выйти из игры</SplitScreen_LeaveGame>
+  <SplitScreen_PutPadAway>Отложить геймпад</SplitScreen_PutPadAway>
+  <SplitScreen_ChangePlacesWith>Поменяться местами с</SplitScreen_ChangePlacesWith>
+  <SplitScreen_Home>Дом</SplitScreen_Home>
+  <SplitScreen_MarkPlace>Отметить это место</SplitScreen_MarkPlace>
+  <SplitScreen_PlaceAt>Место {0}, {1}</SplitScreen_PlaceAt>
+  <SplitScreen_EightEntries>На каждой странице колеса восемь пунктов. В самом колесе то же самое делается кнопкой {0}.</SplitScreen_EightEntries>
+  <SplitScreen_Up>Вверх</SplitScreen_Up>
+  <SplitScreen_Down>Вниз</SplitScreen_Down>
+  <SplitScreen_StandardArrangement>Стандартный порядок</SplitScreen_StandardArrangement>
+  <SplitScreen_Moving>(перемещение)</SplitScreen_Moving>
+  <SplitScreen_Hidden>(скрыто)</SplitScreen_Hidden>
+  <SplitScreen_WaitingFor>Пауза: ждём — {0}</SplitScreen_WaitingFor>
+  <SplitScreen_JoinedMouse>{0} в игре с мышью и клавиатурой</SplitScreen_JoinedMouse>
+  <SplitScreen_NoPadYet>{0}: геймпада пока нет. Подключите его или нажмите Start на свободном</SplitScreen_NoPadYet>
+  <SplitScreen_NoPadYetAlone>Геймпада пока нет. Подключите его или нажмите Start на свободном</SplitScreen_NoPadYetAlone>
+  <SplitScreen_PadLost>{0} без геймпада. Нажмите Start на любом, чтобы продолжить</SplitScreen_PadLost>
+  <SplitScreen_PadLostAlone>Геймпад пропал. Нажмите Start на любом, чтобы продолжить</SplitScreen_PadLostAlone>
+  <SplitScreen_PressAnyToPlay>Нажмите любую кнопку геймпада, чтобы играть с ним.</SplitScreen_PressAnyToPlay>
+  <SplitScreen_PressStartToPlay>Нажмите Start на геймпаде, чтобы играть с ним.</SplitScreen_PressStartToPlay>
+  <SplitScreen_Back_>{0} снова в игре</SplitScreen_Back_>
+  <SplitScreen_BackAlone>Геймпад вернулся</SplitScreen_BackAlone>
+  <SplitScreen_Joined>{0} в игре</SplitScreen_Joined>
+  <SplitScreen_JoinedAlone>Игра с геймпада</SplitScreen_JoinedAlone>
+  <SplitScreen_MouseFull>{0} получает и мышь, так как геймпадов четыре</SplitScreen_MouseFull>
+  <SplitScreen_HasMouse>{0}: мышь и клавиатура</SplitScreen_HasMouse>
+  <SplitScreen_Left>{0} выходит из игры</SplitScreen_Left>
+  <SplitScreen_CantUnpause>{0}: нельзя снять паузу, пока открыто окно</SplitScreen_CantUnpause>
+  <SplitScreen_CantUnpauseAlone>Нельзя снять паузу, пока открыто окно</SplitScreen_CantUnpauseAlone>
+  <SplitScreen_PausedBy>{0} ставит паузу</SplitScreen_PausedBy>
+  <SplitScreen_Paused>Пауза</SplitScreen_Paused>
+  <SplitScreen_UnpausedBy>{0} снимает паузу</SplitScreen_UnpausedBy>
+  <SplitScreen_Unpaused>Пауза снята</SplitScreen_Unpaused>
+  <SplitScreen_SpeedBy>{0}: скорость {1}</SplitScreen_SpeedBy>
+  <SplitScreen_ChangedWith>{0} и {1} поменялись местами</SplitScreen_ChangedWith>
+  <SplitScreen_Controls>{0} уже управляет: {1}</SplitScreen_Controls>
+  <SplitScreen_CamAutoBy>{0}, камеры: объединять вблизи</SplitScreen_CamAutoBy>
+  <SplitScreen_CamSplitBy>{0}, камеры: всегда раздельно</SplitScreen_CamSplitBy>
+  <SplitScreen_CamTogetherBy>{0}, камеры: всегда вместе</SplitScreen_CamTogetherBy>
+  <SplitScreen_Intro>Во время игры нажмите Start на геймпаде, чтобы играть с ним. Каждый следующий геймпад — ещё один игрок. Чтобы выйти, откройте колесо меню кнопкой Start.</SplitScreen_Intro>
+  <SplitScreen_CamerasIntro>Когда игроков несколько, камеры тех, кто смотрит в одно место:</SplitScreen_CamerasIntro>
+  <SplitScreen_CamAuto>Вместе вблизи, раздельно вдали</SplitScreen_CamAuto>
+  <SplitScreen_CamSplit>Всегда раздельно</SplitScreen_CamSplit>
+  <SplitScreen_CamTogether>Всегда вместе</SplitScreen_CamTogether>
+  <SplitScreen_FirstPad>Первый подключившийся геймпад:</SplitScreen_FirstPad>
+  <SplitScreen_IsPlayer1>это игрок 1, у него также мышь и клавиатура</SplitScreen_IsPlayer1>
+  <SplitScreen_IsPlayer2>это игрок 2, у игрока 1 мышь и клавиатура</SplitScreen_IsPlayer2>
+  <SplitScreen_CursorSpeed>Скорость курсора: {0}</SplitScreen_CursorSpeed>
+  <SplitScreen_ViewSpeed>Скорость камеры: {0}</SplitScreen_ViewSpeed>
+  <SplitScreen_ZoomSpeed>Скорость масштаба: {0}</SplitScreen_ZoomSpeed>
+  <SplitScreen_ShowHints>Показывать действия кнопок геймпада вместо вкладок внизу</SplitScreen_ShowHints>
+  <SplitScreen_Settle>Курсор прилипает к людям и животным</SplitScreen_Settle>
+  <SplitScreen_ThisMap>LB и RB перебирают только поселенцев на текущей карте</SplitScreen_ThisMap>
+  <SplitScreen_Background>Геймпады работают, даже когда активно другое окно</SplitScreen_Background>
+  <SplitScreen_ArrangeWheel>Настроить колесо меню...</SplitScreen_ArrangeWheel>
+  <SplitScreen_Players>Игроки:</SplitScreen_Players>
+  <SplitScreen_WithMouse>мышь и клавиатура</SplitScreen_WithMouse>
+  <SplitScreen_PadGone>геймпад пропал</SplitScreen_PadGone>
+  <SplitScreen_WithPad>геймпад</SplitScreen_WithPad>
+  <SplitScreen_Remove>Убрать</SplitScreen_Remove>
+  <SplitScreen_SteamInput>Геймпады / Разделённый экран не может использовать ваш геймпад. Вероятно, Steam Input превращает его в клавиатуру и мышь.\n\nЗакройте RimWorld. В Steam щёлкните RimWorld правой кнопкой, выберите «Свойства», затем «Контроллер». Далее:\n\n- Задайте исключение «Отключить систему ввода Steam». Не подходит для геймпадов PlayStation и Nintendo в Windows.\n\n- Или оставьте Steam Input и выберите раскладку «Геймпад».</SplitScreen_SteamInput>
+  <SplitScreen_DontShowAgain>Больше не показывать</SplitScreen_DontShowAgain>
+  <SplitScreen_HelpDolly>Двигайте камеру правым стиком или прижмите курсор к краю экрана левым.\n\nНажмите правый стик, чтобы перейти к выбранному.</SplitScreen_HelpDolly>
+  <SplitScreen_HelpZoom>Приблизить: {0}. Отдалить: {1}.</SplitScreen_HelpZoom>
+  <SplitScreen_HelpWorld>Вращайте планету правым стиком. Приблизить: {0}. Отдалить: {1}.</SplitScreen_HelpWorld>
+  <SplitScreen_HelpPause>Нажмите {0}, чтобы поставить или снять паузу.\n\nВо время паузы можно отдавать приказы.</SplitScreen_HelpPause>
+  <SplitScreen_HelpTime>Время можно ускорить: нажмите {0} и выберите скорость в колесе меню.</SplitScreen_HelpTime>
+  <SplitScreen_HelpDraft>Чтобы напрямую управлять поселенцами в бою, выберите их и нажмите {0} — «К бою!». Затем нажмите {1} там, куда им идти, или на том, кого атаковать.\n\nНе держите их в боевой готовности долго: они не могут работать, есть и спать.</SplitScreen_HelpDraft>
+  <SplitScreen_HelpQueue>Чтобы отдать несколько приказов подряд, удерживайте левый стик нажатым ({0}) и нажимайте {1}.\n\nЕсли удерживать его и нажать {2}, объект добавится к выбранным.</SplitScreen_HelpQueue>
+  <SplitScreen_HelpPad>С геймпадом: где написано «щёлкните», нажмите {0}. Где «правый щелчок» или «левый триггер», нажмите {1}.</SplitScreen_HelpPad>
+  <SplitScreen_HintsMore>Панель кнопок внизу экрана...</SplitScreen_HintsMore>
+  <SplitScreen_HintsLayout>Где показывать подсказки нижней панели:</SplitScreen_HintsLayout>
+  <SplitScreen_HintsPerPlayer>Под каждым игроком</SplitScreen_HintsPerPlayer>
+  <SplitScreen_HintsShared>Одна общая панель</SplitScreen_HintsShared>
+  <SplitScreen_HintsRows>Строка во всю ширину на игрока</SplitScreen_HintsRows>
+  <SplitScreen_HintsSharedNote>Для этих двух нужны два игрока рядом.</SplitScreen_HintsSharedNote>
+  <SplitScreen_EnglishText>Отключить переводы этого мода (английский)</SplitScreen_EnglishText>
+  <SplitScreen_ItemOptions>Опции</SplitScreen_ItemOptions>
+  <SplitScreen_ChangeMaterial>Сменить материал</SplitScreen_ChangeMaterial>
+  <SplitScreen_ScrollBuild>Прокручивать высокое меню строительства, а не закрывать им экран</SplitScreen_ScrollBuild>
+  <SplitScreen_HideUnfound>При поиске в меню строительства скрывать неподходящее, а не затемнять</SplitScreen_HideUnfound>
+  <SplitScreen_RemoveMark>Убрать метку</SplitScreen_RemoveMark>
+  <SplitScreen_TabsButton>Вкладки, которые листают {0} и {1}...</SplitScreen_TabsButton>
+  <SplitScreen_TabsIntro>{0} и {1} переходят от открытой вкладки к следующей отмеченной.</SplitScreen_TabsIntro>
+</LanguageData>

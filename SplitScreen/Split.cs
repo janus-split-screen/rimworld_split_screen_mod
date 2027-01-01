@@ -9,6 +9,8 @@ using Verse;
 using Waylith.Rendering;
 using Waylith.UnityCompat;
 
+using static SplitScreen.Lang;
+
 namespace SplitScreen;
 
 /// The players, their parts of the screen, and whose turn it is.
@@ -112,7 +114,7 @@ public static class Split {
         if (i < 0 || j < 0 || i == j) return;
         (Seats[i], Seats[j]) = (b, a);
         Merge.Reset();
-        Shared.Toast(a, "changed places with " + b.Name);
+        Shared.Toast(a, T("ChangedWith", a.Name, b.Name));
         if (Launch.SetPlayers) return; // the launcher says who sits where
         var keys = Seats.ConvertAll(p => p.SeatKey);
         foreach (var old in (Settings.Cur.seats ?? "").Split('|')) if (old.Length > 0 && !keys.Contains(old) && keys.Count < 12) keys.Add(old);
@@ -163,10 +165,16 @@ public static class Split {
         Placed(o);
     }
 
+    private const float FullHeightNeeds = 700;
+
     private static float FitOf(Window o, float w, float h) {
         if (o is MainTabWindow_Inspect pane) return FitOfTab(pane, w, h);
         if (o is ImmediateWindow or FloatMenu or LudeonTK.EditWindow) return 1;
-        var need = o is MainTabWindow t ? t.RequestedTabSize + new Vector2(0, 35) : o.InitialSize + new Vector2(8, 8);
+        // A dialog stands in the middle, so it needs the height of the button hints below it and, with that, above it.
+        var need = o is MainTabWindow t ? t.RequestedTabSize + new Vector2(0, 35) : o.InitialSize + new Vector2(8, Hints.For(Cur) ? 72 : 8);
+        // Some are as tall as the screen, whatever its size, such as trading. Drawing those smaller to make them fit would make them
+        // taller again, down to the smallest scale. They do with the height that the game asks of a screen.
+        if (o is not MainTabWindow && need.y >= UI.screenHeight) need.y = Mathf.Min(need.y, FullHeightNeeds);
         return Mathf.Clamp(Mathf.Min(w / need.x, h / need.y), 0.5f, 1);
     }
 

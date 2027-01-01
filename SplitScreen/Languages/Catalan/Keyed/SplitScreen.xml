@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SplitScreen_ModName>Comandaments / Pantalla dividida</SplitScreen_ModName>
+  <SplitScreen_Player>Jugador {0}</SplitScreen_Player>
+  <SplitScreen_BtnA>Selecciona, col·loca, tria</SplitScreen_BtnA>
+  <SplitScreen_Back>Enrere</SplitScreen_Back>
+  <SplitScreen_BtnX>Ordre, clic dret</SplitScreen_BtnX>
+  <SplitScreen_BtnY>Roda d’accions</SplitScreen_BtnY>
+  <SplitScreen_BtnLB>Colon o pestanya anterior, gira</SplitScreen_BtnLB>
+  <SplitScreen_BtnRB>Colon o pestanya següent, gira</SplitScreen_BtnRB>
+  <SplitScreen_BtnSelect>Roda «Anar a»</SplitScreen_BtnSelect>
+  <SplitScreen_BtnStart>Roda del menú, uneix-t’hi</SplitScreen_BtnStart>
+  <SplitScreen_BtnLS>Manteniu: ordres en cua, selecciona’n més</SplitScreen_BtnLS>
+  <SplitScreen_BtnRS>Centra a la selecció, cursor lliure a les finestres</SplitScreen_BtnRS>
+  <SplitScreen_BtnUp>Recluta, manteniu: pren el control, amunt</SplitScreen_BtnUp>
+  <SplitScreen_BtnDown>Pausa, avall</SplitScreen_BtnDown>
+  <SplitScreen_BtnLeft>Cosa anterior, gira, esquerra</SplitScreen_BtnLeft>
+  <SplitScreen_BtnRight>Cosa següent, gira, dreta</SplitScreen_BtnRight>
+  <SplitScreen_LStickClick>Clic de la palanca esquerra</SplitScreen_LStickClick>
+  <SplitScreen_RStickClick>Clic de la palanca dreta</SplitScreen_RStickClick>
+  <SplitScreen_DUp>Creueta amunt</SplitScreen_DUp>
+  <SplitScreen_DDown>Creueta avall</SplitScreen_DDown>
+  <SplitScreen_DLeft>Creueta esquerra</SplitScreen_DLeft>
+  <SplitScreen_DRight>Creueta dreta</SplitScreen_DRight>
+  <SplitScreen_Cross>Creu</SplitScreen_Cross>
+  <SplitScreen_Circle>Cercle</SplitScreen_Circle>
+  <SplitScreen_Square>Quadrat</SplitScreen_Square>
+  <SplitScreen_Triangle>Triangle</SplitScreen_Triangle>
+  <SplitScreen_ButtonsIntro>Trieu què voleu canviar i premeu al comandament el botó desitjat. Tots dos s’intercanvien el lloc.</SplitScreen_ButtonsIntro>
+  <SplitScreen_PressAButton>Premeu un botó...</SplitScreen_PressAButton>
+  <SplitScreen_StandardLayout>Disposició estàndard</SplitScreen_StandardLayout>
+  <SplitScreen_ControllerButtons>Botons del comandament</SplitScreen_ControllerButtons>
+  <SplitScreen_ControllerButtonsMore>Botons del comandament...</SplitScreen_ControllerButtonsMore>
+  <SplitScreen_PutDown>Deixa</SplitScreen_PutDown>
+  <SplitScreen_PickUp>Agafa</SplitScreen_PickUp>
+  <SplitScreen_Show>Mostra</SplitScreen_Show>
+  <SplitScreen_Hide>Amaga</SplitScreen_Hide>
+  <SplitScreen_Page>Pàgina</SplitScreen_Page>
+  <SplitScreen_Done>Fet</SplitScreen_Done>
+  <SplitScreen_Choose>Tria</SplitScreen_Choose>
+  <SplitScreen_Close>Tanca</SplitScreen_Close>
+  <SplitScreen_More>Més</SplitScreen_More>
+  <SplitScreen_Arrange>Ordena</SplitScreen_Arrange>
+  <SplitScreen_Type>Escriu</SplitScreen_Type>
+  <SplitScreen_Delete>Esborra</SplitScreen_Delete>
+  <SplitScreen_Space>Espai</SplitScreen_Space>
+  <SplitScreen_Capitals>Majúscules</SplitScreen_Capitals>
+  <SplitScreen_Letters>Altres lletres</SplitScreen_Letters>
+  <SplitScreen_ChoosePlace>Tria un lloc</SplitScreen_ChoosePlace>
+  <SplitScreen_Next>Següent</SplitScreen_Next>
+  <SplitScreen_Cancel>Cancel·la</SplitScreen_Cancel>
+  <SplitScreen_Zoom>Zoom</SplitScreen_Zoom>
+  <SplitScreen_Select>Selecciona</SplitScreen_Select>
+  <SplitScreen_Actions>Accions</SplitScreen_Actions>
+  <SplitScreen_Menu>Menú</SplitScreen_Menu>
+  <SplitScreen_GoTo>Ves a</SplitScreen_GoTo>
+  <SplitScreen_Buttons>Botons</SplitScreen_Buttons>
+  <SplitScreen_Press>Prem</SplitScreen_Press>
+  <SplitScreen_RightClick>Clic dret</SplitScreen_RightClick>
+  <SplitScreen_Highlight>Ressaltat</SplitScreen_Highlight>
+  <SplitScreen_Change>Canvia</SplitScreen_Change>
+  <SplitScreen_Raise>Apuja la prioritat</SplitScreen_Raise>
+  <SplitScreen_Lower>Abaixa la prioritat</SplitScreen_Lower>
+  <SplitScreen_OnOff>Activa, desactiva</SplitScreen_OnOff>
+  <SplitScreen_Set>Assigna</SplitScreen_Set>
+  <SplitScreen_Randomize>A l’atzar</SplitScreen_Randomize>
+  <SplitScreen_LeaveBehind>Deixa enrere</SplitScreen_LeaveBehind>
+  <SplitScreen_TakeAlong>Emporta’t</SplitScreen_TakeAlong>
+  <SplitScreen_Person>Persona</SplitScreen_Person>
+  <SplitScreen_Tabs>Pestanyes</SplitScreen_Tabs>
+  <SplitScreen_PreviousPage>Pàgina anterior</SplitScreen_PreviousPage>
+  <SplitScreen_FreeCursor>Cursor lliure</SplitScreen_FreeCursor>
+  <SplitScreen_NextPerson>Persona següent</SplitScreen_NextPerson>
+  <SplitScreen_StartGame>Comença la partida</SplitScreen_StartGame>
+  <SplitScreen_PagesHere>Pàgines d’aquí</SplitScreen_PagesHere>
+  <SplitScreen_Pages>Pàgines</SplitScreen_Pages>
+  <SplitScreen_DoAttack>Actua, ataca</SplitScreen_DoAttack>
+  <SplitScreen_LetGo>Deixa anar</SplitScreen_LetGo>
+  <SplitScreen_Target>Apunta</SplitScreen_Target>
+  <SplitScreen_PlaceDrag>Col·loca, manteniu: arrossega</SplitScreen_PlaceDrag>
+  <SplitScreen_Turn>Gira</SplitScreen_Turn>
+  <SplitScreen_Shape>Forma</SplitScreen_Shape>
+  <SplitScreen_WholeVein>Manteniu: filó sencer</SplitScreen_WholeVein>
+  <SplitScreen_PutAway>Desa</SplitScreen_PutAway>
+  <SplitScreen_BuildElse>Construeix altres</SplitScreen_BuildElse>
+  <SplitScreen_SelectMore>Selecciona’n més</SplitScreen_SelectMore>
+  <SplitScreen_QueueOrder>Posa en cua</SplitScreen_QueueOrder>
+  <SplitScreen_Order>Ordre</SplitScreen_Order>
+  <SplitScreen_HoldQueue>Manteniu: en cua</SplitScreen_HoldQueue>
+  <SplitScreen_Draft>Recluta</SplitScreen_Draft>
+  <SplitScreen_Undraft>Llicencia</SplitScreen_Undraft>
+  <SplitScreen_HoldControl>{0}, manteniu: controla</SplitScreen_HoldControl>
+  <SplitScreen_Details>Detalls</SplitScreen_Details>
+  <SplitScreen_Deselect>Desselecciona</SplitScreen_Deselect>
+  <SplitScreen_Colonists>Colons</SplitScreen_Colonists>
+  <SplitScreen_Resume>Continua</SplitScreen_Resume>
+  <SplitScreen_Pause>Pausa</SplitScreen_Pause>
+  <SplitScreen_ToButtons>Als botons</SplitScreen_ToButtons>
+  <SplitScreen_ToTree>A l’arbre</SplitScreen_ToTree>
+  <SplitScreen_HoldAddQueue>Manteniu: afegeix a la cua</SplitScreen_HoldAddQueue>
+  <SplitScreen_TakeControl>Pren el control</SplitScreen_TakeControl>
+  <SplitScreen_Speed>Velocitat {0}</SplitScreen_Speed>
+  <SplitScreen_Cameras>Càmeres</SplitScreen_Cameras>
+  <SplitScreen_Options>Opcions del comandament</SplitScreen_Options>
+  <SplitScreen_SwapSides>Canvia de costat</SplitScreen_SwapSides>
+  <SplitScreen_ChangePlaces>Canvia de lloc</SplitScreen_ChangePlaces>
+  <SplitScreen_HideHelper>Amaga l’ajuda</SplitScreen_HideHelper>
+  <SplitScreen_ShowHelper>Mostra l’ajuda</SplitScreen_ShowHelper>
+  <SplitScreen_MouseWith1>Ratolí: amb el jugador 1</SplitScreen_MouseWith1>
+  <SplitScreen_MouseOwn>Ratolí: jugador propi</SplitScreen_MouseOwn>
+  <SplitScreen_LeaveGame>Surt de la partida</SplitScreen_LeaveGame>
+  <SplitScreen_PutPadAway>Deixa el comandament</SplitScreen_PutPadAway>
+  <SplitScreen_ChangePlacesWith>Canvia de lloc amb</SplitScreen_ChangePlacesWith>
+  <SplitScreen_Home>Base</SplitScreen_Home>
+  <SplitScreen_MarkPlace>Marca aquest lloc</SplitScreen_MarkPlace>
+  <SplitScreen_PlaceAt>Lloc {0}, {1}</SplitScreen_PlaceAt>
+  <SplitScreen_EightEntries>Cada pàgina de la roda té vuit entrades. A la roda mateixa, premeu {0} per fer el mateix.</SplitScreen_EightEntries>
+  <SplitScreen_Up>Puja</SplitScreen_Up>
+  <SplitScreen_Down>Baixa</SplitScreen_Down>
+  <SplitScreen_StandardArrangement>Ordre estàndard</SplitScreen_StandardArrangement>
+  <SplitScreen_Moving>(en moviment)</SplitScreen_Moving>
+  <SplitScreen_Hidden>(amagat)</SplitScreen_Hidden>
+  <SplitScreen_WaitingFor>En pausa: esperant {0}</SplitScreen_WaitingFor>
+  <SplitScreen_JoinedMouse>{0} s’ha unit amb ratolí i teclat</SplitScreen_JoinedMouse>
+  <SplitScreen_NoPadYet>{0} encara no té comandament. Connecteu-ne un o premeu Start en un de lliure</SplitScreen_NoPadYet>
+  <SplitScreen_NoPadYetAlone>Encara no hi ha comandament. Connecteu-ne un o premeu Start en un de lliure</SplitScreen_NoPadYetAlone>
+  <SplitScreen_PadLost>{0} ha perdut el comandament. Premeu Start en un per continuar</SplitScreen_PadLost>
+  <SplitScreen_PadLostAlone>El comandament ha desaparegut. Premeu Start en un per continuar</SplitScreen_PadLostAlone>
+  <SplitScreen_PressAnyToPlay>Premeu qualsevol botó d’un comandament per jugar-hi.</SplitScreen_PressAnyToPlay>
+  <SplitScreen_PressStartToPlay>Premeu Start en un comandament per jugar-hi.</SplitScreen_PressStartToPlay>
+  <SplitScreen_Back_>{0} ha tornat</SplitScreen_Back_>
+  <SplitScreen_BackAlone>El comandament ha tornat</SplitScreen_BackAlone>
+  <SplitScreen_Joined>{0} s’ha unit</SplitScreen_Joined>
+  <SplitScreen_JoinedAlone>Jugant amb el comandament</SplitScreen_JoinedAlone>
+  <SplitScreen_MouseFull>{0} també té el ratolí, perquè hi ha quatre comandaments</SplitScreen_MouseFull>
+  <SplitScreen_HasMouse>{0} té el ratolí i el teclat</SplitScreen_HasMouse>
+  <SplitScreen_Left>{0} ha sortit</SplitScreen_Left>
+  <SplitScreen_CantUnpause>{0} no pot continuar amb una finestra oberta</SplitScreen_CantUnpause>
+  <SplitScreen_CantUnpauseAlone>No es pot continuar amb una finestra oberta</SplitScreen_CantUnpauseAlone>
+  <SplitScreen_PausedBy>{0} ha pausat</SplitScreen_PausedBy>
+  <SplitScreen_Paused>En pausa</SplitScreen_Paused>
+  <SplitScreen_UnpausedBy>{0} ha reprès la partida</SplitScreen_UnpausedBy>
+  <SplitScreen_Unpaused>Partida represa</SplitScreen_Unpaused>
+  <SplitScreen_SpeedBy>{0} ha posat la velocitat {1}</SplitScreen_SpeedBy>
+  <SplitScreen_ChangedWith>{0} ha canviat de lloc amb {1}</SplitScreen_ChangedWith>
+  <SplitScreen_Controls>{0} ja controla {1}</SplitScreen_Controls>
+  <SplitScreen_CamAutoBy>{0}, càmeres: uneix si són a prop</SplitScreen_CamAutoBy>
+  <SplitScreen_CamSplitBy>{0}, càmeres: sempre dividides</SplitScreen_CamSplitBy>
+  <SplitScreen_CamTogetherBy>{0}, càmeres: sempre juntes</SplitScreen_CamTogetherBy>
+  <SplitScreen_Intro>Durant la partida, premeu Start en un comandament per jugar-hi. Cada comandament addicional és un altre jugador. Per deixar-ho, obriu la roda del menú amb Start.</SplitScreen_Intro>
+  <SplitScreen_CamerasIntro>Amb diversos jugadors, càmeres dels qui miren el mateix lloc:</SplitScreen_CamerasIntro>
+  <SplitScreen_CamAuto>Uneix si són a prop, separa si s’allunyen</SplitScreen_CamAuto>
+  <SplitScreen_CamSplit>Sempre dividides</SplitScreen_CamSplit>
+  <SplitScreen_CamTogether>Sempre juntes</SplitScreen_CamTogether>
+  <SplitScreen_FirstPad>El primer comandament que s’uneix:</SplitScreen_FirstPad>
+  <SplitScreen_IsPlayer1>és el jugador 1, amb ratolí i teclat</SplitScreen_IsPlayer1>
+  <SplitScreen_IsPlayer2>és el jugador 2; l’1 té ratolí i teclat</SplitScreen_IsPlayer2>
+  <SplitScreen_CursorSpeed>Velocitat del cursor: {0}</SplitScreen_CursorSpeed>
+  <SplitScreen_ViewSpeed>Velocitat de la vista: {0}</SplitScreen_ViewSpeed>
+  <SplitScreen_ZoomSpeed>Velocitat del zoom: {0}</SplitScreen_ZoomSpeed>
+  <SplitScreen_ShowHints>Mostra què fan els botons del comandament en lloc de les pestanyes de baix</SplitScreen_ShowHints>
+  <SplitScreen_Settle>El cursor s’enganxa a persones i animals</SplitScreen_Settle>
+  <SplitScreen_ThisMap>LB i RB només recorren els colons del mapa que mireu</SplitScreen_ThisMap>
+  <SplitScreen_Background>Els comandaments funcionen encara que una altra finestra sigui activa</SplitScreen_Background>
+  <SplitScreen_ArrangeWheel>Ordena la roda del menú...</SplitScreen_ArrangeWheel>
+  <SplitScreen_Players>Jugadors:</SplitScreen_Players>
+  <SplitScreen_WithMouse>ratolí i teclat</SplitScreen_WithMouse>
+  <SplitScreen_PadGone>comandament desconnectat</SplitScreen_PadGone>
+  <SplitScreen_WithPad>comandament</SplitScreen_WithPad>
+  <SplitScreen_Remove>Treu</SplitScreen_Remove>
+  <SplitScreen_SteamInput>Comandaments / Pantalla dividida no pot fer servir el vostre comandament. Probablement Steam Input el converteix en teclat i ratolí.\n\nTanqueu RimWorld. A Steam, feu clic dret a RimWorld, trieu Propietats (Properties) i després Comandament (Controller). Llavors:\n\n- Poseu la substitució a «Disable Steam Input» (desactiva Steam Input). No serveix per a comandaments de PlayStation o Nintendo a Windows.\n\n- O manteniu Steam Input i trieu la disposició «Gamepad».</SplitScreen_SteamInput>
+  <SplitScreen_DontShowAgain>No ho tornis a mostrar</SplitScreen_DontShowAgain>
+  <SplitScreen_HelpDolly>Moveu la vista amb la palanca dreta, o empenyeu el cursor contra la vora amb l’esquerra.\n\nPremeu la palanca dreta per anar a la selecció.</SplitScreen_HelpDolly>
+  <SplitScreen_HelpZoom>Apropeu amb {0} i allunyeu amb {1}.</SplitScreen_HelpZoom>
+  <SplitScreen_HelpWorld>Gireu el planeta amb la palanca dreta. Apropeu amb {0} i allunyeu amb {1}.</SplitScreen_HelpWorld>
+  <SplitScreen_HelpPause>Premeu {0} per pausar o continuar.\n\nPodeu donar ordres durant la pausa.</SplitScreen_HelpPause>
+  <SplitScreen_HelpTime>Podeu accelerar el temps: premeu {0} i trieu una velocitat a la roda del menú.</SplitScreen_HelpTime>
+  <SplitScreen_HelpDraft>Per controlar directament els colons en combat, seleccioneu-los i premeu {0} per reclutar-los. Després premeu {1} on hagin d’anar o sobre qui hagin d’atacar.\n\nNo els deixeu reclutats gaire temps: no poden treballar, menjar ni dormir.</SplitScreen_HelpDraft>
+  <SplitScreen_HelpQueue>Per donar diverses ordres que es facin una rere l’altra, manteniu premuda la palanca esquerra ({0}) mentre premeu {1}.\n\nSi la manteniu mentre premeu {2}, s’afegeix a la selecció.</SplitScreen_HelpQueue>
+  <SplitScreen_HelpPad>Amb comandament: on digui «clic», premeu {0}. On digui «clic dret» o «gallet esquerre», premeu {1}.</SplitScreen_HelpPad>
+  <SplitScreen_HintsMore>Guia de botons de la barra inferior...</SplitScreen_HintsMore>
+  <SplitScreen_HintsLayout>On surt l’ajuda de la barra inferior:</SplitScreen_HintsLayout>
+  <SplitScreen_HintsPerPlayer>Sota cada jugador</SplitScreen_HintsPerPlayer>
+  <SplitScreen_HintsShared>Una barra compartida</SplitScreen_HintsShared>
+  <SplitScreen_HintsRows>Una línia a tot l’ample per jugador</SplitScreen_HintsRows>
+  <SplitScreen_HintsSharedNote>Aquestes dues requereixen dos jugadors de costat.</SplitScreen_HintsSharedNote>
+  <SplitScreen_EnglishText>Desactiva les traduccions d’aquest mod (en anglès)</SplitScreen_EnglishText>
+  <SplitScreen_ItemOptions>Opcions</SplitScreen_ItemOptions>
+  <SplitScreen_ChangeMaterial>Canvia el material</SplitScreen_ChangeMaterial>
+  <SplitScreen_ScrollBuild>Desplaça el menú de construcció si és alt, en lloc de tapar la pantalla</SplitScreen_ScrollBuild>
+  <SplitScreen_HideUnfound>En cercar al menú de construcció, amaga el que no coincideix en lloc d'enfosquir-ho</SplitScreen_HideUnfound>
+  <SplitScreen_RemoveMark>Treu la marca</SplitScreen_RemoveMark>
+  <SplitScreen_TabsButton>Pestanyes que recorren {0} i {1}...</SplitScreen_TabsButton>
+  <SplitScreen_TabsIntro>{0} i {1} passen de la pestanya oberta a la següent que estigui marcada.</SplitScreen_TabsIntro>
+</LanguageData>

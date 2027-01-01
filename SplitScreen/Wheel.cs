@@ -7,6 +7,8 @@ using UnityEngine;
 using Verse;
 using Verse.Sound;
 
+using static SplitScreen.Lang;
+
 namespace SplitScreen;
 
 public class WheelItem {
@@ -16,6 +18,7 @@ public class WheelItem {
     public Color IconColor = Color.white;
     public bool Disabled;
     public Action Do;
+    public Action Remove;           // with Y, for what the player has made themselves
     public bool Stay;               // opens another wheel
 }
 
@@ -26,6 +29,7 @@ public sealed class Wheel {
     public List<WheelItem> Items;
     public int Page, Chosen = -1;
     public Btn Opener;
+    public bool Stays;              // letting go of the opener no longer chooses
     public float OpenedAt = Time.unscaledTime;
     /// The menu wheel can be arranged by its player: pick up a slice, point to where it goes, put it down.
     public Player Owner; public bool Arranging, Carrying;
@@ -59,6 +63,14 @@ public sealed class Wheel {
     public int CountOnPage => Mathf.Min(PerPage, Items.Count - Page * PerPage);
     public WheelItem Current => Chosen >= 0 && Chosen < CountOnPage ? Items[Page * PerPage + Chosen] : null;
 
+    /// Takes away what is pointed at. The others move up, so one of them must not be chosen just by letting go.
+    public void Remove(Func<Wheel> again) {
+        Current.Remove();
+        Items = again().Items;
+        Page = Mathf.Min(Page, Pages - 1); Chosen = -1; Stays = true;
+        SoundDefOf.Click.PlayOneShotOnCamera();
+    }
+
     public void Turn(int step) { if (Carrying && Pages > 1) { Carry((Page + step + Pages) % Pages * PerPage + Chosen); SoundDefOf.RowTabSelect.PlayOneShotOnCamera(); return; } if (Pages > 1) { Page = (Page + step + Pages) % Pages; if (Chosen >= CountOnPage) Chosen = -1; SoundDefOf.RowTabSelect.PlayOneShotOnCamera(); } }
 
     public void Point(Vector2 stick) {
@@ -80,12 +92,23 @@ public static class Wheels {
             items.Add(new WheelItem { Label = c.cmd.LabelCap.NullOrEmpty() ? c.cmd.Label : c.cmd.LabelCap, Icon = c.cmd.icon, IconColor = c.cmd.IconDrawColor, Disabled = c.cmd.Disabled, Note = c.cmd.Disabled ? c.cmd.disabledReason : null,
                 Do = () => { p.Activate = key; p.Gui.Keys.Enqueue((KeyCode.None, '\0')); } });
         }
-        if (p == Whole.P) return items.Count == 0 ? null : new Wheel { Title = "Actions", Items = items };
+        if (p == Whole.P) return items.Count == 0 ? null : new Wheel { Title = T("Actions"), Items = items };
         if (p.Ui.mapUI.selector.SingleSelectedThing is Pawn who && Steer.Can(who))
-            items.Add(p.Steered == who ? new WheelItem { Label = "Let go", Icon = TexButton.CloseXSmall, Do = () => Steer.Stop(p) } : new WheelItem { Label = "Take control", Icon = TexButton.Reveal, IconColor = p.Color, Do = () => Steer.Start(p, who) });
+            items.Add(p.Steered == who ? new WheelItem { Label = T("LetGo"), Icon = TexButton.CloseXSmall, Do = () => Steer.Stop(p) } : new WheelItem { Label = T("TakeControl"), Icon = TexButton.Reveal, IconColor = p.Color, Do = () => Steer.Start(p, who) });
         if (p.Ui.mapUI.selector.NumSelected > 0)
-            items.Add(new WheelItem { Label = "Details", Icon = TexButton.Info, Do = () => p.Nav.Inspect(p.Ui.windows.WindowOfType<MainTabWindow_Inspect>()) });
-        return items.Count == 0 ? null : new Wheel { Title = p.Ui.mapUI.selector.NumSelected == 1 ? p.Ui.mapUI.selector.SingleSelectedObject is ISelectable and Thing t ? t.LabelShortCap : "Actions" : "Actions", Items = items };
+            items.Add(new WheelItem { Label = T("Details"), Icon = TexButton.Info, Do = () => Details(p) });
+        return items.Count == 0 ? null : new Wheel { Title = p.Ui.mapUI.selector.NumSelected == 1 ? p.Ui.mapUI.selector.SingleSelectedObject is ISelectable and Thing t ? t.LabelShortCap : T("Actions") : T("Actions"), Items = items };
+    }
+
+    /// What a thing is, on its information card. Somebody's details are the tabs of the pane about them, and so is what is about
+    /// several things or a zone: there the highlight goes into the pane.
+    private static void Details(Player p) {
+        switch (p.Ui.mapUI.selector.SingleSelectedThing) {
+            case null or Pawn: p.Nav.Inspect(p.Ui.windows.WindowOfType<MainTabWindow_Inspect>()); break;
+            case var t when t is IConstructible c && t.def.entityDefToBuild is { } built: // a blueprint or frame: about what it will be
+                Find.WindowStack.Add(built is ThingDef def ? new Dialog_InfoCard(def, c.EntityToBuildStuff()) : new Dialog_InfoCard(built)); break;
+            case var t: Find.WindowStack.Add(new Dialog_InfoCard(t)); break;
+        }
     }
 
     public static string Key(Command c) => c.Label + "|" + (c.icon != null ? c.icon.name : "") + "|" + c.GetType().Name;
@@ -127,29 +150,34 @@ public static class Wheels {
         }
         for (int s = 1; s <= 3; s++) {
             var speed = (TimeSpeed) s;
-            items.Add(new WheelItem { Id = "Speed" + s, Label = "Speed " + s, Icon = TexButton.SpeedButtonTextures[s], Do = () => Shared.SetSpeed(p, speed) });
+            items.Add(new WheelItem { Id = "Speed" + s, Label = T("Speed", s), Icon = TexButton.SpeedButtonTextures[s], Do = () => Shared.SetSpeed(p, speed) });
         }
-        if (Split.Players.Count > 1) items.Add(new WheelItem { Id = "Cameras", Label = "Cameras", Icon = TexButton.AutoHomeArea, Do = () => Merge.NextMode(p) });
-        items.Insert(Mathf.Min(Wheel.PerPage, items.Count), new WheelItem { Id = "Options", Label = "Controller options", Icon = TexButton.OpenInspectSettings, Do = () => Find.WindowStack.Add(new Dialog_ModSettings(SplitScreenMod.Instance)) });
+        if (Split.Players.Count > 1) items.Add(new WheelItem { Id = "Cameras", Label = T("Cameras"), Icon = TexButton.AutoHomeArea, Do = () => Merge.NextMode(p) });
+        items.Insert(Mathf.Min(Wheel.PerPage, items.Count), new WheelItem { Id = "Options", Label = T("Options"), Icon = TexButton.OpenInspectSettings, Do = () => Find.WindowStack.Add(new Dialog_ModSettings(SplitScreenMod.Instance)) });
         if (Split.Players.Count > 1) {
             var me = p != Whole.P ? p : Split.Players.Find(q => q.Own == Whole.Device) ?? Split.Players[0];
             bool two = Split.Players.Count == 2;
-            items.Insert(Mathf.Min(Wheel.PerPage, items.Count), new WheelItem { Id = "Places", Label = two ? "Swap sides" : "Change places", Icon = TexButton.NextBig, Stay = !two,
+            items.Insert(Mathf.Min(Wheel.PerPage, items.Count), new WheelItem { Id = "Places", Label = T(two ? "SwapSides" : "ChangePlaces"), Icon = TexButton.NextBig, Stay = !two,
                 Do = () => { if (two) Split.Swap(me, Split.Players.Find(q => q != me)); else p.Wheel = Places(me); } });
         }
+        // The three speeds belong together, on the second page: what is put in before them must not push one off it.
+        var speeds = items.FindAll(i => i.Id.StartsWith("Speed"));
+        int last = Mathf.Min(Wheel.PerPage * 2, items.Count);
+        items.RemoveAll(speeds.Contains);
+        items.InsertRange(last - speeds.Count, speeds);
         bool helper = Prefs.AdaptiveTrainingEnabled;
-        items.Add(new WheelItem { Id = "Helper", Label = helper ? "Hide learning helper" : "Show learning helper", Icon = TexButton.Info, Do = () => { Prefs.AdaptiveTrainingEnabled = !helper; Prefs.Save(); } });
+        items.Add(new WheelItem { Id = "Helper", Label = T(helper ? "HideHelper" : "ShowHelper"), Icon = TexButton.Info, Do = () => { Prefs.AdaptiveTrainingEnabled = !helper; Prefs.Save(); } });
         if (p != Whole.P && Split.Players.Find(q => q.Own == null) is { } mouse)
-            items.Add(new WheelItem { Id = "Mouse", Label = "Mouse: with player 1", Icon = TexButton.Reveal, Do = () => Session.Leave(mouse) });
+            items.Add(new WheelItem { Id = "Mouse", Label = T("MouseWith1"), Icon = TexButton.Reveal, Do = () => Session.Leave(mouse) });
         else if (p != Whole.P && Split.Players.Count < Session.MaxPlayers)
-            items.Add(new WheelItem { Id = "Mouse", Label = "Mouse: own player", Icon = TexButton.Reveal, Do = () => Session.Joining.Add(null) });
+            items.Add(new WheelItem { Id = "Mouse", Label = T("MouseOwn"), Icon = TexButton.Reveal, Do = () => Session.Joining.Add(null) });
         if (p != Whole.P)
-        items.Add(new WheelItem { Id = "Leave", Label = Split.Players.Count > 1 ? "Leave the game" : "Put controller away", Icon = TexButton.CloseXSmall, Do = () => Session.Leave(p) });
-        return new Wheel { Title = "Menu", Items = Arranged(items, all), Owner = p };
+        items.Add(new WheelItem { Id = "Leave", Label = T(Split.Players.Count > 1 ? "LeaveGame" : "PutPadAway"), Icon = TexButton.CloseXSmall, Do = () => Session.Leave(p) });
+        return new Wheel { Title = T("Menu"), Items = Arranged(items, all), Owner = p };
     }
 
     /// With whom to change places on the screen.
-    private static Wheel Places(Player me) => new() { Title = "Change places with", Items = Split.Seats.Where(q => q != me).Select(q => new WheelItem { Label = q.Name, Icon = Overlay.Dot, IconColor = q.Color, Do = () => Split.Swap(me, q) }).ToList() };
+    private static Wheel Places(Player me) => new() { Title = T("ChangePlacesWith"), Items = Split.Seats.Where(q => q != me).Select(q => new WheelItem { Label = q.Name, Icon = Overlay.Dot, IconColor = q.Color, Do = () => Split.Swap(me, q) }).ToList() };
 
     public static Wheel Architect(Player p) {
         var items = new List<WheelItem>();
@@ -162,7 +190,7 @@ public static class Wheels {
                 tab.selectedDesPanel = it;
             } });
         }
-        return new Wheel { Title = "Architect", Items = items };
+        return new Wheel { Title = MainButtonDefOf.Architect.LabelCap, Items = items };
     }
 
     public static Wheel GoTo(Player p) {
@@ -173,14 +201,13 @@ public static class Wheels {
             items.Add(new WheelItem { Label = o.Name, Icon = Overlay.Dot, IconColor = o.Color, Do = () => { if (o.Map is { } m) CameraJumper.TryJump(Shared.WorldCursor(o).ToIntVec3(), m); } });
         }
         var home = Find.CurrentMap is { IsPlayerHome: true } ? Find.CurrentMap : Find.AnyPlayerHomeMap;
-        if (home != null) items.Add(new WheelItem { Label = "Home", Icon = TexButton.AutoHomeArea, Do = () => CameraJumper.TryJump(Shared.HomeCentre(home), home) });
+        if (home != null) items.Add(new WheelItem { Label = T("Home"), Icon = TexButton.AutoHomeArea, Do = () => CameraJumper.TryJump(Shared.HomeCentre(home), home) });
         if (p != Whole.P) {
-            p.Marks.RemoveAll(m => !Find.Maps.Contains(m.map));
-            foreach (var mark in p.Marks) { var m = mark; items.Add(new WheelItem { Label = m.name, Icon = TexButton.Search, IconColor = p.Color, Do = () => CameraJumper.TryJump(m.at.ToIntVec3(), m.map) }); }
-            items.Add(new WheelItem { Label = "Mark this place", Icon = TexButton.Plus, Do = () => {
-                if (p.Marks.Count >= 3) p.Marks.RemoveAt(0);
-                var at = Shared.WorldCursor(p); var room = at.ToIntVec3().InBounds(p.Map) ? at.ToIntVec3().GetRoom(p.Map) : null;
-                p.Marks.Add((room is { PsychologicallyOutdoors: false } ? room.Role.LabelCap.ToString() : "Place " + at.ToIntVec3().x + ", " + at.ToIntVec3().z, p.Map, at));
+            foreach (var mark in SavedMarks.Of(p)) { var m = mark; items.Add(new WheelItem { Label = m.Name, Icon = TexButton.Search, IconColor = p.Color, Do = () => { CameraJumper.TryJump(m.At.ToIntVec3(), m.Map); Find.CameraDriver.JumpToCurrentMapLoc(m.At); }, Remove = () => SavedMarks.Remove(m) }); }
+            items.Add(new WheelItem { Label = T("MarkPlace"), Icon = TexButton.Plus, Do = () => {
+                var at = p.Driver.rootPos; at.y = 0; // the middle of their screen, so that going back shows the same
+                var room = at.ToIntVec3().InBounds(p.Map) ? at.ToIntVec3().GetRoom(p.Map) : null;
+                SavedMarks.Add(p, room is { PsychologicallyOutdoors: false } ? room.Role.LabelCap.ToString() : T("PlaceAt", at.ToIntVec3().x, at.ToIntVec3().z), at);
             } });
         }
         var letters = Find.LetterStack.LettersListForReading;
@@ -197,7 +224,7 @@ public static class Wheels {
             var c = pawn;
             items.Add(new WheelItem { Label = c.LabelShortCap, Icon = PortraitsCache.Get(c, ColonistBarColonistDrawer.PawnTextureSize, Rot4.South, ColonistBarColonistDrawer.PawnTextureCameraOffset, 1.28205f), Do = () => CameraJumper.TryJumpAndSelect(c) });
         }
-        return new Wheel { Title = "Go to", Items = items };
+        return new Wheel { Title = T("GoTo"), Items = items };
     }
 }
 
@@ -223,14 +250,17 @@ internal static class Wheel_Commands {
     }
 
     [HarmonyPrefix, HarmonyPatch(typeof(Command), "GizmoOnGUIInt")]
-    private static void Before(Command __instance, Rect butRect) {
+    private static void Before(Command __instance, Rect butRect, GizmoRenderParms parms, out bool __state) {
         Nav.InGizmo++;
+        __state = parms.highLight; // what a search has found
+        if (__state) Nav.InFound++;
         if (Split.Cur is { Pad: not null } p && Event.current.type == EventType.Repaint) p.CommandsBuilding.Add((__instance, __instance.Label));
     }
 
     [HarmonyFinalizer, HarmonyPatch(typeof(Command), "GizmoOnGUIInt")]
-    private static void After(Rect butRect) {
+    private static void After(Rect butRect, bool __state) {
         Nav.InGizmo--;
+        if (__state) Nav.InFound--;
         if (Split.Cur is { Pad: not null, Mode: PadMode.Map, Wheel: null } p && Event.current.type == EventType.Repaint && p.CommandsBuilding.Count == 1 && p.Ui?.mapUI.designatorManager.SelectedDesignator == null)
             Hints.Glyph(p, Btn.Y, new Rect(butRect.x + 3, butRect.y + 3, 22, 22));
     }
@@ -246,21 +276,23 @@ public sealed class WheelWindow : Window {
 
     public override void DoWindowContents(Rect r) {
         Text.Font = GameFont.Small;
-        Widgets.Label(new Rect(r.x, r.y, r.width - 30, 48), "Eight entries are on each page of the wheel. In the wheel itself, press " + Hints.Name(player, Btn.Y) + " to do the same.");
-        var list = new Rect(r.x, r.y + 54, r.width, r.height - 54 - CloseButSize.y - 50);
+        string intro = T("EightEntries", Hints.Name(player, Btn.Y)); float top = Text.CalcHeight(intro, r.width - 30) + 6;
+        Widgets.Label(new Rect(r.x, r.y, r.width - 30, top), intro);
+        var list = new Rect(r.x, r.y + top, r.width, r.height - top - CloseButSize.y - 50);
+        string up = T("Up"), down = T("Down"); float wide = Mathf.Max(46, Mathf.Max(Text.CalcSize(up).x, Text.CalcSize(down).x) + 16);
         var inner = new Rect(0, 0, list.width - 18, items.Count * 32);
         Widgets.BeginScrollView(list, ref scroll, inner);
         for (int i = 0; i < items.Count; i++) {
             var it = items[i]; var row = new Rect(0, i * 32, inner.width, 32);
             if (i / Wheel.PerPage % 2 == 1) Widgets.DrawLightHighlight(row);
             if (it.Icon != null) { GUI.color = it.IconColor; GUI.DrawTexture(new Rect(4, row.y + 4, 24, 24), it.Icon, ScaleMode.ScaleToFit); GUI.color = Color.white; }
-            Text.Anchor = TextAnchor.MiddleLeft; Widgets.Label(new Rect(36, row.y, row.width - 180, 32), it.Label); Text.Anchor = TextAnchor.UpperLeft;
-            if (i > 0 && Widgets.ButtonText(new Rect(row.xMax - 140, row.y + 2, 46, 28), "Up")) { (items[i - 1], items[i]) = (it, items[i - 1]); break; }
-            if (i < items.Count - 1 && Widgets.ButtonText(new Rect(row.xMax - 90, row.y + 2, 54, 28), "Down")) { (items[i + 1], items[i]) = (it, items[i + 1]); break; }
+            Text.Anchor = TextAnchor.MiddleLeft; Widgets.Label(new Rect(36, row.y, row.width - 88 - 2 * wide, 32), it.Label); Text.Anchor = TextAnchor.UpperLeft;
+            if (i > 0 && Widgets.ButtonText(new Rect(row.xMax - 44 - 2 * wide, row.y + 2, wide, 28), up)) { (items[i - 1], items[i]) = (it, items[i - 1]); break; }
+            if (i < items.Count - 1 && Widgets.ButtonText(new Rect(row.xMax - 40 - wide, row.y + 2, wide, 28), down)) { (items[i + 1], items[i]) = (it, items[i + 1]); break; }
             if (!Wheels.Locked(it.Id)) { bool show = !it.Hidden; Widgets.Checkbox(new Vector2(row.xMax - 28, row.y + 4), ref show); it.Hidden = !show; }
         }
         Widgets.EndScrollView();
-        if (Widgets.ButtonText(new Rect(r.x, list.yMax + 8, 200, 32), "Standard arrangement")) { Settings.Cur.wheelOrder = Settings.Cur.wheelHidden = ""; items = Wheels.Main(player, true).Items; }
+        if (Widgets.ButtonText(new Rect(r.x, list.yMax + 8, Mathf.Max(200, Text.CalcSize(T("StandardArrangement")).x + 24), 32), T("StandardArrangement"))) { Settings.Cur.wheelOrder = Settings.Cur.wheelHidden = ""; items = Wheels.Main(player, true).Items; }
     }
 
     public override void PreClose() { base.PreClose(); Wheels.Keep(items); }

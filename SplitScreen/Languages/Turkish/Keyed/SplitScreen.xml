@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SplitScreen_ModName>Oyun Kumandaları / Bölünmüş Ekran</SplitScreen_ModName>
+  <SplitScreen_Player>Oyuncu {0}</SplitScreen_Player>
+  <SplitScreen_BtnA>Seç, yerleştir, onayla</SplitScreen_BtnA>
+  <SplitScreen_Back>Geri</SplitScreen_Back>
+  <SplitScreen_BtnX>Emir, sağ fare tuşu</SplitScreen_BtnX>
+  <SplitScreen_BtnY>Eylem çarkı</SplitScreen_BtnY>
+  <SplitScreen_BtnLB>Önceki kolonici veya sekme, döndür</SplitScreen_BtnLB>
+  <SplitScreen_BtnRB>Sonraki kolonici veya sekme, döndür</SplitScreen_BtnRB>
+  <SplitScreen_BtnSelect>"Git" çarkı</SplitScreen_BtnSelect>
+  <SplitScreen_BtnStart>Menü çarkı, katıl</SplitScreen_BtnStart>
+  <SplitScreen_BtnLS>Basılı tut: emirleri sıraya al, daha fazla seç</SplitScreen_BtnLS>
+  <SplitScreen_BtnRS>Seçime ortala, pencerelerde serbest imleç</SplitScreen_BtnRS>
+  <SplitScreen_BtnUp>Çatışma modu, basılı tut: kontrolü al, yukarı</SplitScreen_BtnUp>
+  <SplitScreen_BtnDown>Duraklat, aşağı</SplitScreen_BtnDown>
+  <SplitScreen_BtnLeft>Önceki nesne, döndür, sol</SplitScreen_BtnLeft>
+  <SplitScreen_BtnRight>Sonraki nesne, döndür, sağ</SplitScreen_BtnRight>
+  <SplitScreen_LStickClick>Sol çubuğa basma</SplitScreen_LStickClick>
+  <SplitScreen_RStickClick>Sağ çubuğa basma</SplitScreen_RStickClick>
+  <SplitScreen_DUp>Yön tuşu yukarı</SplitScreen_DUp>
+  <SplitScreen_DDown>Yön tuşu aşağı</SplitScreen_DDown>
+  <SplitScreen_DLeft>Yön tuşu sol</SplitScreen_DLeft>
+  <SplitScreen_DRight>Yön tuşu sağ</SplitScreen_DRight>
+  <SplitScreen_Cross>Çarpı</SplitScreen_Cross>
+  <SplitScreen_Circle>Daire</SplitScreen_Circle>
+  <SplitScreen_Square>Kare</SplitScreen_Square>
+  <SplitScreen_Triangle>Üçgen</SplitScreen_Triangle>
+  <SplitScreen_ButtonsIntro>Neyi değiştireceğini seç, sonra kumandada onun için bir tuşa bas. İkisi yer değiştirir.</SplitScreen_ButtonsIntro>
+  <SplitScreen_PressAButton>Bir tuşa bas...</SplitScreen_PressAButton>
+  <SplitScreen_StandardLayout>Standart düzen</SplitScreen_StandardLayout>
+  <SplitScreen_ControllerButtons>Kumanda tuşları</SplitScreen_ControllerButtons>
+  <SplitScreen_ControllerButtonsMore>Kumanda tuşları...</SplitScreen_ControllerButtonsMore>
+  <SplitScreen_PutDown>Bırak</SplitScreen_PutDown>
+  <SplitScreen_PickUp>Al</SplitScreen_PickUp>
+  <SplitScreen_Show>Göster</SplitScreen_Show>
+  <SplitScreen_Hide>Gizle</SplitScreen_Hide>
+  <SplitScreen_Page>Sayfa</SplitScreen_Page>
+  <SplitScreen_Done>Bitti</SplitScreen_Done>
+  <SplitScreen_Choose>Seç</SplitScreen_Choose>
+  <SplitScreen_Close>Kapat</SplitScreen_Close>
+  <SplitScreen_More>Daha fazla</SplitScreen_More>
+  <SplitScreen_Arrange>Düzenle</SplitScreen_Arrange>
+  <SplitScreen_Type>Yaz</SplitScreen_Type>
+  <SplitScreen_Delete>Sil</SplitScreen_Delete>
+  <SplitScreen_Space>Boşluk</SplitScreen_Space>
+  <SplitScreen_Capitals>Büyük harf</SplitScreen_Capitals>
+  <SplitScreen_Letters>Diğer harfler</SplitScreen_Letters>
+  <SplitScreen_ChoosePlace>Yer seç</SplitScreen_ChoosePlace>
+  <SplitScreen_Next>İleri</SplitScreen_Next>
+  <SplitScreen_Cancel>İptal</SplitScreen_Cancel>
+  <SplitScreen_Zoom>Zoom</SplitScreen_Zoom>
+  <SplitScreen_Select>Seç</SplitScreen_Select>
+  <SplitScreen_Actions>Eylemler</SplitScreen_Actions>
+  <SplitScreen_Menu>Menü</SplitScreen_Menu>
+  <SplitScreen_GoTo>Git</SplitScreen_GoTo>
+  <SplitScreen_Buttons>Düğmeler</SplitScreen_Buttons>
+  <SplitScreen_Press>Bas</SplitScreen_Press>
+  <SplitScreen_RightClick>Sağ tık</SplitScreen_RightClick>
+  <SplitScreen_Highlight>Vurgu</SplitScreen_Highlight>
+  <SplitScreen_Change>Değiştir</SplitScreen_Change>
+  <SplitScreen_Raise>Önceliği artır</SplitScreen_Raise>
+  <SplitScreen_Lower>Önceliği azalt</SplitScreen_Lower>
+  <SplitScreen_OnOff>Aç, kapat</SplitScreen_OnOff>
+  <SplitScreen_Set>Ayarla</SplitScreen_Set>
+  <SplitScreen_Randomize>Rastgele</SplitScreen_Randomize>
+  <SplitScreen_LeaveBehind>Geride bırak</SplitScreen_LeaveBehind>
+  <SplitScreen_TakeAlong>Yanına al</SplitScreen_TakeAlong>
+  <SplitScreen_Person>Kişi</SplitScreen_Person>
+  <SplitScreen_Tabs>Sekmeler</SplitScreen_Tabs>
+  <SplitScreen_PreviousPage>Önceki sayfa</SplitScreen_PreviousPage>
+  <SplitScreen_FreeCursor>Serbest imleç</SplitScreen_FreeCursor>
+  <SplitScreen_NextPerson>Sonraki kişi</SplitScreen_NextPerson>
+  <SplitScreen_StartGame>Oyunu başlat</SplitScreen_StartGame>
+  <SplitScreen_PagesHere>Buradaki sayfalar</SplitScreen_PagesHere>
+  <SplitScreen_Pages>Sayfalar</SplitScreen_Pages>
+  <SplitScreen_DoAttack>Yap, saldır</SplitScreen_DoAttack>
+  <SplitScreen_LetGo>Serbest bırak</SplitScreen_LetGo>
+  <SplitScreen_Target>Hedefle</SplitScreen_Target>
+  <SplitScreen_PlaceDrag>Yerleştir, basılı tut: sürükle</SplitScreen_PlaceDrag>
+  <SplitScreen_Turn>Döndür</SplitScreen_Turn>
+  <SplitScreen_Shape>Şekil</SplitScreen_Shape>
+  <SplitScreen_WholeVein>Basılı tut: tüm damar</SplitScreen_WholeVein>
+  <SplitScreen_PutAway>Aleti bırak</SplitScreen_PutAway>
+  <SplitScreen_BuildElse>Başka yapı kur</SplitScreen_BuildElse>
+  <SplitScreen_SelectMore>Daha fazla seç</SplitScreen_SelectMore>
+  <SplitScreen_QueueOrder>Emri sıraya al</SplitScreen_QueueOrder>
+  <SplitScreen_Order>Emir</SplitScreen_Order>
+  <SplitScreen_HoldQueue>Sıraya almak için tut</SplitScreen_HoldQueue>
+  <SplitScreen_Draft>Çatışma Modu</SplitScreen_Draft>
+  <SplitScreen_Undraft>Normal Mod</SplitScreen_Undraft>
+  <SplitScreen_HoldControl>{0}, basılı tut: yönet</SplitScreen_HoldControl>
+  <SplitScreen_Details>Ayrıntılar</SplitScreen_Details>
+  <SplitScreen_Deselect>Seçimi kaldır</SplitScreen_Deselect>
+  <SplitScreen_Colonists>Koloniciler</SplitScreen_Colonists>
+  <SplitScreen_Resume>Devam et</SplitScreen_Resume>
+  <SplitScreen_Pause>Duraklat</SplitScreen_Pause>
+  <SplitScreen_ToButtons>Düğmelere</SplitScreen_ToButtons>
+  <SplitScreen_ToTree>Ağaca</SplitScreen_ToTree>
+  <SplitScreen_HoldAddQueue>Basılı tut: sıraya ekle</SplitScreen_HoldAddQueue>
+  <SplitScreen_TakeControl>Kontrolü al</SplitScreen_TakeControl>
+  <SplitScreen_Speed>Hız {0}</SplitScreen_Speed>
+  <SplitScreen_Cameras>Kameralar</SplitScreen_Cameras>
+  <SplitScreen_Options>Kumanda ayarları</SplitScreen_Options>
+  <SplitScreen_SwapSides>Taraf değiştir</SplitScreen_SwapSides>
+  <SplitScreen_ChangePlaces>Yer değiştir</SplitScreen_ChangePlaces>
+  <SplitScreen_HideHelper>Öğreticiyi gizle</SplitScreen_HideHelper>
+  <SplitScreen_ShowHelper>Öğreticiyi göster</SplitScreen_ShowHelper>
+  <SplitScreen_MouseWith1>Fare: 1. oyuncuda</SplitScreen_MouseWith1>
+  <SplitScreen_MouseOwn>Fare: ayrı oyuncu</SplitScreen_MouseOwn>
+  <SplitScreen_LeaveGame>Oyundan ayrıl</SplitScreen_LeaveGame>
+  <SplitScreen_PutPadAway>Kumandayı bırak</SplitScreen_PutPadAway>
+  <SplitScreen_ChangePlacesWith>Yer değiştirilecek oyuncu</SplitScreen_ChangePlacesWith>
+  <SplitScreen_Home>Üs</SplitScreen_Home>
+  <SplitScreen_MarkPlace>Bu yeri işaretle</SplitScreen_MarkPlace>
+  <SplitScreen_PlaceAt>Yer {0}, {1}</SplitScreen_PlaceAt>
+  <SplitScreen_EightEntries>Çarkın her sayfasında sekiz öğe vardır. Aynısını çarkın içinde yapmak için {0} tuşuna bas.</SplitScreen_EightEntries>
+  <SplitScreen_Up>Yukarı</SplitScreen_Up>
+  <SplitScreen_Down>Aşağı</SplitScreen_Down>
+  <SplitScreen_StandardArrangement>Standart sıralama</SplitScreen_StandardArrangement>
+  <SplitScreen_Moving>(taşınıyor)</SplitScreen_Moving>
+  <SplitScreen_Hidden>(gizli)</SplitScreen_Hidden>
+  <SplitScreen_WaitingFor>Duraklatıldı: {0} bekleniyor</SplitScreen_WaitingFor>
+  <SplitScreen_JoinedMouse>{0} fare ve klavyeyle katıldı</SplitScreen_JoinedMouse>
+  <SplitScreen_NoPadYet>{0} için henüz kumanda yok. Bir tane bağla veya boştakinde Start'a bas</SplitScreen_NoPadYet>
+  <SplitScreen_NoPadYetAlone>Henüz kumanda yok. Bir tane bağla veya boştakinde Start'a bas</SplitScreen_NoPadYetAlone>
+  <SplitScreen_PadLost>{0} kumandasını kaybetti. Devam etmek için birinde Start'a bas</SplitScreen_PadLost>
+  <SplitScreen_PadLostAlone>Kumanda bağlantısı kesildi. Devam etmek için birinde Start'a bas</SplitScreen_PadLostAlone>
+  <SplitScreen_PressAnyToPlay>Bir kumandayla oynamak için herhangi bir tuşuna bas.</SplitScreen_PressAnyToPlay>
+  <SplitScreen_PressStartToPlay>Bir kumandayla oynamak için Start'a bas.</SplitScreen_PressStartToPlay>
+  <SplitScreen_Back_>{0} geri döndü</SplitScreen_Back_>
+  <SplitScreen_BackAlone>Kumanda geri geldi</SplitScreen_BackAlone>
+  <SplitScreen_Joined>{0} katıldı</SplitScreen_Joined>
+  <SplitScreen_JoinedAlone>Kumandayla oynanıyor</SplitScreen_JoinedAlone>
+  <SplitScreen_MouseFull>Dört kumanda olduğu için fare de şu oyuncuda: {0}</SplitScreen_MouseFull>
+  <SplitScreen_HasMouse>Fare ve klavye: {0}</SplitScreen_HasMouse>
+  <SplitScreen_Left>{0} ayrıldı</SplitScreen_Left>
+  <SplitScreen_CantUnpause>{0}, bir pencere açıkken devam ettiremez</SplitScreen_CantUnpause>
+  <SplitScreen_CantUnpauseAlone>Bir pencere açıkken devam edilemez</SplitScreen_CantUnpauseAlone>
+  <SplitScreen_PausedBy>{0} oyunu duraklattı</SplitScreen_PausedBy>
+  <SplitScreen_Paused>Duraklatıldı</SplitScreen_Paused>
+  <SplitScreen_UnpausedBy>{0} oyunu devam ettirdi</SplitScreen_UnpausedBy>
+  <SplitScreen_Unpaused>Devam ediliyor</SplitScreen_Unpaused>
+  <SplitScreen_SpeedBy>{0} hızı {1} yaptı</SplitScreen_SpeedBy>
+  <SplitScreen_ChangedWith>{0}, {1} ile yer değiştirdi</SplitScreen_ChangedWith>
+  <SplitScreen_Controls>{1} zaten {0} tarafından yönetiliyor</SplitScreen_Controls>
+  <SplitScreen_CamAutoBy>{0}, kameralar: yakınken birleştir</SplitScreen_CamAutoBy>
+  <SplitScreen_CamSplitBy>{0}, kameralar: hep bölünmüş</SplitScreen_CamSplitBy>
+  <SplitScreen_CamTogetherBy>{0}, kameralar: hep birlikte</SplitScreen_CamTogetherBy>
+  <SplitScreen_Intro>Oyun sırasında bir kumandayla oynamak için Start'a bas. Her ek kumanda ayrı bir oyuncudur. Bırakmak için Start ile menü çarkını aç.</SplitScreen_Intro>
+  <SplitScreen_CamerasIntro>Birden çok oyuncuda, aynı yere bakanların kameraları:</SplitScreen_CamerasIntro>
+  <SplitScreen_CamAuto>Yakınken birleştir, uzakken ayır</SplitScreen_CamAuto>
+  <SplitScreen_CamSplit>Hep bölünmüş</SplitScreen_CamSplit>
+  <SplitScreen_CamTogether>Hep birlikte</SplitScreen_CamTogether>
+  <SplitScreen_FirstPad>Katılan ilk kumanda:</SplitScreen_FirstPad>
+  <SplitScreen_IsPlayer1>1. oyuncudur; fare ve klavye de onundur</SplitScreen_IsPlayer1>
+  <SplitScreen_IsPlayer2>2. oyuncudur; fare ve klavye 1. oyuncudadır</SplitScreen_IsPlayer2>
+  <SplitScreen_CursorSpeed>İmleç hızı: {0}</SplitScreen_CursorSpeed>
+  <SplitScreen_ViewSpeed>Görüntü hızı: {0}</SplitScreen_ViewSpeed>
+  <SplitScreen_ZoomSpeed>Yakınlaştırma hızı: {0}</SplitScreen_ZoomSpeed>
+  <SplitScreen_ShowHints>Alttaki sekmeler yerine kumanda tuşlarının işlevini göster</SplitScreen_ShowHints>
+  <SplitScreen_Settle>İmleç insanlara ve hayvanlara yapışır</SplitScreen_Settle>
+  <SplitScreen_ThisMap>LB ve RB yalnızca bakılan haritadaki kolonicileri dolaşır</SplitScreen_ThisMap>
+  <SplitScreen_Background>Kumandalar başka pencere etkinken de çalışır</SplitScreen_Background>
+  <SplitScreen_ArrangeWheel>Menü çarkını düzenle...</SplitScreen_ArrangeWheel>
+  <SplitScreen_Players>Oyuncular:</SplitScreen_Players>
+  <SplitScreen_WithMouse>fare ve klavye</SplitScreen_WithMouse>
+  <SplitScreen_PadGone>kumanda yok</SplitScreen_PadGone>
+  <SplitScreen_WithPad>kumanda</SplitScreen_WithPad>
+  <SplitScreen_Remove>Kaldır</SplitScreen_Remove>
+  <SplitScreen_SteamInput>Oyun Kumandaları / Bölünmüş Ekran kumandanı kullanamıyor. Muhtemelen Steam Input onu klavye ve fareye dönüştürüyor.\n\nRimWorld'ü kapat. Steam'de RimWorld'e sağ tıkla, Özellikler'i, sonra Kontrolcü'yü seç. Ardından:\n\n- Geçersiz kılmayı "Steam Girdisi'ni Devre Dışı Bırak" yap. Windows'ta PlayStation veya Nintendo kumandaları için değil.\n\n- Ya da Steam Input kalsın ve "Oyun Kumandası" düzenini seç.</SplitScreen_SteamInput>
+  <SplitScreen_DontShowAgain>Bir daha gösterme</SplitScreen_DontShowAgain>
+  <SplitScreen_HelpDolly>Görüntüyü sağ çubukla hareket ettir ya da sol çubukla imleci kenara it.\n\nSeçili olana gitmek için sağ çubuğa bas.</SplitScreen_HelpDolly>
+  <SplitScreen_HelpZoom>{0} ile yakınlaştır, {1} ile uzaklaştır.</SplitScreen_HelpZoom>
+  <SplitScreen_HelpWorld>Gezegeni sağ çubukla döndür. {0} ile yakınlaştır, {1} ile uzaklaştır.</SplitScreen_HelpWorld>
+  <SplitScreen_HelpPause>Duraklatmak veya devam etmek için {0} tuşuna bas.\n\nDuraklatılmışken emir verebilirsin.</SplitScreen_HelpPause>
+  <SplitScreen_HelpTime>Zamanı hızlandırabilirsin: {0} tuşuna bas ve menü çarkından bir hız seç.</SplitScreen_HelpTime>
+  <SplitScreen_HelpDraft>Kolonicileri çatışmada doğrudan yönetmek için onları seç ve çatışma moduna almak için {0} tuşuna bas. Sonra gidecekleri yerde veya saldıracakları hedefte {1} tuşuna bas.\n\nOnları uzun süre çatışma modunda bırakma: çalışamaz, yemek yiyemez ve uyuyamazlar.</SplitScreen_HelpDraft>
+  <SplitScreen_HelpQueue>Art arda yapılacak birkaç emir vermek için sol çubuğu basılı tutarken ({0}) {1} tuşuna bas.\n\n{2} tuşuna basarken basılı tutmak seçime ekler.</SplitScreen_HelpQueue>
+  <SplitScreen_HelpPad>Kumandada: "tıkla" yazan yerde {0} tuşuna bas. "Sağ tıkla" veya "sol tetik" yazan yerde {1} tuşuna bas.</SplitScreen_HelpPad>
+  <SplitScreen_HintsMore>Alt çubuktaki tuş rehberi...</SplitScreen_HintsMore>
+  <SplitScreen_HintsLayout>Alt çubuk ipuçlarının yeri:</SplitScreen_HintsLayout>
+  <SplitScreen_HintsPerPlayer>Her oyuncunun altında</SplitScreen_HintsPerPlayer>
+  <SplitScreen_HintsShared>Tek ortak çubuk</SplitScreen_HintsShared>
+  <SplitScreen_HintsRows>Her oyuncu için tam genişlikte satır</SplitScreen_HintsRows>
+  <SplitScreen_HintsSharedNote>Bu ikisi için iki oyuncu yan yana olmalı.</SplitScreen_HintsSharedNote>
+  <SplitScreen_EnglishText>Bu modun çevirilerini kapat (İngilizce kullan)</SplitScreen_EnglishText>
+  <SplitScreen_ItemOptions>Seçenekler</SplitScreen_ItemOptions>
+  <SplitScreen_ChangeMaterial>Malzemeyi değiştir</SplitScreen_ChangeMaterial>
+  <SplitScreen_ScrollBuild>Yüksek inşa menüsü ekranı kaplamak yerine kaydırılsın</SplitScreen_ScrollBuild>
+  <SplitScreen_HideUnfound>İnşa menüsünde arama yaparken eşleşmeyenleri soluklaştırmak yerine gizle</SplitScreen_HideUnfound>
+  <SplitScreen_RemoveMark>İşareti kaldır</SplitScreen_RemoveMark>
+  <SplitScreen_TabsButton>{0} ve {1} ile gezilen sekmeler...</SplitScreen_TabsButton>
+  <SplitScreen_TabsIntro>{0} ve {1}, açık sekmeden işaretli olan bir sonrakine geçer.</SplitScreen_TabsIntro>
+</LanguageData>

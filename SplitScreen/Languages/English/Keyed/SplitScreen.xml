@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SplitScreen_ModName>Controllers / Split Screen</SplitScreen_ModName>
+  <SplitScreen_Player>Player {0}</SplitScreen_Player>
+  <SplitScreen_BtnA>Select, place, choose</SplitScreen_BtnA>
+  <SplitScreen_Back>Back</SplitScreen_Back>
+  <SplitScreen_BtnX>Order, right mouse button</SplitScreen_BtnX>
+  <SplitScreen_BtnY>Action wheel</SplitScreen_BtnY>
+  <SplitScreen_BtnLB>Previous colonist or tab, rotate</SplitScreen_BtnLB>
+  <SplitScreen_BtnRB>Next colonist or tab, rotate</SplitScreen_BtnRB>
+  <SplitScreen_BtnSelect>Go-to wheel</SplitScreen_BtnSelect>
+  <SplitScreen_BtnStart>Menu wheel, join</SplitScreen_BtnStart>
+  <SplitScreen_BtnLS>Hold: queue orders, select more</SplitScreen_BtnLS>
+  <SplitScreen_BtnRS>Centre on the selection, free cursor in windows</SplitScreen_BtnRS>
+  <SplitScreen_BtnUp>Draft, hold: take control, up</SplitScreen_BtnUp>
+  <SplitScreen_BtnDown>Pause, down</SplitScreen_BtnDown>
+  <SplitScreen_BtnLeft>Previous thing, rotate, left</SplitScreen_BtnLeft>
+  <SplitScreen_BtnRight>Next thing, rotate, right</SplitScreen_BtnRight>
+  <SplitScreen_LStickClick>Left stick click</SplitScreen_LStickClick>
+  <SplitScreen_RStickClick>Right stick click</SplitScreen_RStickClick>
+  <SplitScreen_DUp>D-pad up</SplitScreen_DUp>
+  <SplitScreen_DDown>D-pad down</SplitScreen_DDown>
+  <SplitScreen_DLeft>D-pad left</SplitScreen_DLeft>
+  <SplitScreen_DRight>D-pad right</SplitScreen_DRight>
+  <SplitScreen_Cross>Cross</SplitScreen_Cross>
+  <SplitScreen_Circle>Circle</SplitScreen_Circle>
+  <SplitScreen_Square>Square</SplitScreen_Square>
+  <SplitScreen_Triangle>Triangle</SplitScreen_Triangle>
+  <SplitScreen_ButtonsIntro>Choose what to change, then press the button for it on the controller. The two change places.</SplitScreen_ButtonsIntro>
+  <SplitScreen_PressAButton>Press a button...</SplitScreen_PressAButton>
+  <SplitScreen_StandardLayout>Standard layout</SplitScreen_StandardLayout>
+  <SplitScreen_ControllerButtons>Controller buttons</SplitScreen_ControllerButtons>
+  <SplitScreen_ControllerButtonsMore>Controller buttons...</SplitScreen_ControllerButtonsMore>
+  <SplitScreen_PutDown>Put down</SplitScreen_PutDown>
+  <SplitScreen_PickUp>Pick up</SplitScreen_PickUp>
+  <SplitScreen_Show>Show</SplitScreen_Show>
+  <SplitScreen_Hide>Hide</SplitScreen_Hide>
+  <SplitScreen_Page>Page</SplitScreen_Page>
+  <SplitScreen_Done>Done</SplitScreen_Done>
+  <SplitScreen_Choose>Choose</SplitScreen_Choose>
+  <SplitScreen_Close>Close</SplitScreen_Close>
+  <SplitScreen_More>More</SplitScreen_More>
+  <SplitScreen_Arrange>Arrange</SplitScreen_Arrange>
+  <SplitScreen_Type>Type</SplitScreen_Type>
+  <SplitScreen_Delete>Delete</SplitScreen_Delete>
+  <SplitScreen_Space>Space</SplitScreen_Space>
+  <SplitScreen_Capitals>Capitals</SplitScreen_Capitals>
+  <SplitScreen_Letters>Other letters</SplitScreen_Letters>
+  <SplitScreen_ChoosePlace>Choose place</SplitScreen_ChoosePlace>
+  <SplitScreen_Next>Next</SplitScreen_Next>
+  <SplitScreen_Cancel>Cancel</SplitScreen_Cancel>
+  <SplitScreen_Zoom>Zoom</SplitScreen_Zoom>
+  <SplitScreen_Select>Select</SplitScreen_Select>
+  <SplitScreen_Actions>Actions</SplitScreen_Actions>
+  <SplitScreen_Menu>Menu</SplitScreen_Menu>
+  <SplitScreen_GoTo>Go to</SplitScreen_GoTo>
+  <SplitScreen_Buttons>Buttons</SplitScreen_Buttons>
+  <SplitScreen_Press>Press</SplitScreen_Press>
+  <SplitScreen_RightClick>Right click</SplitScreen_RightClick>
+  <SplitScreen_Highlight>Highlight</SplitScreen_Highlight>
+  <SplitScreen_Change>Change</SplitScreen_Change>
+  <SplitScreen_Raise>Raise priority</SplitScreen_Raise>
+  <SplitScreen_Lower>Lower priority</SplitScreen_Lower>
+  <SplitScreen_OnOff>On, off</SplitScreen_OnOff>
+  <SplitScreen_Set>Set</SplitScreen_Set>
+  <SplitScreen_Randomize>Randomize</SplitScreen_Randomize>
+  <SplitScreen_LeaveBehind>Leave behind</SplitScreen_LeaveBehind>
+  <SplitScreen_TakeAlong>Take along</SplitScreen_TakeAlong>
+  <SplitScreen_Person>Person</SplitScreen_Person>
+  <SplitScreen_Tabs>Tabs</SplitScreen_Tabs>
+  <SplitScreen_PreviousPage>Previous page</SplitScreen_PreviousPage>
+  <SplitScreen_FreeCursor>Free cursor</SplitScreen_FreeCursor>
+  <SplitScreen_NextPerson>Next person</SplitScreen_NextPerson>
+  <SplitScreen_StartGame>Start the game</SplitScreen_StartGame>
+  <SplitScreen_PagesHere>Pages in here</SplitScreen_PagesHere>
+  <SplitScreen_Pages>Pages</SplitScreen_Pages>
+  <SplitScreen_DoAttack>Do, attack</SplitScreen_DoAttack>
+  <SplitScreen_LetGo>Let go</SplitScreen_LetGo>
+  <SplitScreen_Target>Target</SplitScreen_Target>
+  <SplitScreen_PlaceDrag>Place, hold to drag</SplitScreen_PlaceDrag>
+  <SplitScreen_Turn>Turn</SplitScreen_Turn>
+  <SplitScreen_Shape>Shape</SplitScreen_Shape>
+  <SplitScreen_WholeVein>Hold: whole vein</SplitScreen_WholeVein>
+  <SplitScreen_PutAway>Put away</SplitScreen_PutAway>
+  <SplitScreen_BuildElse>Build something else</SplitScreen_BuildElse>
+  <SplitScreen_SelectMore>Select more</SplitScreen_SelectMore>
+  <SplitScreen_QueueOrder>Queue order</SplitScreen_QueueOrder>
+  <SplitScreen_Order>Order</SplitScreen_Order>
+  <SplitScreen_HoldQueue>Hold to queue</SplitScreen_HoldQueue>
+  <SplitScreen_Draft>Draft</SplitScreen_Draft>
+  <SplitScreen_Undraft>Undraft</SplitScreen_Undraft>
+  <SplitScreen_HoldControl>{0}, hold: take control</SplitScreen_HoldControl>
+  <SplitScreen_Details>Details</SplitScreen_Details>
+  <SplitScreen_Deselect>Deselect</SplitScreen_Deselect>
+  <SplitScreen_Colonists>Colonists</SplitScreen_Colonists>
+  <SplitScreen_Resume>Resume</SplitScreen_Resume>
+  <SplitScreen_Pause>Pause</SplitScreen_Pause>
+  <SplitScreen_ToButtons>To the buttons</SplitScreen_ToButtons>
+  <SplitScreen_ToTree>To the tree</SplitScreen_ToTree>
+  <SplitScreen_HoldAddQueue>Hold: add to the queue</SplitScreen_HoldAddQueue>
+  <SplitScreen_TakeControl>Take control</SplitScreen_TakeControl>
+  <SplitScreen_Speed>Speed {0}</SplitScreen_Speed>
+  <SplitScreen_Cameras>Cameras</SplitScreen_Cameras>
+  <SplitScreen_Options>Controller options</SplitScreen_Options>
+  <SplitScreen_SwapSides>Swap sides</SplitScreen_SwapSides>
+  <SplitScreen_ChangePlaces>Change places</SplitScreen_ChangePlaces>
+  <SplitScreen_HideHelper>Hide learning helper</SplitScreen_HideHelper>
+  <SplitScreen_ShowHelper>Show learning helper</SplitScreen_ShowHelper>
+  <SplitScreen_MouseWith1>Mouse: with player 1</SplitScreen_MouseWith1>
+  <SplitScreen_MouseOwn>Mouse: own player</SplitScreen_MouseOwn>
+  <SplitScreen_LeaveGame>Leave the game</SplitScreen_LeaveGame>
+  <SplitScreen_PutPadAway>Put controller away</SplitScreen_PutPadAway>
+  <SplitScreen_ChangePlacesWith>Change places with</SplitScreen_ChangePlacesWith>
+  <SplitScreen_Home>Home</SplitScreen_Home>
+  <SplitScreen_MarkPlace>Mark this place</SplitScreen_MarkPlace>
+  <SplitScreen_PlaceAt>Place {0}, {1}</SplitScreen_PlaceAt>
+  <SplitScreen_EightEntries>Eight entries are on each page of the wheel. In the wheel itself, press {0} to do the same.</SplitScreen_EightEntries>
+  <SplitScreen_Up>Up</SplitScreen_Up>
+  <SplitScreen_Down>Down</SplitScreen_Down>
+  <SplitScreen_StandardArrangement>Standard arrangement</SplitScreen_StandardArrangement>
+  <SplitScreen_Moving>(moving)</SplitScreen_Moving>
+  <SplitScreen_Hidden>(hidden)</SplitScreen_Hidden>
+  <SplitScreen_WaitingFor>Paused: waiting for {0}</SplitScreen_WaitingFor>
+  <SplitScreen_JoinedMouse>{0} joined with mouse and keyboard</SplitScreen_JoinedMouse>
+  <SplitScreen_NoPadYet>{0} has no controller yet. Plug one in, or press Start on a free one</SplitScreen_NoPadYet>
+  <SplitScreen_NoPadYetAlone>No controller yet. Plug one in, or press Start on a free one</SplitScreen_NoPadYetAlone>
+  <SplitScreen_PadLost>{0} lost their controller. Press Start on one to go on</SplitScreen_PadLost>
+  <SplitScreen_PadLostAlone>The controller is gone. Press Start on one to go on</SplitScreen_PadLostAlone>
+  <SplitScreen_PressAnyToPlay>Press any button on a controller to play with it.</SplitScreen_PressAnyToPlay>
+  <SplitScreen_PressStartToPlay>Press Start on a controller to play with it.</SplitScreen_PressStartToPlay>
+  <SplitScreen_Back_>{0} is back</SplitScreen_Back_>
+  <SplitScreen_BackAlone>The controller is back</SplitScreen_BackAlone>
+  <SplitScreen_Joined>{0} joined</SplitScreen_Joined>
+  <SplitScreen_JoinedAlone>Playing with the controller</SplitScreen_JoinedAlone>
+  <SplitScreen_MouseFull>{0} has the mouse too, because there are four controllers</SplitScreen_MouseFull>
+  <SplitScreen_HasMouse>{0} has the mouse and keyboard</SplitScreen_HasMouse>
+  <SplitScreen_Left>{0} left</SplitScreen_Left>
+  <SplitScreen_CantUnpause>{0} can't unpause while a window is open</SplitScreen_CantUnpause>
+  <SplitScreen_CantUnpauseAlone>Can't unpause while a window is open</SplitScreen_CantUnpauseAlone>
+  <SplitScreen_PausedBy>{0} paused</SplitScreen_PausedBy>
+  <SplitScreen_Paused>Paused</SplitScreen_Paused>
+  <SplitScreen_UnpausedBy>{0} unpaused</SplitScreen_UnpausedBy>
+  <SplitScreen_Unpaused>Unpaused</SplitScreen_Unpaused>
+  <SplitScreen_SpeedBy>{0} set speed {1}</SplitScreen_SpeedBy>
+  <SplitScreen_ChangedWith>{0} changed places with {1}</SplitScreen_ChangedWith>
+  <SplitScreen_Controls>{0} already controls {1}</SplitScreen_Controls>
+  <SplitScreen_CamAutoBy>{0} set cameras: join when close</SplitScreen_CamAutoBy>
+  <SplitScreen_CamSplitBy>{0} set cameras: always split</SplitScreen_CamSplitBy>
+  <SplitScreen_CamTogetherBy>{0} set cameras: always together</SplitScreen_CamTogetherBy>
+  <SplitScreen_Intro>Press Start on a controller during a game to play with it. Every further controller is another player. To stop, open the menu wheel with Start.</SplitScreen_Intro>
+  <SplitScreen_CamerasIntro>With several players, cameras of those who look at the same place:</SplitScreen_CamerasIntro>
+  <SplitScreen_CamAuto>Join when close, part when apart</SplitScreen_CamAuto>
+  <SplitScreen_CamSplit>Always split</SplitScreen_CamSplit>
+  <SplitScreen_CamTogether>Always together</SplitScreen_CamTogether>
+  <SplitScreen_FirstPad>The first controller that joins:</SplitScreen_FirstPad>
+  <SplitScreen_IsPlayer1>is player 1, who can also use the mouse and keyboard</SplitScreen_IsPlayer1>
+  <SplitScreen_IsPlayer2>is player 2, player 1 has the mouse and keyboard</SplitScreen_IsPlayer2>
+  <SplitScreen_CursorSpeed>Cursor speed: {0}</SplitScreen_CursorSpeed>
+  <SplitScreen_ViewSpeed>View speed: {0}</SplitScreen_ViewSpeed>
+  <SplitScreen_ZoomSpeed>Zoom speed: {0}</SplitScreen_ZoomSpeed>
+  <SplitScreen_ShowHints>Show what the controller buttons do, instead of the tabs at the bottom</SplitScreen_ShowHints>
+  <SplitScreen_Settle>The cursor settles on people and animals</SplitScreen_Settle>
+  <SplitScreen_ThisMap>LB and RB only go through the colonists on the map you are looking at</SplitScreen_ThisMap>
+  <SplitScreen_Background>Controllers also work while another window has the focus</SplitScreen_Background>
+  <SplitScreen_ArrangeWheel>Arrange the menu wheel...</SplitScreen_ArrangeWheel>
+  <SplitScreen_Players>Players:</SplitScreen_Players>
+  <SplitScreen_WithMouse>mouse and keyboard</SplitScreen_WithMouse>
+  <SplitScreen_PadGone>controller is gone</SplitScreen_PadGone>
+  <SplitScreen_WithPad>controller</SplitScreen_WithPad>
+  <SplitScreen_Remove>Remove</SplitScreen_Remove>
+  <SplitScreen_SteamInput>Controllers / Split Screen can't use your controller. Steam Input is probably turning it into a keyboard and mouse.\n\nClose RimWorld. In Steam, right-click RimWorld, choose Properties, then Controller. Then either:\n\n- Set the override to "Disable Steam Input". Not for PlayStation or Nintendo controllers on Windows.\n\n- Or keep Steam Input, and choose the "Gamepad" layout.</SplitScreen_SteamInput>
+  <SplitScreen_DontShowAgain>Don't show again</SplitScreen_DontShowAgain>
+  <SplitScreen_HelpDolly>Move the view with the right stick, or push the cursor against the edge with the left one.\n\nClick the right stick to go to what is selected.</SplitScreen_HelpDolly>
+  <SplitScreen_HelpZoom>Zoom in with {0} and out with {1}.</SplitScreen_HelpZoom>
+  <SplitScreen_HelpWorld>Turn the planet with the right stick. Zoom in with {0} and out with {1}.</SplitScreen_HelpWorld>
+  <SplitScreen_HelpPause>Press {0} to pause or resume.\n\nYou can give orders while paused.</SplitScreen_HelpPause>
+  <SplitScreen_HelpTime>You can speed up time: press {0} and choose a speed in the menu wheel.</SplitScreen_HelpTime>
+  <SplitScreen_HelpDraft>To control colonists directly for combat, select them and press {0} to draft them. Then press {1} where they should go, or on whom they should attack.\n\nDon't leave them drafted for long: they can't work, eat or sleep.</SplitScreen_HelpDraft>
+  <SplitScreen_HelpQueue>To give several orders that are done one after another, hold the left stick in ({0}) while you press {1}.\n\nHolding it while you press {2} adds to the selection.</SplitScreen_HelpQueue>
+  <SplitScreen_HelpPad>On a controller: where this says "click", press {0}. Where it says "right-click" or "left trigger", press {1}.</SplitScreen_HelpPad>
+  <SplitScreen_HintsMore>Bottom bar button guide...</SplitScreen_HintsMore>
+  <SplitScreen_HintsLayout>Where the bottom bar hints go:</SplitScreen_HintsLayout>
+  <SplitScreen_HintsPerPlayer>Under each player</SplitScreen_HintsPerPlayer>
+  <SplitScreen_HintsShared>One shared bar</SplitScreen_HintsShared>
+  <SplitScreen_HintsRows>A full-width line for each player</SplitScreen_HintsRows>
+  <SplitScreen_HintsSharedNote>These two need two players side by side.</SplitScreen_HintsSharedNote>
+  <SplitScreen_EnglishText>Disable this mod's translations (use English)</SplitScreen_EnglishText>
+  <SplitScreen_ItemOptions>Options</SplitScreen_ItemOptions>
+  <SplitScreen_ChangeMaterial>Change material</SplitScreen_ChangeMaterial>
+  <SplitScreen_ScrollBuild>Scroll the build menu when it is tall, instead of letting it cover the screen</SplitScreen_ScrollBuild>
+  <SplitScreen_HideUnfound>When searching the build menu, hide what doesn't match instead of greying it out</SplitScreen_HideUnfound>
+  <SplitScreen_RemoveMark>Remove mark</SplitScreen_RemoveMark>
+  <SplitScreen_TabsButton>Tabs that {0} and {1} go through...</SplitScreen_TabsButton>
+  <SplitScreen_TabsIntro>{0} and {1} go from the open tab to the next one that is ticked.</SplitScreen_TabsIntro>
+</LanguageData>
