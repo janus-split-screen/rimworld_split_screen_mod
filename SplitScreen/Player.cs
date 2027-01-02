@@ -100,6 +100,11 @@ public class Pointer {
     /// A short click, if the button isn't held anyway.
     public void Tap(int button) => tap[button] = true;
 
+    /// A click that moves a slider. Linux builds of the game move one while the button is held, Windows builds only when the
+    /// mouse is dragged, so this one is both.
+    public void TapSlider() { Tap(0); Drag = true; }
+    internal bool Drag;
+
     public void Set(int button, bool held) {
         if (tap[button]) { held = !Held[button]; tap[button] = false; }
         Down[button] = held && !Held[button];

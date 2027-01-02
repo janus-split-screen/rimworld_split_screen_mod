@@ -41,6 +41,8 @@ public sealed class PlayerGui {
                 delta = ptr.Pos - lastPos;
                 lastPos = ptr.Pos;
                 for (int i = 0; i < 7; i++) if (ptr.Down[i]) { CountClick(i); Pass(EventType.MouseDown, mods, i); }
+                if (ptr.Drag && ptr.Down[0]) Pass(EventType.MouseDrag, mods, 0);
+                ptr.Drag = false; // not for a later press, if this one was lost in a button that was held
                 if (delta != Vector2.zero) for (int i = 0; i < 7; i++) if (ptr.Held[i] && !ptr.Down[i]) Pass(EventType.MouseDrag, mods, i);
                 for (int i = 0; i < 7; i++) if (ptr.Up[i]) { Pass(EventType.MouseUp, mods, i); if (i == 0) GUIUtility.hotControl = 0; }
                 while (Keys.Count > 0) { var (k, c) = Keys.Dequeue(); Key(k, c, mods, EventType.KeyDown); if (k != KeyCode.None) Key(k, '\0', mods, EventType.KeyUp); }

@@ -270,7 +270,7 @@ public sealed class Nav(Player player) {
         float left = f.xMin + 6, right = f.xMax - 6, x = player.Pointer.Pos.x;
         if (pushes-- <= 0 || (push > 0 ? x >= right : x <= left)) { push = 0; return; }
         player.Pointer.Pos = new Vector2(Mathf.Clamp(x + push * step * (right - left), left, right), f.center.y);
-        player.Pointer.Tap(0);
+        player.Pointer.TapSlider();
         pushWait = 4;
     }
 
@@ -294,7 +294,7 @@ public sealed class Nav(Player player) {
             float at = pushed == value ? Mathf.InverseLerp(from.xMin + 6, from.xMax - 6, player.Pointer.Pos.x) : value;
             pushed = value;
             player.Pointer.Pos = new Vector2(Mathf.Lerp(from.xMin + 6, from.xMax - 6, at + dir.x * step), from.center.y);
-            player.Pointer.Tap(0);
+            player.Pointer.TapSlider();
             push = (int) dir.x; pushWait = 4; pushes = 20;
             return;
         }
