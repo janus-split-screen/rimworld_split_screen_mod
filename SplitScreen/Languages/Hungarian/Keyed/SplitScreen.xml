@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Jelölés törlése</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>A(z) {0} és {1} által bejárt lapok...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>A(z) {0} és {1} a nyitott lapról a következő bejelölt lapra lép.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Építési menü...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Legnagyobb magasság: a képernyő {0}%-a</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Szünet és szünetzár...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Amikor egy játékos szünetet nyom:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Minden lenyomás átvált</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Két játékos egyidejű lenyomása egynek számít</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>Ugyanez, és a(z) {0} nyomva tartása zárolja a szünetet</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Szünetzár: tartsd nyomva fél másodpercig ({0}), és egy másik játékos nem indíthatja el az időt azzal, hogy épp egy esemény pillanatában szünetet nyom. Az időgombok melletti felirat mutatja, ki zárolt. Ugyanaz a játékos újabb nyomással folytatja. A sebességgombok és -billentyűk továbbra is mindenkinek elindítják az időt. Egyetlen játékosnál nincs zárolás.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0} rögzítette a szünetet</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>A szünetet zárolta: {0} ({1})\nA sebességgombok továbbra is oldják</SplitScreen_PauseLockedBy>
 </LanguageData>

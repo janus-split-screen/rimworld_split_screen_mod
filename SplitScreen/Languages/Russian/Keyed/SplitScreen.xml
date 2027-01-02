@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Убрать метку</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Вкладки, которые листают {0} и {1}...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} и {1} переходят от открытой вкладки к следующей отмеченной.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Меню строительства...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Наибольшая высота: {0}% экрана</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Пауза и блокировка паузы...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Когда игрок нажимает паузу:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Каждое нажатие переключает её</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Одновременные нажатия двух игроков считаются одним</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>То же самое, а удержание кнопки {0} блокирует паузу</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Блокировка паузы: удерживайте {0} полсекунды, и другой игрок не запустит время, нажав паузу как раз в момент какого-то события. Надпись рядом с управлением временем показывает, кто заблокировал. Тот же игрок снимает паузу повторным нажатием. Кнопки и клавиши скорости по-прежнему запускают время для всех. Если игрок один, блокировки нет.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0}: пауза заблокирована</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Паузу заблокировал игрок {0} ({1})\nКнопки скорости её снимают</SplitScreen_PauseLockedBy>
 </LanguageData>

@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Retirer le repère</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Onglets parcourus par {0} et {1}...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} et {1} passent de l'onglet ouvert au suivant qui est coché.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Menu de construction...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Hauteur maximale : {0} % de l'écran</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Pause et verrouillage de la pause...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Quand un joueur appuie sur pause :</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Chaque appui bascule</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Deux joueurs qui appuient en même temps comptent pour un</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>Pareil, et maintenir {0} verrouille la pause</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Verrouillage : maintenez {0} une demi-seconde, et un autre joueur ne pourra pas relancer le temps en appuyant sur pause juste quand quelque chose arrive. Une étiquette près des commandes du temps indique qui a verrouillé. Le même joueur relance d'un nouvel appui. Les boutons et touches de vitesse relancent toujours le temps pour tout le monde. Il n'y a pas de verrou avec un seul joueur.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0} a verrouillé la pause</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Pause verrouillée par {0} ({1})\nLes boutons de vitesse la relancent</SplitScreen_PauseLockedBy>
 </LanguageData>

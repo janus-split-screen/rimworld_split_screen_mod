@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Eemalda märge</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Vahelehed, mida {0} ja {1} läbivad...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} ja {1} liiguvad avatud vahelehelt järgmisele märgitud vahelehele.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Ehitusmenüü...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Suurim kõrgus: {0}% ekraanist</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Paus ja pausi lukk...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Kui mängija vajutab pausi:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Iga vajutus lülitab</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Kahe mängija samaaegne vajutus loeb ühena</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>Sama, ja nupu {0} all hoidmine lukustab pausi</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Pausi lukk: hoia nuppu {0} pool sekundit all, ja teine mängija ei saa aega käivitada, vajutades pausi just siis, kui midagi juhtub. Silt ajanuppude kõrval näitab, kes pausi lukustas. Sama mängija jätkab uue vajutusega. Kiiruse nupud ja klahvid käivitavad aja endiselt kõigi jaoks. Ühe mängijaga lukku ei ole.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0} lukustas pausi</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Pausi lukustas {0} ({1})\nKiiruse nupud töötavad endiselt</SplitScreen_PauseLockedBy>
 </LanguageData>

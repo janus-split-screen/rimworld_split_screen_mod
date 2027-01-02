@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Markierung entfernen</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Reiter, die {0} und {1} durchlaufen...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} und {1} wechseln vom offenen Reiter zum nächsten angehakten.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Baumenü...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Größte Höhe: {0} % des Bildschirms</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Pause und Pausensperre...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Wenn ein Spieler Pause drückt:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Jeder Druck schaltet um</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Gleichzeitiges Drücken zweier Spieler zählt nur einmal</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>Ebenso, und Gedrückthalten von {0} sperrt die Pause</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Pausensperre: {0} eine halbe Sekunde halten, dann kann ein anderer Spieler die Zeit nicht weiterlaufen lassen, indem er Pause drückt, gerade wenn etwas passiert. Ein Hinweis neben der Zeitsteuerung zeigt, wer gesperrt hat. Derselbe Spieler hebt die Pause mit erneutem Drücken auf. Tempoknöpfe und -tasten lassen die Zeit weiterhin für alle laufen. Mit nur einem Spieler gibt es keine Sperre.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0} hat die Pause gesperrt</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Pause gesperrt von {0} ({1})\nTempoknöpfe heben sie auf</SplitScreen_PauseLockedBy>
 </LanguageData>

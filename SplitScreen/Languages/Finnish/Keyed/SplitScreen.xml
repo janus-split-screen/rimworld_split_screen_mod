@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Poista merkki</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Välilehdet, joita {0} ja {1} selaavat...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} ja {1} siirtyvät avoimelta välilehdeltä seuraavalle valitulle.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Rakennusvalikko...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Suurin korkeus: {0} % näytöstä</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Tauko ja tauon lukitus...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Kun pelaaja painaa taukoa:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Jokainen painallus vaihtaa</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Kahden pelaajan yhtaikainen painallus lasketaan yhdeksi</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>Sama, ja painikkeen {0} pitäminen pohjassa lukitsee tauon</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Tauon lukitus: pidä {0} pohjassa puoli sekuntia, niin toinen pelaaja ei voi käynnistää aikaa painamalla taukoa juuri kun jotain tapahtuu. Aikapainikkeiden vieressä näkyy, kuka lukitsi. Sama pelaaja jatkaa uudella painalluksella. Nopeuspainikkeet ja -näppäimet käynnistävät ajan edelleen kaikille. Yhden pelaajan pelissä lukitusta ei ole.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0} lukitsi tauon</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Tauon lukitsi {0} ({1})\nNopeuspainikkeet toimivat yhä</SplitScreen_PauseLockedBy>
 </LanguageData>

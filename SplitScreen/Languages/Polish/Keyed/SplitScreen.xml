@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Usuń znacznik</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Karty przełączane przez {0} i {1}...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} i {1} przechodzą z otwartej karty do następnej zaznaczonej.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Menu budowy...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Największa wysokość: {0}% ekranu</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Pauza i blokada pauzy...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Gdy gracz naciska pauzę:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Każde naciśnięcie przełącza</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Jednoczesne naciśnięcie przez dwóch graczy liczy się raz</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>To samo, a przytrzymanie przycisku {0} blokuje pauzę</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Blokada pauzy: przytrzymaj {0} przez pół sekundy, a inny gracz nie wznowi gry, naciskając pauzę akurat wtedy, gdy coś się dzieje. Napis obok sterowania czasem pokazuje, kto zablokował. Ten sam gracz wznawia ponownym naciśnięciem. Przyciski i klawisze prędkości nadal wznawiają grę każdemu. Przy jednym graczu blokady nie ma.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0}: pauza zablokowana</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Pauzę blokuje {0} ({1})\nPrzyciski prędkości nadal działają</SplitScreen_PauseLockedBy>
 </LanguageData>

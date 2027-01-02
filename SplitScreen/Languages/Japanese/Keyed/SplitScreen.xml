@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>マークを削除</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>{0}と{1}で切り替えるタブ...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0}と{1}は、開いているタブから次のチェックされたタブへ移動します。</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>建設メニュー...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>最大の高さ：画面の{0}%</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>一時停止とロック...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>プレイヤーが一時停止を押したとき：</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>押すたびに切り替える</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>2人がほぼ同時に押した場合は1回とみなす</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>上と同じ、さらに{0}の長押しで一時停止をロック</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>一時停止ロック：{0}を0.5秒長押しすると、何か起きた瞬間に他のプレイヤーが一時停止を押しても時間は再開しません。時間操作の横にロックした人が表示されます。本人はもう一度押すと再開できます。速度ボタンと速度キーなら誰でも再開できます。プレイヤーが1人だけのときはロックされません。</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0}が一時停止をロックしました</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>{0}が一時停止をロック中（{1}）\n速度ボタンで再開できます</SplitScreen_PauseLockedBy>
 </LanguageData>

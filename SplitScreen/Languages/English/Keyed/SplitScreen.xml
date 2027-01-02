@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Remove mark</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Tabs that {0} and {1} go through...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} and {1} go from the open tab to the next one that is ticked.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Build menu...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Tallest it gets: {0}% of the screen</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Pause and pause lock...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>When a player presses pause:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Every press switches it</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Two players pressing together count once</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>The same, and holding {0} locks the pause</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Pause lock: hold {0} for half a second, and another player can't unpause by pressing pause just as something happens. A label by the time controls says who locked it. The same player unpauses with another press. The speed buttons and speed keys still unpause for everyone. There is no lock with only one player.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0} locked the pause</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Pause locked by {0} ({1})\nSpeed buttons still unpause</SplitScreen_PauseLockedBy>
 </LanguageData>

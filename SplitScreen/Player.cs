@@ -44,12 +44,14 @@ public class Player {
     public Window LastTarget;
     public Window QueueMenu; public float QueuedAt = -9; // for orders after the present one, see Pads
     public Vector2 LastDir; public float RepeatAt;
+    internal bool Repeating;          // the direction that acts now has been held since before
     public List<(Command cmd, string label)> Commands = new(), CommandsBuilding = new();
     public int CommandsFrame;
     public string Activate;          // the command that the wheel chose, see Wheel_Commands
 
     public Pawn Steered;             // the colonist that the sticks move, see Steer
     internal bool SteerDrafted, SteerWalks; internal float SteerNext; internal Vector3 SteerAhead;
+    internal float PauseSince; internal int PauseFrame; internal bool PauseOnRelease; // the pause button, see Pause
     internal float UpSince = float.MaxValue; internal bool UpDrafted; // when the d-pad was pushed up, and whether the selected colonist was drafted before that
 
     public float ActedAt;            // when they last pressed something

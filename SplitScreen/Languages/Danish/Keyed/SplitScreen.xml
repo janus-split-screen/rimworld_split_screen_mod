@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Fjern mærket</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Faner, som {0} og {1} går igennem...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} og {1} går fra den åbne fane til den næste, der er markeret.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Byggemenu...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Største højde: {0} % af skærmen</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Pause og pauselås...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Når en spiller trykker på pause:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Hvert tryk skifter</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>To spillere, der trykker samtidig, tæller som ét tryk</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>Det samme, og hold {0} nede for at låse pausen</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Pauselås: hold {0} nede i et halvt sekund, så kan en anden spiller ikke sætte tiden i gang ved at trykke pause, lige når der sker noget. Et skilt ved tidsknapperne viser, hvem der har låst. Samme spiller ophæver pausen med endnu et tryk. Hastighedsknapper og -taster kan stadig sætte tiden i gang for alle. Med kun én spiller er der ingen lås.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0} har låst pausen</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Pausen er låst af {0} ({1})\nHastighedsknapperne virker stadig</SplitScreen_PauseLockedBy>
 </LanguageData>

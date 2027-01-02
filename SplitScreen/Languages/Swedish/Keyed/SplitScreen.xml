@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Ta bort märket</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Flikar som {0} och {1} går igenom...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} och {1} går från den öppna fliken till nästa som är förkryssad.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Byggmeny...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Största höjd: {0} % av skärmen</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Paus och pauslås...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>När en spelare trycker på paus:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Varje tryck växlar</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Två spelare som trycker samtidigt räknas som ett tryck</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>Samma sak, och att hålla in {0} låser pausen</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Pauslås: håll in {0} i en halv sekund, så kan en annan spelare inte starta tiden genom att trycka på paus just när något händer. En skylt vid tidsknapparna visar vem som låste. Samma spelare fortsätter med ett nytt tryck. Hastighetsknapparna och -tangenterna startar fortfarande tiden för alla. Med bara en spelare finns inget lås.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0} låste pausen</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Pausen låst av {0} ({1})\nHastighetsknapparna fungerar än</SplitScreen_PauseLockedBy>
 </LanguageData>

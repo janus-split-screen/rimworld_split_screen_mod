@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Xóa đánh dấu</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Các thẻ mà {0} và {1} chuyển qua...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} và {1} chuyển từ thẻ đang mở sang thẻ được đánh dấu tiếp theo.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Menu xây dựng...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Cao tối đa: {0}% màn hình</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Tạm dừng và khóa tạm dừng...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Khi người chơi bấm tạm dừng:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Mỗi lần bấm đều chuyển đổi</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Hai người bấm cùng lúc chỉ tính một lần</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>Như trên, và giữ {0} để khóa tạm dừng</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Khóa tạm dừng: giữ {0} nửa giây thì người chơi khác không thể cho thời gian chạy bằng cách bấm tạm dừng đúng lúc có chuyện xảy ra. Nhãn cạnh nút điều khiển thời gian cho biết ai đã khóa. Chính người đó bấm lần nữa để tiếp tục. Nút và phím tốc độ vẫn cho thời gian chạy với mọi người. Chỉ có một người chơi thì không khóa.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0} đã khóa tạm dừng</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>{0} đã khóa tạm dừng ({1})\nNút tốc độ vẫn tiếp tục được</SplitScreen_PauseLockedBy>
 </LanguageData>

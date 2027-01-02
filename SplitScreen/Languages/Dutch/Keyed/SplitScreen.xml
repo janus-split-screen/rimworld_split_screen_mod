@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Markering verwijderen</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Tabbladen waar {0} en {1} langsgaan...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} en {1} gaan van het open tabblad naar het volgende dat is aangevinkt.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Bouwmenu...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Maximale hoogte: {0}% van het scherm</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Pauze en pauzevergrendeling...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Als een speler op pauze drukt:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Elke druk schakelt om</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Twee spelers die tegelijk drukken tellen als één</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>Hetzelfde, en {0} ingedrukt houden vergrendelt de pauze</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Pauzevergrendeling: houd {0} een halve seconde ingedrukt, en een andere speler kan de tijd niet laten lopen door op pauze te drukken net als er iets gebeurt. Een label bij de tijdknoppen zegt wie vergrendeld heeft. Dezelfde speler hervat met nog een druk. De snelheidsknoppen en -toetsen laten de tijd nog steeds voor iedereen lopen. Met maar één speler is er geen vergrendeling.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0} heeft de pauze vergrendeld</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Pauze vergrendeld door {0} ({1})\nSnelheidsknoppen werken nog</SplitScreen_PauseLockedBy>
 </LanguageData>

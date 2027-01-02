@@ -19,6 +19,8 @@ public class Settings : ModSettings {
     public HintLayout hintLayout = HintLayout.PerPlayer;
     public bool english = false;      // the mod's own text in English, whatever the game's language
     public bool scrollBuild = true;  // the architect's menu stops halfway up the screen and scrolls
+    public float buildHeight = 0.5f; // how much of the screen's height that is
+    public PauseMode pause = PauseMode.Once;
     public bool hideUnfound = true;  // a search in the architect's menu hides the rest instead of greying it out
     public bool settle = true;       // the cursor settles on people and animals
     public bool thisMapOnly = false; // LB and RB pass over the colonists on other maps
@@ -41,6 +43,8 @@ public class Settings : ModSettings {
         Scribe_Values.Look(ref english, "english");
         Scribe_Values.Look(ref scrollBuild, "scrollBuild", true);
         Scribe_Values.Look(ref hideUnfound, "hideUnfound", true);
+        Scribe_Values.Look(ref buildHeight, "buildHeight", 0.5f);
+        Scribe_Values.Look(ref pause, "pause", PauseMode.Once);
         Scribe_Values.Look(ref settle, "settle", true);
         Scribe_Values.Look(ref thisMapOnly, "thisMapOnly");
         Scribe_Values.Look(ref background, "background");
@@ -85,12 +89,12 @@ public class SplitScreenMod : Mod {
         l.Label(T("ZoomSpeed", s.zoomSpeed.ToString("0.0"))); s.zoomSpeed = l.Slider(s.zoomSpeed, 0.5f, 4f);
         l.NewColumn();
         DoPlayers(l);
-        l.CheckboxLabeled(T("ScrollBuild"), ref s.scrollBuild);
-        l.CheckboxLabeled(T("HideUnfound"), ref s.hideUnfound);
         l.CheckboxLabeled(T("Settle"), ref s.settle);
         l.CheckboxLabeled(T("ThisMap"), ref s.thisMapOnly);
         l.CheckboxLabeled(T("Background"), ref s.background);
         l.Gap();
+        if (l.ButtonText(T("BuildMore"))) Find.WindowStack.Add(new BuildWindow());
+        if (l.ButtonText(T("PauseMore"))) Find.WindowStack.Add(new PauseWindow());
         if (l.ButtonText(T("HintsMore"))) Find.WindowStack.Add(new HintsWindow());
         if (l.ButtonText(T("ControllerButtonsMore"))) Find.WindowStack.Add(new Buttons.Window());
         if (Verse.Current.ProgramState == ProgramState.Playing && l.ButtonText(T("ArrangeWheel"))) Find.WindowStack.Add(new WheelWindow());
@@ -148,6 +152,47 @@ public sealed class TabsWindow : Window {
             if (on != was) Nav.Skip(tabs[i], !on);
         }
         Widgets.EndScrollView();
+    }
+
+    public override void PreClose() { base.PreClose(); SplitScreenMod.Save(); }
+}
+
+/// Everything about the architect's menu.
+public sealed class BuildWindow : Window {
+    public BuildWindow() { doCloseX = true; doCloseButton = true; absorbInputAroundWindow = true; closeOnClickedOutside = true; forcePause = true; }
+    public override Vector2 InitialSize => new(560, 300);
+
+    public override void DoWindowContents(Rect r) {
+        var s = Settings.Cur; var l = new Listing_Standard();
+        l.Begin(new Rect(r.x, r.y, r.width, r.height - CloseButSize.y - 10));
+        l.CheckboxLabeled(T("ScrollBuild"), ref s.scrollBuild);
+        if (s.scrollBuild) {
+            l.Label(T("BuildHeight", Mathf.RoundToInt(s.buildHeight * 100)));
+            s.buildHeight = Mathf.Round(l.Slider(s.buildHeight, 0.25f, 0.8f) * 20) / 20; // in fives
+        }
+        l.Gap();
+        l.CheckboxLabeled(T("HideUnfound"), ref s.hideUnfound);
+        l.End();
+    }
+
+    public override void PreClose() { base.PreClose(); SplitScreenMod.Save(); }
+}
+
+/// What the pause button does.
+public sealed class PauseWindow : Window {
+    public PauseWindow() { doCloseX = true; doCloseButton = true; absorbInputAroundWindow = true; closeOnClickedOutside = true; forcePause = true; }
+    public override Vector2 InitialSize => new(560, 420);
+
+    public override void DoWindowContents(Rect r) {
+        var s = Settings.Cur; var l = new Listing_Standard();
+        string down = Hints.Name(Split.Cur ?? Whole.P, Btn.Down);
+        l.Begin(new Rect(r.x, r.y, r.width, r.height - CloseButSize.y - 10));
+        l.Label(T("PauseIntro"));
+        if (l.RadioButton(T("PauseEvery"), s.pause == PauseMode.Every)) s.pause = PauseMode.Every;
+        if (l.RadioButton(T("PauseOnce"), s.pause == PauseMode.Once)) s.pause = PauseMode.Once;
+        if (l.RadioButton(T("PauseHold", down), s.pause == PauseMode.Hold)) s.pause = PauseMode.Hold;
+        l.Gap(); GUI.color = Color.gray; l.Label(T("PauseHoldNote", down)); GUI.color = Color.white;
+        l.End();
     }
 
     public override void PreClose() { base.PreClose(); SplitScreenMod.Save(); }

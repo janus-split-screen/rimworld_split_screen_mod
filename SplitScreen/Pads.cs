@@ -176,7 +176,7 @@ public static class Pads {
             if ((pressed & Btn.RB) != 0) { CycleColonist(1); Centre(p); if (steers) Next(p); }
         }
         if ((pressed & Btn.RS) != 0 && sel.FirstSelectedObject is Thing t) { CameraJumper.TryJump(t); Centre(p); }
-        if ((pressed & Btn.Down) != 0) Shared.TogglePause(p);
+        Pause.Button(p, s.Buttons, pressed);
         // Up drafts. Held, it takes control of the one who is selected.
         if ((pressed & Btn.Up) != 0) { p.UpSince = Time.unscaledTime; p.UpDrafted = sel.SingleSelectedThing is Pawn { Drafted: true }; if (steers) { p.SteerDrafted = true; Steer.Stop(p); p.UpSince = float.MaxValue; } else ToggleDraft(); }
         else if ((s.Buttons & Btn.Up) != 0 && Time.unscaledTime - p.UpSince > 0.4f) { p.UpSince = float.MaxValue; if (sel.SingleSelectedThing is Pawn who && Steer.Can(who)) { Steer.Start(p, who); if (p.Steered == who) p.SteerDrafted = !p.UpDrafted; } }
@@ -319,6 +319,7 @@ public static class Pads {
         else if ((s.Buttons & Btn.Up) != 0) dir.y = -1; else if ((s.Buttons & Btn.Down) != 0) dir.y = 1;
         else if (s.Left.magnitude > 0.55f) dir = Mathf.Abs(s.Left.x) > Mathf.Abs(s.Left.y) ? new Vector2(Mathf.Sign(s.Left.x), 0) : new Vector2(0, -Mathf.Sign(s.Left.y));
         bool go = dir != Vector2.zero && (dir != p.LastDir || Time.unscaledTime >= p.RepeatAt);
+        if (go) p.Repeating = dir == p.LastDir;
         if (go) p.RepeatAt = Time.unscaledTime + (dir != p.LastDir ? 0.32f : 0.09f);
         p.LastDir = dir;
         return go ? dir : Vector2.zero;

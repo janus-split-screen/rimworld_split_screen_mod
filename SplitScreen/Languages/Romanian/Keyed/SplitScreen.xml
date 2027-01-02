@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Șterge marcajul</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>File parcurse de {0} și {1}...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} și {1} trec de la fila deschisă la următoarea bifată.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Meniul de construcție...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Înălțimea maximă: {0}% din ecran</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Pauză și blocarea pauzei...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Când un jucător apasă pauză:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Fiecare apăsare comută</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Doi jucători care apasă deodată se numără ca unul</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>La fel, iar ținerea apăsată a butonului {0} blochează pauza</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Blocarea pauzei: ține {0} apăsat o jumătate de secundă și alt jucător nu va putea porni timpul apăsând pauză exact când se întâmplă ceva. O etichetă lângă comenzile de timp arată cine a blocat. Același jucător reia cu încă o apăsare. Butoanele și tastele de viteză pornesc în continuare timpul pentru oricine. Cu un singur jucător nu există blocare.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0} a blocat pauza</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Pauză blocată de {0} ({1})\nButoanele de viteză o reiau</SplitScreen_PauseLockedBy>
 </LanguageData>

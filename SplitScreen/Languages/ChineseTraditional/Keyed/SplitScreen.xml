@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>刪除標記</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>{0} 和 {1} 切換的分頁...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} 和 {1} 從目前分頁切換到下一個已勾選的分頁。</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>建造選單...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>最大高度：螢幕的{0}%</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>暫停與暫停鎖定...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>當玩家按下暫停時：</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>每次按下都切換</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>兩名玩家幾乎同時按下只算一次</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>同上，並且長按{0}可鎖定暫停</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>暫停鎖定：按住{0}半秒後，即使其他玩家剛好在事件發生時按下暫停，也無法讓時間繼續。時間控制旁會顯示是誰鎖定的。鎖定者再按一次即可繼續。速度按鈕和速度快速鍵仍然可以讓任何人繼續遊戲。只有一名玩家時不會鎖定。</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0}鎖定了暫停</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>{0}鎖定了暫停（{1}）\n速度按鈕仍可繼續</SplitScreen_PauseLockedBy>
 </LanguageData>

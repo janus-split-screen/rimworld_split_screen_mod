@@ -17,14 +17,6 @@ public static class Shared {
         ToastText = alone != null && Split.Players.Count == 1 ? alone : text; ToastColor = p.Color; ToastUntil = Time.unscaledTime + seconds;
     }
 
-    public static void TogglePause(Player p) {
-        var t = Find.TickManager;
-        if (t.ForcePaused) { Toast(p, T("CantUnpause", p.Name), alone: T("CantUnpauseAlone")); return; }
-        t.TogglePaused();
-        (t.Paused ? SoundDefOf.Clock_Stop : SoundDefOf.Clock_Normal).PlayOneShotOnCamera();
-        Toast(p, T(t.Paused ? "PausedBy" : "UnpausedBy", p.Name), alone: T(t.Paused ? "Paused" : "Unpaused"));
-    }
-
     public static void SetSpeed(Player p, TimeSpeed s) { Find.TickManager.CurTimeSpeed = s; Toast(p, T("SpeedBy", p.Name, (int) s), alone: T("Speed", (int) s)); }
 
     /// Where a player's pointer is on their map.

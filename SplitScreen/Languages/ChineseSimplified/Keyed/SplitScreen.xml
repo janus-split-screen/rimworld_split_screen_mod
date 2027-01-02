@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>删除标记</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>{0} 和 {1} 切换的标签页...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} 和 {1} 从当前标签页切换到下一个已勾选的标签页。</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>建造菜单...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>最大高度：屏幕的{0}%</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>暂停与暂停锁定...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>当玩家按下暂停时：</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>每次按下都切换</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>两名玩家几乎同时按下只算一次</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>同上，并且长按{0}可锁定暂停</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>暂停锁定：按住{0}半秒后，即使其他玩家恰好在事件发生时按下暂停，也无法让时间继续。时间控制旁会显示是谁锁定的。锁定者再按一次即可继续。速度按钮和速度快捷键仍然可以让任何人继续游戏。只有一名玩家时不会锁定。</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0}锁定了暂停</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>{0}锁定了暂停（{1}）\n速度按钮仍可继续</SplitScreen_PauseLockedBy>
 </LanguageData>

@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Odstranit značku</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Karty, kterými procházejí {0} a {1}...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} a {1} přecházejí z otevřené karty na další zaškrtnutou.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Nabídka stavění...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Největší výška: {0} % obrazovky</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Pauza a zámek pauzy...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Když hráč stiskne pauzu:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Každé stisknutí ji přepne</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Dva hráči mačkající současně se počítají jako jeden</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>Totéž, a podržení tlačítka {0} pauzu uzamkne</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Zámek pauzy: podržte {0} půl sekundy a jiný hráč nespustí čas tím, že stiskne pauzu zrovna ve chvíli, kdy se něco stane. Štítek u ovládání času ukazuje, kdo pauzu uzamkl. Tentýž hráč ji zruší dalším stiskem. Tlačítka a klávesy rychlosti dál spustí čas komukoli. S jediným hráčem se pauza nezamyká.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0}: pauza uzamčena</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Pauzu uzamkl hráč {0} ({1})\nTlačítka rychlosti ji stále zruší</SplitScreen_PauseLockedBy>
 </LanguageData>

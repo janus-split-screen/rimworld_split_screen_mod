@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Αφαίρεση σημαδιού</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Καρτέλες που περνούν τα {0} και {1}...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>Τα {0} και {1} πηγαίνουν από την ανοιχτή καρτέλα στην επόμενη επιλεγμένη.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Μενού κατασκευής...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Μέγιστο ύψος: {0}% της οθόνης</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Παύση και κλείδωμα παύσης...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Όταν ένας παίκτης πατά παύση:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Κάθε πάτημα την αλλάζει</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Δύο παίκτες που πατούν μαζί μετρούν ως ένας</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>Το ίδιο, και το παρατεταμένο πάτημα ({0}) κλειδώνει την παύση</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Κλείδωμα παύσης: κρατήστε πατημένο το {0} για μισό δευτερόλεπτο, και άλλος παίκτης δεν θα ξεκινήσει τον χρόνο πατώντας παύση τη στιγμή που συμβαίνει κάτι. Μια ετικέτα δίπλα στα κουμπιά του χρόνου δείχνει ποιος κλείδωσε. Ο ίδιος παίκτης συνεχίζει με νέο πάτημα. Τα κουμπιά και τα πλήκτρα ταχύτητας ξεκινούν ακόμα τον χρόνο για όλους. Με έναν μόνο παίκτη δεν υπάρχει κλείδωμα.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0}: η παύση κλειδώθηκε</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Παύση κλειδωμένη από: {0} ({1})\nΤα κουμπιά ταχύτητας λειτουργούν</SplitScreen_PauseLockedBy>
 </LanguageData>

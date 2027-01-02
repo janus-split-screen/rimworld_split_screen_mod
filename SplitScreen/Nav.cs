@@ -71,6 +71,7 @@ public sealed class Nav(Player player) {
     private (Window window, Window over) chosen;    // another open window that the highlight has gone to
     private readonly HashSet<Window> behind = new(); private bool hadTool; // stay open while a tool from them is used
     private (int id, int dir) adjust;
+    private (int id, Vector2 dir, float value, int wait) end; // a push of one end of a range, see PassOn
     private Type lastTab;                           // that was opened about a selection
 
     // ---------------------------------------------------------------- what there is
@@ -238,6 +239,7 @@ public sealed class Nav(Player player) {
         if (Scrolling && Focus != null && !same && focusClip.Contains(player.Pointer.Pos)) return; // a gap in the list: go on
         if (best >= 0) Put(Items[best]); else Focus = null;
         Nudge();
+        PassOn();
     }
 
     private void Put(in Item it) {
@@ -272,8 +274,16 @@ public sealed class Nav(Player player) {
         pushWait = 4;
     }
 
-    public void Move(Window w, Vector2 dir) {  // y down
+    /// Left and right change a range. At an end that can't go further, the same push goes on to what is beside it, or there would
+    /// be no way past a range. Only a push of its own does that, not one that is held.
+    private void PassOn() {
+        if (end.wait == 0 || --end.wait > 0) return; // the range has to be drawn again to show what came of the push
+        if (Focus != null && FocusKind == Kind.End && focusId == end.id && value == end.value) Move(lastWindow, end.dir, past: true);
+    }
+
+    public void Move(Window w, Vector2 dir, bool past = false) {  // y down
         if (Focus is not { } from) return;
+        end = default;
         untouched = false;
         bool gizmos = ForGizmos(w);
         if (Research.Go(player, w, dir)) return;
@@ -289,16 +299,21 @@ public sealed class Nav(Player player) {
             return;
         }
         if (FocusKind == Kind.End) {
-            if (dir.x != 0) { adjust = (focusId, (int) dir.x); return; }
+            if (dir.x != 0 && !past) {
+                adjust = (focusId, (int) dir.x);
+                if (!player.Repeating) end = (focusId, dir, value, 4);
+                return;
+            }
             // The other end of the range is below this one, whatever it looks like.
             int other = Items.FindIndex(i => i.Kind == Kind.End && i.Visible && i.Id == (dir.y > 0 ? focusId + 1 : focusId - 1) && (focusId % 2 == 0) == dir.y > 0);
-            if (other >= 0) { Put(Items[other]); RimWorld.SoundDefOf.Mouseover_Standard.PlayOneShotOnCamera(); return; }
+            if (dir.y != 0 && other >= 0) { Put(Items[other]); RimWorld.SoundDefOf.Mouseover_Standard.PlayOneShotOnCamera(); return; }
         }
         int best = !gizmos && NextCount(w, from, dir) is >= 0 and var count ? count : Next(w, from, dir, gizmos);
         if (focusCount && dir.x != 0 && best >= 0 && Mathf.Abs(Items[best].Rect.center.y - from.center.y) > from.height / 2) return; // the end of the row
-        // Into a range from above at its lower end, from below at its upper one.
-        if (best >= 0 && dir.y != 0 && Items[best] is { Kind: Kind.End } end && (end.Id % 2 == 1) == dir.y > 0) {
-            int other = Items.FindIndex(i => i.Kind == Kind.End && i.Id == (end.Id ^ 1) && Mathf.Abs(i.Rect.y - end.Rect.y) < 300);
+        // Into a range from above at its lower end, from below at its upper one. From the left at its upper end and from the right
+        // at its lower one: those are the far ones, and where they are at their limit the next push goes on past the range.
+        if (best >= 0 && Items[best] is { Kind: Kind.End } handle && (dir.y != 0 ? (handle.Id % 2 == 1) == dir.y > 0 : (handle.Id % 2 == 1) != dir.x > 0)) {
+            int other = Items.FindIndex(i => i.Kind == Kind.End && i.Id == (handle.Id ^ 1) && Mathf.Abs(i.Rect.y - handle.Rect.y) < (dir.y != 0 ? 300 : 2));
             if (other >= 0) best = other;
         }
         // A list may have more that isn't drawn yet. That comes before what is below or above the list.
@@ -561,9 +576,10 @@ public sealed class Nav(Player player) {
     // ---------------------------------------------------------------- ranges
 
     /// One end of a range. Gives the steps that its player wants it to move.
-    internal static int End(int id, Rect handle) {
+    /// The value is how far along it is, not a number where it has no limit to stop at.
+    internal static int End(int id, Rect handle, float value = float.NaN) {
         if (Split.Cur is not { Pad: not null } p) return 0;
-        Record(handle, Kind.End, id: id);
+        Record(handle, Kind.End, value, id: id);
         if (p.Nav.adjust.id != id || p.Nav.adjust.dir == 0) return 0;
         int dir = p.Nav.adjust.dir; p.Nav.adjust = default;
         SoundDefOf.DragSlider.PlayOneShotOnCamera();
@@ -585,7 +601,7 @@ public sealed class Nav(Player player) {
     internal static (int low, int high) Ends(Rect rect, int id, float low, float high) {
         float x = rect.x + 8, w = rect.width - 16, y = rect.yMax - 16; id = (id & 0x3fffffff) * 2;
         // at the very ends they stick out of the window
-        return (End(id, new Rect(Mathf.Max(x + w * low - 16, rect.x + 1), y, 16, 16)), End(id + 1, new Rect(Mathf.Min(x + w * high, rect.xMax - 17), y, 16, 16)));
+        return (End(id, new Rect(Mathf.Max(x + w * low - 16, rect.x + 1), y, 16, 16), low), End(id + 1, new Rect(Mathf.Min(x + w * high, rect.xMax - 17), y, 16, 16), high));
     }
 }
 

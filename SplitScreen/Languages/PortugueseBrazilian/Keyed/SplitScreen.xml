@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Remover marcação</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Abas que {0} e {1} percorrem...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} e {1} vão da aba aberta para a próxima que estiver marcada.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Menu de construção...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Altura máxima: {0}% da tela</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Pausa e trava da pausa...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Quando um jogador aperta pausa:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Cada toque alterna</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Dois jogadores apertando juntos contam como um</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>O mesmo, e segurar {0} trava a pausa</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Trava da pausa: segure {0} por meio segundo e outro jogador não conseguirá retomar o tempo ao apertar pausa bem na hora em que algo acontece. Um aviso ao lado dos controles de tempo mostra quem travou. O mesmo jogador retoma com outro toque. Os botões e teclas de velocidade continuam retomando o tempo para todos. Com um só jogador não há trava.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0} travou a pausa</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Pausa travada por {0} ({1})\nOs botões de velocidade retomam</SplitScreen_PauseLockedBy>
 </LanguageData>

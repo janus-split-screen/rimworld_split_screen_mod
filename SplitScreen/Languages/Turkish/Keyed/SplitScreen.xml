@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>İşareti kaldır</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>{0} ve {1} ile gezilen sekmeler...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} ve {1}, açık sekmeden işaretli olan bir sonrakine geçer.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>İnşaat menüsü...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>En fazla yükseklik: ekranın %{0} kadarı</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Duraklatma ve kilitleme...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Bir oyuncu duraklata bastığında:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Her basış değiştirir</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>İki oyuncunun aynı anda basması bir sayılır</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>Aynısı, ayrıca {0} basılı tutulursa duraklatma kilitlenir</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Duraklatma kilidi: {0} düğmesini yarım saniye basılı tutun; bir şey olduğu anda başka bir oyuncu duraklata basarak zamanı başlatamaz. Zaman düğmelerinin yanındaki etiket kimin kilitlediğini gösterir. Aynı oyuncu tekrar basarak devam ettirir. Hız düğmeleri ve tuşları yine herkes için zamanı başlatır. Tek oyuncu varken kilit yoktur.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0} duraklatmayı kilitledi</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Duraklatmayı {0} kilitledi ({1})\nHız düğmeleri yine çalışır</SplitScreen_PauseLockedBy>
 </LanguageData>

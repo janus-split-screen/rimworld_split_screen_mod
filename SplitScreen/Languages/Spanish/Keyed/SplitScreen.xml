@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Quitar marca</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Pestañas que recorren {0} y {1}...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} y {1} pasan de la pestaña abierta a la siguiente que esté marcada.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Menú de construcción...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Altura máxima: {0}% de la pantalla</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Pausa y bloqueo de pausa...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Cuando un jugador pulsa pausa:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Cada pulsación la cambia</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Dos jugadores que pulsan a la vez cuentan como uno</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>Lo mismo, y mantener {0} bloquea la pausa</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Bloqueo de pausa: mantén {0} medio segundo y otro jugador no podrá reanudar el tiempo al pulsar pausa justo cuando pasa algo. Un rótulo junto a los controles de tiempo dice quién la ha bloqueado. El mismo jugador reanuda con otra pulsación. Los botones y teclas de velocidad siguen reanudando el tiempo para todos. Con un solo jugador no hay bloqueo.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0} ha bloqueado la pausa</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Pausa bloqueada por {0} ({1})\nLos botones de velocidad la quitan</SplitScreen_PauseLockedBy>
 </LanguageData>

@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Treu la marca</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Pestanyes que recorren {0} i {1}...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} i {1} passen de la pestanya oberta a la següent que estigui marcada.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Menú de construcció...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Alçada màxima: {0}% de la pantalla</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Pausa i bloqueig de pausa...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Quan un jugador prem pausa:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Cada pulsació la canvia</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>Dos jugadors que premen alhora compten com un</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>El mateix, i mantenir {0} bloqueja la pausa</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Bloqueig de pausa: manteniu {0} mig segon i un altre jugador no podrà reprendre el joc prement pausa just quan passa alguna cosa. Una etiqueta al costat dels controls de temps diu qui l'ha bloquejada. El mateix jugador reprèn amb una altra pulsació. Els botons i les tecles de velocitat continuen reprenent el joc per a tothom. Amb un sol jugador no hi ha bloqueig.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0} ha bloquejat la pausa</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Pausa bloquejada per {0} ({1})\nEls botons de velocitat encara la treuen</SplitScreen_PauseLockedBy>
 </LanguageData>

@@ -192,4 +192,14 @@
   <SplitScreen_RemoveMark>Fjern merket</SplitScreen_RemoveMark>
   <SplitScreen_TabsButton>Faner som {0} og {1} går gjennom...</SplitScreen_TabsButton>
   <SplitScreen_TabsIntro>{0} og {1} går fra den åpne fanen til den neste som er avkrysset.</SplitScreen_TabsIntro>
+  <SplitScreen_BuildMore>Byggemeny...</SplitScreen_BuildMore>
+  <SplitScreen_BuildHeight>Største høyde: {0} % av skjermen</SplitScreen_BuildHeight>
+  <SplitScreen_PauseMore>Pause og pauselås...</SplitScreen_PauseMore>
+  <SplitScreen_PauseIntro>Når en spiller trykker pause:</SplitScreen_PauseIntro>
+  <SplitScreen_PauseEvery>Hvert trykk veksler</SplitScreen_PauseEvery>
+  <SplitScreen_PauseOnce>To spillere som trykker samtidig, teller som ett</SplitScreen_PauseOnce>
+  <SplitScreen_PauseHold>Det samme, og å holde {0} låser pausen</SplitScreen_PauseHold>
+  <SplitScreen_PauseHoldNote>Pauselås: hold {0} i et halvt sekund, så kan ikke en annen spiller starte tiden ved å trykke pause akkurat når noe skjer. En etikett ved tidsknappene viser hvem som låste. Samme spiller fortsetter med et nytt trykk. Fartsknappene og -tastene starter fortsatt tiden for alle. Med bare én spiller er det ingen lås.</SplitScreen_PauseHoldNote>
+  <SplitScreen_PauseHeld>{0} låste pausen</SplitScreen_PauseHeld>
+  <SplitScreen_PauseLockedBy>Pausen er låst av {0} ({1})\nFartsknappene virker fortsatt</SplitScreen_PauseLockedBy>
 </LanguageData>

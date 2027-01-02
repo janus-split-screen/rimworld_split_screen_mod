@@ -11,7 +11,7 @@ using static SplitScreen.Lang;
 
 namespace SplitScreen;
 
-/// With many things to build the architect's menu grows up to the top of the screen and past it. Here it stops halfway, and scrolls.
+/// With many things to build the architect's menu grows up to the top of the screen and past it. Here it stops where the options say, and scrolls.
 [HarmonyPatch]
 internal static class BuildMenu_Scroll {
     private const float Rows = 89f; // a command and the gap above it
@@ -42,7 +42,7 @@ internal static class BuildMenu_Scroll {
         if (drawing is not { } tab || !Settings.Cur.scrollBuild || Event.current.type == EventType.Layout) return;
         var place = places.GetOrCreateValue(tab).GetOrCreateValue((object) Split.Cur ?? mouse);
         __state.Place = place;
-        float bottom = UI.screenHeight - 35, most = Mathf.Max(Rows * 2 + 14, Mathf.Floor(UI.screenHeight * 0.5f));
+        float bottom = UI.screenHeight - 35, most = Mathf.Max(Rows * 2 + 14, Mathf.Floor(UI.screenHeight * Settings.Cur.buildHeight));
         if (place.Height <= most) return;
         __state.Scrolls = true;
         __state.Max = place.Height - most;
